@@ -5668,5 +5668,1085 @@
     "comentario": "A Resolução CONTRAN nº 955/2022 dispensa expressamente o uso da régua de sinalização para os veículos equipados com extensor de caçamba, sob a condição de que o dispositivo não comprometa a sinalização e a visibilidade veicular.",
     "id": "1fa3759a-8e47-485f-b3eb-01b037879db0",
     "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+    "pergunta": "A segurança nas rodovias federais brasileiras exige não apenas a fiscalização ostensiva e a aplicação rigorosa da legislação de trânsito, mas também o investimento contínuo em inteligência policial e infraestrutura tecnológica. Embora os índices de acidentes graves tenham apresentado redução em determinados trechos críticos após a intensificação das rondas, a preservação da vida humana nas malhas viárias permanece como um desafio complexo que transcende a atuação punitiva do Estado.\n\nJulgue o item a seguir, relativo à compreensão de textos: Infere-se do texto que a atuação punitiva do Estado, por si só, é insuficiente para solucionar integralmente o problema da violência e dos acidentes nas rodovias federais.",
+    "gabarito": "CERTO",
+    "comentario": "O texto afirma explicitamente que a preservação da vida humana é um desafio complexo que \"transcende a atuação punitiva do Estado\", indicando que apenas fiscalizar e punir não esgota a solução, sendo necessários inteligência e infraestrutura. A inferência está perfeitamente respaldada pelo sentido global do parágrafo.",
+    "id": "5e718296-cf81-45f2-9396-48e28d11b739",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "A segurança nas rodovias federais brasileiras exige não apenas a fiscalização ostensiva e a aplicação rigorosa da legislação de trânsito, mas também o investimento contínuo em inteligência policial e infraestrutura tecnológica. Embora os índices de acidentes graves tenham apresentado redução em determinados trechos críticos após a intensificação das rondas, a preservação da vida humana nas malhas viárias permanece como um desafio complexo que transcende a atuação punitiva do Estado.\n\nJulgue o item a seguir, quanto aos aspectos coesivos: A substituição da conjunção “Embora” (segundo período) por Conquanto preservaria a correção gramatical e os sentidos originais do texto.",
+    "gabarito": "CERTO",
+    "comentario": "Tanto “Embora” quanto “Conquanto” são conjunções subordinativas concessivas clássicas. Ambas introduzem uma oração que expressa um fato contrário à principal, mas sem impedir sua realização. A troca mantém inalteradas a sintaxe (correção) e a semântica (sentido).",
+    "id": "344e4f4c-23ff-4b17-b49b-3bc9f287208b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "A segurança nas rodovias federais brasileiras exige não apenas a fiscalização ostensiva e a aplicação rigorosa da legislação de trânsito, mas também o investimento contínuo em inteligência policial e infraestrutura tecnológica. Embora os índices de acidentes graves tenham apresentado redução em determinados trechos críticos após a intensificação das rondas, a preservação da vida humana nas malhas viárias permanece como um desafio complexo que transcende a atuação punitiva do Estado.\n\nJulgue o item a seguir, acerca da coerência e tipologia textual: O texto apresenta predominantemente características da tipologia dissertativo-argumentativa, uma vez que expõe uma tese sobre a segurança viária e articula argumentos para sustentá-la.",
+    "gabarito": "CERTO",
+    "comentario": "O fragmento não narra uma história (narrativo), não descreve estaticamente um cenário (descritivo) e não dá ordens diretas (injuntivo). Ele debate um tema de interesse público, defendendo o ponto de vista de que a segurança viária exige medidas amplas além da punição, caracterizando a dissertação argumentativa.",
+    "id": "880ed5ce-d67e-4bb3-94a9-878392035967",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "O patrulhamento ostensivo realizado nas rodovias exige do agente público rapidez na tomada de decisões e preparo técnico constante. Se o condutor desrespeitar a ordem de parada emitida durante uma blitz, o policial deverá acionar o protocolo de acompanhamento tático.\n\nJulgue o item a seguir: Na oração “Se o condutor desrespeitar a ordem de parada...”, a conjunção introduz uma relação de consequência em relação à oração principal subsequente.",
+    "gabarito": "ERRADO",
+    "comentario": "O conectivo “Se” é o protótipo das conjunções subordinativas condicionais. Ele estabelece uma hipótese/condição (desrespeitar a ordem de parada) para que o evento da oração principal ocorra (o policial acionar o protocolo), e não uma consequência.",
+    "id": "c8ae90ff-94fc-4065-889f-b72ec1d3bd94",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "O patrulhamento ostensivo realizado nas rodovias exige do agente público rapidez na tomada de decisões e preparo técnico constante. Se o condutor desrespeitar a ordem de parada emitida durante uma blitz, o policial deverá acionar o protocolo de acompanhamento tático.\n\nJulgue o item a seguir: O texto assume um tom predominantemente denotativo e informativo ao relatar os procedimentos operacionais padrão no âmbito das rodovias.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora haja uso de linguagem denotativa (sentido próprio), o texto não é estritamente informativo/expositivo de um manual técnico, mas apresenta avaliações sobre a exigência de rapidez e preparo técnico, aproximando-se de uma reflexão dissertativa sobre a atividade policial.",
+    "id": "b4329eeb-ca8f-4f11-850a-f5c092dda6f7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+    "pergunta": "A criminalidade itinerante nas divisas estaduais tem exigido das forças de segurança estratégias integradas de inteligência. Quando as polícias rodoviárias estaduais e federais compartilham dados em tempo real, a capacidade de interceptação de cargas ilícitas aumenta exponencialmente.\n\nJulgue o item a seguir: Infere-se do texto que a integração de dados entre diferentes corporações policiais gera maior eficácia no combate aos crimes interestaduais.",
+    "gabarito": "CERTO",
+    "comentario": "O texto afirma que o compartilhamento de dados em tempo real faz com que \"a capacidade de interceptação de cargas ilícitas aumente exponencialmente\". Concluir que há maior eficácia é uma inferência lógica direta e indubitável autorizada pelo texto.",
+    "id": "edd42b31-e04d-4470-914b-24987e7f9238",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "A criminalidade itinerante nas divisas estaduais tem exigido das forças de segurança estratégias integradas de inteligência. Quando as polícias rodoviárias estaduais e federais compartilham dados em tempo real, a capacidade de interceptação de cargas ilícitas aumenta exponencialmente.\n\nJulgue o item a seguir: O vocábulo “Quando” (segundo período) estabelece um valor semântico de temporalidade, podendo ser substituído por “Caso” sem alteração de sentido.",
+    "gabarito": "ERRADO",
+    "comentario": "“Quando” expressa ideia de tempo (futuro incerto ou simultaneidade genérica). Já “Caso” introduz uma hipótese estrita (condição). Substituir um pelo outro altera o sentido lógico-semântico do enunciado.",
+    "id": "2ce1c587-8b93-436a-b43e-28cbdc4a4507",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "A criminalidade itinerante nas divisas estaduais tem exigido das forças de segurança estratégias integradas de inteligência. Quando as polícias rodoviárias estaduais e federais compartilham dados em tempo real, a capacidade de interceptação de cargas ilícitas aumenta exponencialmente.\n\nJulgue o item a seguir: O termo “A criminalidade itinerante” exerce a função de sujeito do verbo “tem exigido” no primeiro período do texto.",
+    "gabarito": "CERTO",
+    "comentario": "Fazendo a pergunta ao verbo: O que tem exigido das forças de segurança? Resposta: A criminalidade itinerante nas divisas estaduais. O núcleo do sujeito é o sintagma nominal \"criminalidade\", concordando corretamente com a locução verbal no singular \"tem exigido\".",
+    "id": "c30401cd-b2ab-47c8-902b-8c38d42ab432",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+    "pergunta": "Muitos motoristas ainda ignoram que o excesso de velocidade reduz drasticamente o tempo de reação em situações de emergência nas rodovias. É fundamental que a fiscalização eletrônica seja encarada não apenas como medida punitiva, mas como ferramenta de preservação da vida.\n\nJulgue o item a seguir, referente aos pressupostos e subentendidos: O enunciado “Muitos motoristas ainda ignoram que...” pressupõe linguisticamente que o excesso de velocidade reduz o tempo de reação, apresentando esse dado como uma verdade incontestável para o autor.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo \"ignorar\" e a estrutura subordinada substantiva integrante introduzida por \"que\" ativam um conteúdo pressuposto. O autor parte do princípio de que a redução do tempo de reação pelo excesso de velocidade é um fato verdadeiro, focando sua crítica no fato de os motoristas desconhecerem ou desconsiderarem tal dado.",
+    "id": "8a5b95e4-6480-458f-80f5-66635c584145",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "Muitos motoristas ainda ignoram que o excesso de velocidade reduz drasticamente o tempo de reação em situações de emergência nas rodovias. É fundamental que a fiscalização eletrônica seja encarada não apenas como medida punitiva, mas como ferramenta de preservação da vida.\n\nJulgue o item a seguir, acerca da reescrita de fragmentos: A expressão “não apenas como medida punitiva, mas como ferramenta de preservação da vida” poderia ser substituída, sem prejuízo gramatical ou semântico, por “tanto como medida punitiva quanto como ferramenta de preservação da vida”.",
+    "gabarito": "CERTO",
+    "comentario": "A correlação correlativa \"não apenas... mas também\" (aqui abreviada como \"não apenas... mas como\") expressa uma gradação aditiva (\"além disso\"). A estrutura \"tanto... quanto\" desempenha exatamente o mesmo papel coesivo e semântico de adição cumulativa, mantendo íntegros o sentido e a correção gramatical.",
+    "id": "40099f77-1f5d-4e68-8634-980958fa3030",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Texto: \"A inteligência artificial tem transformado os processos produtivos em diversos setores industriais. O relatório recente apontou que 40% das tarefas repetitivas foram automatizadas no último biênio, gerando ganhos de eficiência operacional, mas impondo novos desafios à requalificação da mão de obra.\"\n\nJulgue o item a seguir, referente à organização tipológica de textos dissertativos. Item: O texto apresentado classifica-se predominantemente como dissertativo-argumentativo, uma vez que o autor defende uma tese clara sobre os impactos negativos da tecnologia e tenta convencer o leitor a adotar medidas restritivas contra a automação.",
+    "gabarito": "ERRADO",
+    "comentario": "O fragmento apresenta dados de forma estritamente informativa e impessoal (relatório apontou, tarefas automatizadas, ganhos de eficiência), caracterizando a tipologia dissertativo-expositiva. Não há defesa explícita de tese pessoal nem tentativa de persuasão ou convencimento do leitor, elementos obrigatórios da tipologia argumentativa.",
+    "id": "93009a57-de3c-4fd0-95d9-ddc3f2601e17",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Texto: \"O policial acelerou a viatura, ultrapassou o bloqueio na rodovia e avistou o veículo suspeito parado no acostamento. Sacou a arma cautelosamente e gritou: — Saiam do carro com as mãos na cabeça!\"\n\nJulgue o item a seguir com base na análise de textos narrativos. Item: O trecho final do texto (\"— Saiam do carro com as mãos na cabeça!\") exemplifica o emprego do discurso indireto, no qual o narrador traduz com suas próprias palavras a ordem emitida pelo policial aos suspeitos.",
+    "gabarito": "ERRADO",
+    "comentario": "A frase em questão está grafada em discurso direto, introduzida por travessão e reproduzindo exatamente a fala da personagem (o policial) no momento em que ocorre, sem a mediação sintática de orações subordinadas típicas do discurso indireto.",
+    "id": "7164af03-2ed2-4a29-8a10-229b1a71dc12",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+    "pergunta": "Texto: \"Não devemos aceitar as propostas econômicas do novo secretário de segurança viária, afinal, ele foi multado três vezes por excesso de velocidade no ano passado.\"\n\nJulgue o item a seguir acerca das falácias argumentativas. Item: O argumento empregado no texto constitui uma falácia do tipo apelo à autoridade irrelevante, pois transfere a discussão técnica para o campo das opiniões genéricas.",
+    "gabarito": "ERRADO",
+    "comentario": "O texto comete a falácia conhecida como ataque pessoal ou ad hominem. Em vez de refutar os argumentos ou as propostas técnicas do secretário, ataca-se a conduta moral ou pessoal do indivíduo (as multas de trânsito recebidas).",
+    "id": "7a525166-6166-47d6-baec-0a7b6423d369",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Texto: \"Para realizar a abordagem segura de veículos em situação de fundada suspeita: 1. Mantenha a distância reglamentar da viatura policial; 2. Posicione-se sempre em ponto de abrigo; 3. Ordene o desligamento imediato do motor.\"\n\nJulgue o item a seguir quanto aos recursos linguísticos da tipologia injuntiva. Item: A predominância de verbos no modo imperativo e a estruturação em etapas confirmam que o fragmento pertence à tipologia injuntiva ou instrucional.",
+    "gabarito": "CERTO",
+    "comentario": "O texto cumpre exatamente a função da tipologia injuntiva: orientar e prescrever condutas por meio de comandos diretos expressos por verbos no imperativo (\"mantenha\", \"posicione-se\", \"ordene\") organizados em um roteiro prático.",
+    "id": "78fc8e45-9a13-4d67-87c1-5889088d35b8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Julgue o item a seguir a respeito da distinção entre descrição e exposição. Item: Na tipologia descritiva, predominam elementos abstratos e conceituais (temas), enquanto a exposição lida essencialmente com seres, objetos e características sensoriais concretas (figuras).",
+    "gabarito": "ERRADO",
+    "comentario": "O enunciado inverte os conceitos fundamentais da teoria textual. A descrição lida com figuras (elementos concretos, perceptíveis aos sentidos, como objetos, cores e formas), ao passo que a exposição (dissertação) lida com temas (elementos abstratos, conceitos e ideias que organizam a realidade).",
+    "id": "73496fa7-324e-48e1-b4c5-0ba5a428251b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Texto: \"Todos os agentes rodoviários federais submetem-se a rigoroso treinamento tático e operacional. Carlos é agente rodoviário federal; logo, Carlos submete-se a rigoroso treinamento tático e operacional.\"\n\nJulgue o item a seguir relativo aos métodos lógicos de argumentação. Item: O raciocínio estruturado no texto é de natureza indutiva, pois parte de uma premissa particular para estabelecer uma regra geral aplicável à categoria.",
+    "gabarito": "ERRADO",
+    "comentario": "O raciocínio exemplificado é dedutivo. Parte-se de uma premissa universal e geral (\"Todos os agentes...\") para aplicá-la a um caso particular específico (\"Carlos é agente...\"). O método indutivo faz o caminho inverso (do particular para o geral).",
+    "id": "b6ae548d-c22d-4e80-abc0-d83002e61cf0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Julgue o item a seguir acerca dos gêneros textuais. Item: Os gêneros textuais são entidades imutáveis e padronizadas rigidamente pela gramática normativa, diferenciando-se dos tipos textuais por não possuírem flexibilidade comunicativa em situações reais.",
+    "gabarito": "ERRADO",
+    "comentario": "Os gêneros textuais são dinâmicos, maleáveis e multiplicam-se conforme as necessidades comunicativas da sociedade (como e-mails, memes, editoriais, boletins de ocorrência). Os tipos textuais é que possuem maior estabilidade estrutural e prototípica.",
+    "id": "e9638927-c2f5-4360-b340-9958c90d44e4",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Texto: \"O índice de letalidade em rodovias federais caiu 18% após a intensificação das fiscalizações com radares portáteis, conforme dados consolidados pelo Observatório Nacional de Segurança Viária em 2023.\"\n\nJulgue o item a seguir referente à estrutura argumentativa. Item: Para conferir maior força de convicção e consistência à argumentação, o autor utiliza uma evidência baseada em dados estatísticos com referência explícita à fonte.",
+    "gabarito": "CERTO",
+    "comentario": "O trecho utiliza dados estatísticos (\"caiu 18%\") amparados por fonte institucional verificável (\"Observatório Nacional de Segurança Viária em 2023\"), o que eleva o valor probatório e a consistência da argumentação conforme a teoria dos tipos de evidência.",
+    "id": "e446ffd8-44a9-4adc-b537-a685fc040964",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Julgue o item a seguir sobre a predominância tipológica em textos complexos. Item: Caso um artigo de opinião utilize uma breve narrativa biográfica para introduzir o ponto de vista do articulista, o texto deixará de ser argumentativo e passará a pertencer integralmente à tipologia narrativa.",
+    "gabarito": "ERRADO",
+    "comentario": "A presença de sequências secundárias (como um trecho narrativo ou descritivo) não altera a classificação global de um texto predominantemente argumentativo. O que define a tipologia predominante é a função comunicativa global do texto (neste caso, persuadir e defender uma tese).",
+    "id": "58eea7f2-4fb5-49e5-bdba-1f45be105e15",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Tipologia e gêneros textuais",
+    "pergunta": "Texto: \"Os motoristas profissionais de transporte de carga que trafegam por aquela rodovia ultrapassaram o limite de velocidade no trecho serrano; logo, todos os caminhoneiros do país desrespeitam sistematicamente as leis de trânsito.\"\n\nJulgue o item a seguir sobre falácias de generalização. Item: O argumento construído incorre na falácia da generalização excessiva, pois extrai uma conclusão universal a partir de uma amostra restrita e insuficiente.",
+    "gabarito": "CERTO",
+    "comentario": "A falácia da generalização excessiva ocorre exatamente quando o emissor toma um caso particular, isolado ou uma amostra limitada (os motoristas de uma rodovia específica) e estende a conclusão precipitadamente para todo o universo da categoria (\"todos os caminhoneiros do país\").",
+    "id": "5e796b78-df7d-41f4-b5cb-bd759478a64d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir, relativo à acentuação gráfica: O vocábulo “juiz” recebe acento gráfico em decorrência da mesma regra que justifica o acento na palavra “país”.",
+    "gabarito": "ERRADO",
+    "comentario": "A palavra país (pa-ís) é acentuada por conter a vogal i tônica isolada na sílaba, configurando um hiato. Por sua vez, a palavra juiz (ju-iz) não recebe acento gráfico, pois a letra z encerra a sílaba, impedindo que o i permaneça isolado fonologicamente.",
+    "id": "b4e87124-e856-4f65-9515-98c78d044ce8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir, relativo à ortografia e acentuação: A alteração ortográfica decorrente do acordo vigente eliminou o acento gráfico de palavras paroxítonas com ditongos abertos, o que valida a ausência de acento na grafia atual de “ideia” e “plateia”.",
+    "gabarito": "CERTO",
+    "comentario": "Com a vigência do Novo Acordo Ortográfico, os ditongos abertos éi, éu e ói perderam o acento gráfico quando posicionados na sílaba tônica de vocábulos paroxítonos. Portanto, grafias como ideia, plateia e jiboia estão corretas e sem acento, diferindo das oxítonas (herói, anéis), que mantêm o acento.",
+    "id": "2904057b-bfbe-4b09-b0be-37ed4bb7ee68",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item subsequente: As palavras “saúde” e “saudáveis” são acentuadas graficamente com base na mesma regra fundamental de acentuação das vogais tônicas.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora pertençam à mesma família lexical (cognatas), as palavras possuem justificativas gramaticais distintas. Saúde (sa-ú-de) é acentuada pela regra do hiato (u tônico isolado). Já saudáveis (sau-dá-veis) é acentuada por ser uma palavra paroxítona terminada em ditongo crescente.",
+    "id": "ed26c0bd-93a1-43b9-a811-d833833c52e0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir acerca da acentuação de formas verbais: A forma verbal “pôde”, pretérito perfeito do indicativo, emprega acento circunflexo com a finalidade exclusiva de diferenciar sua grafia e tonicidade do presente do indicativo “pode”.",
+    "gabarito": "CERTO",
+    "comentario": "O acento gráfico em pôde é mantido como acento diferencial (ou diferencial de tonicidade/tempo) para distingui-lo da forma do presente do indicativo pode. Essa é uma das raras exceções de acentos diferenciais preservadas pelo acordo ortográfico.",
+    "id": "750f2cbe-ed17-43c0-8099-b64d91bd8540",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item quanto à ortografia oficial: O emprego do sufixo -izar na formação de verbos deve respeitar a grafia do vocábulo primitivo; logo, o verbo derivado de “pesquisa” grafa-se corretamente com s (pesquisar), mantendo a coerência com o radical de origem.",
+    "gabarito": "CERTO",
+    "comentario": "Pela norma gramatical, quando o substantivo ou adjetivo primitivo já possui a letra s no radical (como pesquisa, análise, aviso), o verbo derivado formado com o sufixo correspondente preserva essa letra, grafa-se com s (pesquisar, analisar, avisar).",
+    "id": "21de1551-107d-4036-8744-0a0a177f82c9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir: Conforme as normas gramaticais vigentes, o vocábulo “rainha” deve ser acentuado graficamente por apresentar um hiato tônico formado pela vogal i.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora ocorra um hiato tônico com a vogal i (ra-i-nha), a regra normativa estabelece que as vogais i ou u tônicas não recebem acento gráfico quando vêm seguidas do dígrafo nh na mesma sílaba. Por essa razão, grafias como rainha e tainha não levam acento.",
+    "id": "3da83e74-36a9-4193-b9ea-f2b27b44abb9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item subsequente: Todas as palavras proparoxítonas da língua portuguesa são obrigatoriamente acentuadas, regra que justifica a presença de acento gráfico em vocábulos como “lâmpada”, “circulo” (forma verbal) e “tráfego”.",
+    "gabarito": "CERTO",
+    "comentario": "A regra para as proparoxítonas é absoluta na gramática normativa: todas as palavras cuja antepenúltima sílaba is tônica devem receber acento gráfico, independentemente de sua terminação. Vocábulos como lâmpada, círculo e tráfego enquadram-se perfeitamente nessa diretriz.",
+    "id": "9e616611-3b13-4c89-8871-980adc6c3c2c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir, relativo ao emprego dos porquês: Na frase “Não se sabe o motivo por quê o projeto foi cancelado”, o emprego da expressão “por quê” está gramaticalmente correto, uma vez que antecede uma pausa pontuada no final do período.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro reside no fato de que, embora haja a sequência final por quê, a estrutura sintática da oração apresenta um pronome relativo implícito ou equivalente a \"pelo qual\" (o motivo por que o projeto...), onde que funciona como elemento conectivo e regido pela preposição por. A forma por quê com acento só é aplicada quando ocorre isolada ou imediatamente antes de um sinal de pontuação forte (ponto, ponto de interrogação), o que não invalida a regência do termo na oração subordinada.",
+    "id": "ca208281-bc20-45e1-ba8b-64772d9257ee",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir: As formas verbais “têm” e “vêm”, na terceira pessoa do plural do presente do indicativo, recebem acento circunflexo em decorrência da mesma regra que determina o acento em monossílabos tônicos terminados em -em.",
+    "gabarito": "ERRADO",
+    "comentario": "O acento gráfico em têm e vêm (e em seus derivados como mantêm e detêm) não decorre da regra geral dos monossílabos ou oxítonas terminadas em -em, mas sim da regra do acento diferencial de número, cuja função exclusiva é marcar graficamente a oposição entre o singular (tem, vem) e o plural (têm, vêm).",
+    "id": "4a55651f-6b9a-4f81-86fc-5f5e8248689d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item seguinte: O vocábulo “fórum” is acentuado graficamente por se enquadrar na regra de acentuação das palavras paroxítonas terminadas em -um.",
+    "gabarito": "CERTO",
+    "comentario": "A palavra fórum possui a penúltima sílaba tônica (fó) e termina com a consoante nasal um. Conforme o regramento gramatical das paroxítonas, vocábulos com essa terminação recebem acento gráfico obrigatório (assim como álbum e fóruns).",
+    "id": "e47c35a4-93fe-4739-a341-0e7c7f2fe86f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir, com base na estrutura sintática e semântica do período: \"O motorista desrespeitou a sinalização da rodovia, de modo que causou um grave acidente no trecho.\" Caso a oração introduzida por \"de modo que\" fosse substituída por \"portanto\", mantendo-se a devida pontuação com ponto e vírgula antes da conjunção, estariam preservadas a correção gramatical e a relação semântica original de consequência.",
+    "gabarito": "CERTO",
+    "comentario": "A locução \"de modo que\" (com verbo no indicativo) introduz uma oração subordinada adverbial consecutiva, exprimindo a consequência do fato da oração principal. A conjunção coordenativa \"portanto\" possui valor conclusivo-consecutivo e, quando posicionada após pausa forte (como ponto e vírgula), exerce perfeitamente a mesma função lógico-semântica de apontar o desdobramento ou resultado do fato anterior, preservando tanto a correção gramatical quanto o sentido original.",
+    "id": "a10c2eee-ea11-40c1-85eb-82e4df9eb123",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir acerca dos mecanismos de coesão e regência: \"A equipe policial visou o veículo suspeito que trafegava sem luzes na rodovia.\" A substituição do verbo \"visou\" por \"aspirou\" preservaria integralmente o sentido original de \"olhar fixamente, mirar\", mantendo a mesma regência verbal indireta.",
+    "gabarito": "ERRADO",
+    "comentario": "O verbo \"visar\", no sentido de mirar ou fixar os vistas, é transitivo direto (não rege preposição), assim como foi empregado no original (visou o veículo). Contudo, o verbo \"aspirar\", quando significa almejar ou desejar, é transitivo indireto e exige a preposição a (aspirou ao cargo). Caso o sentido pretendido fosse o de inalar, \"aspirar\" seria transitivo direto. A troca direta altera o perfil de regência e a semântica pretendida para o contexto de mira/observação.",
+    "id": "8000c728-24c9-444c-bd91-fb4b039e10be",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir com relação à pontuação e ao sentido: \"Os agentes rodoviários, que realizaram a operação de fiscalização, apreenderam diversas mercadorias irregulares.\" A supressão das vírgulas que isolam a oração \"que realizaram a operação de fiscalização\" preservaria a correção gramatical do período, embora alterasse o sentido original para uma acepção restritiva.",
+    "gabarito": "CERTO",
+    "comentario": "Sintaticamente, a oração introduzida pelo pronome relativo \"que\" e isolada por vírgulas é uma oração subordinada adjetiva explicativa. Ao retirar as vírgulas, ela se transforma automaticamente em oração subordinada adjetiva restritiva. A estrutura gramatical permanece plenamente correta, mas o sentido passa de uma informação universal aplicável a todos os agentes do contexto para a restrição a apenas um subgrupo específico de agentes.",
+    "id": "c2fda53b-2e41-4d82-9a32-7836185066ea",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir quanto à coesão textual e ao emprego de pronomes relativos: \"O patrulhamento rodoviário intensificou-se na região onde ocorrem mais acidentes.\" O emprego do pronome relativo \"onde\" está gramaticalmente correto, uma vez que seu antecedente imediato indica estritamente uma noção de lugar físico.",
+    "gabarito": "CERTO",
+    "comentario": "O pronome relativo \"onde\" é privativo para a indicação de lugar físico ou locação espacial. Como o antecedente é \"região\" (espaço físico delimitado onde ocorrem os fatos), o uso de \"onde\" atende com rigor à norma gramatical padrão, podendo equivaler perfeitamente à locução \"em que\" ou \"na qual\".",
+    "id": "9b8eb563-8ecb-4ac1-9e20-54d4314d239e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir sobre a correlação verbal: \"Se a fiscalização for rigorosa, os motoristas respeitarão os limites de velocidade estabelecidos.\" O período apresenta correlação verbal adequada entre o futuro do subjuntivo (\"for\") na oração condicional e o futuro do presente do indicativo (\"respeitarão\") na oração principal.",
+    "gabarito": "CERTO",
+    "comentario": "A construção atende com exatidão à regra clássica de correlação para hipóteses reais ou prováveis no futuro: o verbo da oração subordinada adverbial condicional flexiona-se no futuro do subjuntivo (for), e o verbo da oração principal flexiona-se no futuro do presente do indicativo (respeitarão). A estrutura está perfeitamente correta sob a ótica da gramática normativa.",
+    "id": "2a0e546f-ae6a-481b-8efb-0d44da9f50b0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "Julgue o item a seguir acerca da substituição de conectivos: \"Embora o tráfego estivesse intenso, a equipe chegou a tempo ao local da ocorrência.\" A locução conjuntiva \"Embora\" pode ser substituída corretamente por \"Conquanto\", sem que haja prejuízo para a correção gramatical ou alteração do sentido concessivo original.",
+    "gabarito": "CERTO",
+    "comentario": "\"Embora\" e \"conquanto\" são conjunções subordinativas adverbiais concessivas perfeitas e sinônimas na língua culta. Ambas introduzem uma oração que expressa um obstáculo real, mas insuficiente para impedir a realização do fato principal. A substituição preserva a integridade sintática e semântica do enunciado.",
+    "id": "6f0fd37c-4ba4-4efc-927d-099099b22a7e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir sobre o emprego e a função do pronome relativo \"cujo\": \"Foi interceptado o caminhão cuja carga apresentava irregularidades fiscais.\" O pronome relativo \"cuja\" estabelece correta relação de posse entre os substantivos \"caminhão\" e \"carga\", exercendo a função sintática de adjunto adnominal, sem a ocorrência indevida de artigo após si.",
+    "gabarito": "CERTO",
+    "comentario": "O pronome relativo \"cujo\" (e suas flexões) concorda em gênero e número com o consequente (carga cuia) e expressa relação de posse/pertinência (a carga do caminhão). Sintaticamente, atua como adjunto adnominal e obedece à regra restritiva de nunca aceitar artigo imediatamente após sua forma. O item está totalmente correto.",
+    "id": "2575ae4c-3ff1-42e6-93ad-0be4f8492b79",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir quanto aos conectivos coordenativos: \"O motorista excedeu o limite de velocidade permitido; foi multado, pois.\" O deslocamento da conjunção \"pois\" para após a forma verbal altera a relação lógica do período, imprimindo um sentido estritamente explicativo em substituição à conclusão original.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro do item está na inversão conceitual. A conjunção \"pois\", quando anteposta ao verbo (ex.: pois foi multado), possui valor explicativo. Quando deslocada para após o verbo (ex.: foi multado, pois), assume valor conclusivo (equivalendo a portanto). Portanto, o deslocamento alterou a conclusão para explicação, e não o inverso como afirmou a questão.",
+    "id": "a1a496d8-dd1c-47a9-a2d9-d4af28c4dbc1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir no que tange à sintaxe de regência e coesão: \"O policial aspirava a uma carreira de destaque na corporação, almejando o reconhecimento profissional.\" No trecho apresentado, o verbo \"aspirar\" foi empregado em conformidade com a norma-padrão quanto à regência para o sentido de almejar, exigindo o uso da preposição \"a\".",
+    "gabarito": "CERTO",
+    "comentario": "O verbo \"aspirar\", no sentido de desejar, almejar ou pretendência a algo, classifica-se como transitivo indireto, exigindo obrigatoriamente a regência da preposição \"a\" (aspirava a uma carreira). A construção está correta e respeita o padrão culto da língua exigido pela banca.",
+    "id": "126edb38-3fec-42a3-b02f-0ea85d90d433",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir referente à análise sintática de orações subordinadas: \"Constatou-se que o excesso de velocidade foi a causa principal do acidente na rodovia.\" A oração destacada \"que o excesso de velocidade foi a causa principal do acidente na rodovia\" exerce a função sintática de objeto direto da oração principal.",
+    "gabarito": "ERRADO",
+    "comentario": "A oração principal está estruturada na voz passiva sintética (com o pronome apassivador se: Constatou-se). O termo introduzido pela conjunção integrante \"que\" funciona, na verdade, como o sujeito passivo da oração principal (equivalendo a: Constatou-se ISSO ISSO foi constatado). Trata-se de uma oração subordinada substantiva subjetiva, e não objetiva direta.",
+    "id": "a599b193-094b-46f3-91d8-c73dcda20453",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir, relativo à análise morfossintática do período: “Os agentes rodoviários cujas equipes atuaram na fiscalização rigorosa registraram índices expressivos de redução de acidentes nas rodovias federais.”",
+    "gabarito": "CERTO",
+    "comentario": "O pronome relativo cujas estabelece relação de posse entre os substantivos \"equipes\" e \"agentes rodoviários\", concordando obrigatoriamente em gênero e número com o termo subsequente (\"equipes\", feminino plural). Além disso, não há artigo entre o pronome e o substantivo seguinte, atendendo com rigor à norma-padrão da Língua Portuguesa.",
+    "id": "444d871a-2c95-49af-ba1a-56105571d05b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍngUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Em relação à coesão e à sintaxe do período, julgue o item: “O condutor infringiu as normas de trânsito; foi autuado, pois, em conformidade com o Código de Trânsito Brasileiro.”",
+    "gabarito": "CERTO",
+    "comentario": "O conectivo pois, quando posposto ao verbo e isolado por vírgulas (ou entre vírgulas na oração), assume valor semântico estritamente conclusivo, equivalendo a portanto. A construção sintática está correta e pontuada adequadamente como oração coordenada sindética conclusiva.",
+    "id": "8bdbcf3a-8c19-49d9-a257-7cfbd166312f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item quanto aos aspectos gramaticais e semânticos do texto: “As rodovias federais, que apresentam maior fluxo de veículos pesados, exigem manutenção constante por parte do poder público.”\n\nA supressão das vírgulas que isolam a oração \"que apresentam maior fluxo de veículos pesados\" preserva tanto a correção gramatical quanto o sentido original pretendido pelo autor.",
+    "gabarito": "ERRADO",
+    "comentario": "A oração introduzida pelo pronome relativo que está isolada por vírgulas, configurando uma oração subordinada adjetiva explicativa. Caso as vírgulas sejam suprimidas, a oração passará a ser classificada como restritiva. Essa alteração restringe o universo das rodovias federais apenas àquelas que possuem maior fluxo, alterando profundamente o sentido original do texto (que tratava de todas as rodovias federais sob uma perspectiva explicativa).",
+    "id": "da63f5e8-f482-41be-9404-367005f9c5b9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir: “É fundamental que os motoristas respeitem os limites de velocidade estabelecidos nas rodovias.”\n\nA oração destacada \"que os motoristas respeitem os limites de velocidade estabelecidos nas rodovias\" exerce a função sintática de objeto direto da oração principal.",
+    "gabarito": "ERRADO",
+    "comentario": "Aplicando o teste prático de substituição pelo pronome ISSO, tem-se: \"É fundamental ISSO\" (ou \"ISSO é fundamental\"). O termo ISSO exerce a função de sujeito da oração principal (\"É fundamental\"). Logo, a oração subordinada correspondente é classificada como subordinada substantiva subjetiva (sujeito oracional), e não objeto direto.",
+    "id": "1f55f49b-7c8b-4458-9783-177779be48bb",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Acerca da classificação das classes de palavras e suas funções, julgue o item: “O patrulhamento ostensivo tornou-se imperativo rigoroso na segurança viária.”\n\nA palavra \"rigoroso\" atua morfologicamente como adjetivo, exercendo sintaticamente a função de adjunto adnominal do substantivo \"imperativo\".",
+    "gabarito": "CERTO",
+    "comentario": "Morfologicamente, rigoroso é um adjetivo que atribui uma característica ao substantivo imperativo. Sintaticamente, por estar diretamente ligado ao núcleo do nome sem intermediação de verbo de ligação, sua função é a de adjunto adnominal.",
+    "id": "8c18448e-0002-4429-be70-a1d1393bafb3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item quanto à substituição de conectivos: “O motorista viajou com cautela, embora a pista estivesse totalmente escorregadia devido às fortes chuvas.”\n\nO termo \"embora\" introduz uma oração subordinada adverbial concessiva e poderia ser substituído por conquanto ou ainda que sem prejuízo ao sentido original e à correção gramatical do período.",
+    "gabarito": "CERTO",
+    "comentario": "As conjunções embora, conquanto, ainda que, posto que e mesmo que pertencem ao grupo das subordinativas adverbiais concessivas, exprimindo oposição de ideias de forma fraca (concessão). São rigorosamente intercambiáveis entre si, mantendo a correção e a equivalência semântica.",
+    "id": "8c939749-890a-4396-8611-37656a41eeea",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item sobre a sintaxe do pronome relativo: “O policial a quem entreguei o relatório de ocorrência demonstrou total profissionalismo.”\n\nO pronome relativo \"quem\" empregado no trecho exerce a função sintática de objeto indireto.",
+    "gabarito": "CERTO",
+    "comentario": "Aplicando o método da ordem direta na oração adjetiva (\"a quem entreguei o relatório\"): substituímos o pronome pelo antecedente (\"o policial\") e organizamos a estrutura canônica: (eu) entreguei o relatório ao policial. O verbo entregar é bitransitivo (VTDI), exigindo objeto direto (\"o relatório\") e objeto indireto (\"ao policial\"). Como o pronome relativo substitui \"ao policial\", ele exerce a função de objeto indireto.",
+    "id": "c7d085fa-9704-48b0-b0cc-59a7ae757371",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir: “O trânsito na capital parou totalmente, onde houve um grave acidente na via expressa.”",
+    "gabarito": "ERRADO",
+    "comentario": "O pronome relativo onde restringe-se exclusivamente a lugar físico. Na frase em análise, o termo antecedente \"O trânsito\" não indica um espaço físico estático onde se possa estar ou morar, mas sim um evento/processo. O uso de onde constitui desvio gramatical; o correto seria empregar \"momento em que\" ou reestruturar o período.",
+    "id": "2eb3e2f7-bc4d-425b-9324-2e4104f49641",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item sobre orações reduzidas: “Ao avistar a barreira policial, o condutor tentou retornar na contramão.”\n\nA oração reduzida \"Ao avistar a barreira policial\" equivale semanticamente a uma oração desenvolvida de sentido temporal.",
+    "gabarito": "CERTO",
+    "comentario": "A estrutura fixa \"Ao + infinitivo\" possui valor semântico sedimentado na gramática normativa como indicador de circunstância temporal, equivalendo a uma oração desenvolvida introduzida por quando (\"Quando avistou a barreira policial...\").",
+    "id": "0a7bf827-0cf7-4675-8cce-0cb04b311c96",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item à luz da norma-padrão e da coesão textual: “Muitas multas foram aplicadas; portanto, os motoristas desrespeitaram a sinalização vigente.”",
+    "gabarito": "ERRADO",
+    "comentario": "O conectivo portanto introduz uma relação de conclusão. Semanticamente, a aplicação de multas é uma consequência/conclusão do desrespeito à sinalização, e não o inverso apresentado pela ordem lógica do período. Para manter a coerência causal, o segmento deveria ser articulado com conjunção explicativa ou causal (pois, porque), ou inverter a ordem dos fatos (desrespeitaram a sinalização, portanto foram multados).",
+    "id": "e5abeee9-19b5-4b61-b909-a0594e9e44d1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir, relativo à colocação pronominal: A substituição do trecho \"que se destaca\" por \"que destaca-se\" preserva a correção gramatical e a conformidade com a norma-padrão da língua portuguesa.",
+    "gabarito": "ERRADO",
+    "comentario": "O pronome relativo \"que\" exerce a função de palavra atrativa, exigindo obrigatoriamente a próclise (pronome antes do verbo). O uso da ênclise (destaca-se) após um fator atrativo viola as regras da gramática normativa de colocação pronominal.",
+    "id": "f4bb6e61-b9b7-4325-8c79-034fe737dc7f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir acerca da sintaxe do período composto: No fragmento \"O relatório foi inconclusivo; logo, determinou-se a realização de novas perícias\", a oração introduzida por \"logo\" classifica-se como coordenada sindética conclusiva.",
+    "gabarito": "CERTO",
+    "comentario": "A conjunção coordenativa \"logo\" estabelece uma relação de conclusão lógica em decorrência da constatação apresentada na oração anterior (\"O relatório foi inconclusivo\"), caracterizando perfeitamente uma oração coordenada sindética conclusiva, pontuada corretamente por ponto e vírgula e vírgula.",
+    "id": "e2fdeb5a-308c-4076-bcdf-c369d48da1ca",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir quanto à reescrita de períodos: A supressão das vírgulas que isolam a oração adjetiva em \"Os policiais, que atuam na rodovia, apreenderam a carga\" mantém inalterados tanto a correção gramatical quanto o sentido original do texto.",
+    "gabarito": "ERRADO",
+    "comentario": "Gramaticalmente, a frase sem vírgulas permanece correta, transformando-se em oração subordinada adjetiva restritiva. No entanto, o sentido é alterado: com vírgulas (explicativa), a informação aplica-se a todos os policiais do universo citado; sem vírgulas (restritiva), a regra restringe a ação apenas a um subgrupo de policiais (aqueles que atuam na rodovia).",
+    "id": "87d9137d-8c8b-42fe-9502-8ec1f281b98a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir relativo à regência e colocação pronominal: Em \"Jamais entregaram-lhe os documentos solicitados\", a estrutura sintática está em desacordo com a norma-padrão, devendo o pronome \"lhe\" posicionar-se antes da forma verbal.",
+    "gabarito": "CERTO",
+    "comentario": "O advérbio de sentido negativo \"Jamais\" atua como palavra atrativa de próclise obrigatória. Portanto, a ênclise empregada (entregaram-lhe) viola a norma culta, sendo obrigatória a forma \"Jamais lhe entregaram...\".",
+    "id": "7d3627a4-9705-4fae-a9ab-345c3f398734",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir sobre orações subordinadas substantivas: No período \"É fundamental que a equipe policial atue com rigor\", a oração sublinhada exerce a função sintática de objeto direto da oração principal.",
+    "gabarito": "ERRADO",
+    "comentario": "Aplicando-se o teste de substituição, tem-se: \"É fundamental ISSO\" ou \"ISSO é fundamental\". O pronome \"ISSO\" atua como sujeito da oração principal. Logo, a oração subordinada é substantiva subjetiva (sujeito oracional), e não objeto direto.",
+    "id": "980a6512-35a4-4efc-8fc6-5199d051a4cd",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir quanto à análise de conectivos: Na frase \"O suspeito tentou fugir, pois estava com mandado em aberto\", a conjunção \"pois\" possui valor explicativo, sendo sintaticamenteequivalente a \"porque\".",
+    "gabarito": "CERTO",
+    "comentario": "Quando posicionada antes do verbo da oração e isolada por vírgula em coordenação, a conjunção \"pois\" exerce valor puramente explicativo/justificativo, equivalendo a porque, porquanto ou já que.",
+    "id": "000659db-cb9e-4238-924d-6c544bb22064",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir sobre locuções verbais: Em \"Os agentes não podiam conter-se diante da situação\", a colocação do pronome oblíquo átono após o verbo principal no infinitivo está correta, sendo igualmente gramaticalmente aceita a forma \"Os agentes não se podiam conter\".",
+    "gabarito": "CERTO",
+    "comentario": "Em locuções verbais antecedidas por palavra atrativa (\"não\"), o pronome oblíquo pode figurar antes da locução verbal (não se podiam conter) ou após o verbo principal no infinitivo (não podiam conter-se), ambas as construções perfeitamente válidas na norma culta.",
+    "id": "0c136584-7e9a-4b6c-bd48-13fefc99b9c8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir referente à classificação de orações subordinadas adverbiais: A oração destacada em \"À medida que o patrulhamento se intensificava, a criminalidade diminuía\" classifica-se como subordinada adverbial proporcional.",
+    "gabarito": "CERTO",
+    "comentario": "A locução conjuntiva \"à medida que\" introduz uma circunstância de proporção ou simultaneidade proporcional entre os fatos expressos nas duas orações, configurando corretamente uma oração subordinada adverbial proporcional.",
+    "id": "00cb5e4a-7bde-408b-b877-e9fcd5f78c3f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir quanto ao uso do pronome relativo cujo: Em \"O motorista, cujo veículo apresentou pane mecânica, foi auxiliado pela equipe\", o pronome relativo foi empregado corretamente para indicar posse e concorda em gênero e número com o termo subsequente.",
+    "gabarito": "CERTO",
+    "comentario": "O pronome relativo cujo estabelece relação de posse entre dois substantivos (motorista e veículo), não aceita artigo após si, não é seguido de verbo diretamente e concorda em gênero e número com a coisa possuída (veículo), atendendo plenamente à norma-padrão.",
+    "id": "24f0fd95-b485-4fdb-8e7c-e1c6091bf39d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir acerca das orações reduzidas: A oração reduzida em \"Ao avistar a viatura, o condutor freou bruscamente\" pode ser adequadamente desenvolvida para \"Quando avistou a viatura, o condutor freou bruscamente\", mantendo o sentido de temporalidade.",
+    "gabarito": "CERTO",
+    "comentario": "A estrutura formada por \"Ao + infinitivo\" (Ao avistar) possui valor semântico fixo de tempo, equivalendo perfeitamente a uma oração subordinada adverbial temporal desenvolvida introduzida por conjunção como \"quando\" ou \"assim que\".",
+    "id": "e056ceae-8329-4ae7-b63e-420f0435c17d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir, relativo à pontuação do período: \"Os policiais rodoviários federais, que participaram da operação de segurança na rodovia, receberam elogios da corporação.\" A supressão das vírgulas que isolam a oração adjetiva manteria a correção gramatical do texto, embora alterasse o sentido original da frase.",
+    "gabarito": "CERTO",
+    "comentario": "A oração \"que participaram da operação de segurança na rodovia\" é uma oração subordinada adjetiva explicativa (isolada por vírgulas). Caso as vírgulas sejam suprimidas, a oração passará a ser classificada como adjetiva restritiva. Gramaticalmente, a construção continua correta, mas o sentido é alterado: deixa de explicar uma característica de todos os policiais do escopo para restringir a um grupo específico que participou da operação.",
+    "id": "7f92fc95-7b1c-4713-956b-dd7eb51a87da",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "No trecho \"Devem existir normas rígidas para coibir o excesso de velocidade nas rodovias federais\", a substituição da locução verbal \"Devem existir\" por \"Deve haver\" preservaria a correção gramatical e a flexão de plural do termo \"normas\".",
+    "gabarito": "ERRADO",
+    "comentario": "O verbo existir é pessoal e concorda com o seu sujeito (\"normas rígidas\"), exigindo o plural na locução (\"Devem existir\"). Por sua vez, o verbo haver, no sentido de existência, é impessoal e fixa-se sempre na 3ª pessoa do singular. A substituição correta exigiria a forma singular: \"Deve haver normas rígidas...\".",
+    "id": "e5c80ca6-3eff-4dec-9260-6781183af942",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Em \"Durante a fiscalização noturna na rodovia, foram apreendidos diversos produtos sem nota fiscal\", a vírgula empregada após o adjunto adverbial deslocado é obrigatória devido à sua extensão, sendo incorreta sua supressão.",
+    "gabarito": "CERTO",
+    "comentario": "O trecho \"Durante a fiscalização noturna na rodovia\" constitui um adjunto adverbial de tempo/lugar de grande extensão (mais de duas palavras) antecipado em relação à ordem direta da oração. Nesses casos, o isolamento por vírgula é obrigatório para marcar a quebra estrutural, tornando a supressão um erro gramatical.",
+    "id": "58b148d3-1461-417e-9869-b68a074c702b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "A frase \"Fazem dois anos que a equipe tática da PRF atua fortemente no combate ao tráfico interestadual\" apresenta desvio gramatical em virtude da flexão do verbo fazer na indicação de tempo decorrido.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo fazer, quando indica tempo decorrido, é impessoal e deve permanecer invariavelmente na 3ª pessoa do singular (\"Faz dois anos que...\"). A flexão no plural (\"Fazem\") constitui erro de concordância verbal.",
+    "id": "928180e1-d546-43ca-bef5-88c6b9922a6c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item quanto à reescrita: A frase \"A maior parte dos motoristas fiscalizados apresentou irregularidades na documentação\" poderia ser corretamente reescrita, sem prejuízo da correção gramatical, como \"A maior parte dos motoristas fiscalizados apresentaram irregularidades na documentação\".",
+    "gabarito": "CERTO",
+    "comentario": "Tratando-se de uma expressão partitiva seguida de especificador no plural (\"dos motoristas\"), a gramática normativa aceita a dupla concordância: tanto a concordância estrito senso com o núcleo do partitivo no singular (\"apresentou\") quanto a concordância atrativa/lógica com o determinante no plural (\"apresentaram\").",
+    "id": "c7317c21-4af9-4600-ab4d-4d2393a4cd98",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Em \"Anexos ao relatório de patrulhamento, seguem as fotos comprobatórias da infração\", a concordância nominal da palavra destacada foi feita de forma inadequada, devendo permanecer no singular (Anexo) por estar antecipada ao substantivo.",
+    "gabarito": "ERRADO",
+    "comentario": "Os termos anexo, incluso e apenso funcionam como adjetivos e devem concordar em gênero e número com o substantivo a que se referem (\"as fotos comprobatórias\"), independentemente de estarem antecipados ou pospostos. Como \"fotos\" está no feminino plural, a flexão correta é \"Anexas\".",
+    "id": "d0eb69a5-c4fd-4a93-bfa0-494b1df813d5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "A inserção de uma vírgula imediatamente após a forma verbal na estrutura \"O núcleo de inteligência da PRF interceptou a carga ilícita\" invalidaria a correção gramatical do período.",
+    "gabarito": "CERTO",
+    "comentario": "Inserir uma vírgula após o verbo \"interceptou\" violaria o princípio basilar de que não se pode separar por pontuação o verbo de seu complemento (objeto direto, neste caso, \"a carga ilícita\"), gerando erro gramatical crasso.",
+    "id": "86627f9c-a893-447a-9d57-5e301f8c7487",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "No fragmento \"Tratam-se de ocorrências graves nas rodovias federais durante o feriado prolongado\", a flexão do verbo no plural infringe a norma-padrão da língua portuguesa.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo tratar, no sentido de abordar ou referir-se, quando acompanhado da partícula se, atua como verbo transitivo indireto (exigindo a preposição de). Nesses casos, o se funciona como índice de indeterminação do sujeito, e o verbo deve obrigatoriamente permanecer na 3ª pessoa do singular (Trata-se de ocorrências...). O termo regido por preposição não pode ser sujeito passivo.",
+    "id": "6501cbde-9dbd-45b8-be79-b25ee3f158dc",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Em \"Os condutores pareciam meios nervosos com a abordagem policial\" ocorre um desvio de concordância nominal, visto que o modificador deveria flexionar-se no plural para concordar com o sujeito.",
+    "gabarito": "ERRADO",
+    "comentario": "A palavra meio, com o sentido de \"um pouco\" (advérbio de intensidade que modifica um adjetivo), é invariável. O correto na norma-padrão é \"pareciam meio nervosos\". A flexão no feminino/plural (meias/meios) só ocorre quando atua como numeral fracionário equivalente a \"metade\".",
+    "id": "8c49401e-df5b-4859-8bf1-66ff5169d19b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue a correção gramatical da frase: \"Ficou decidido que as equipes realizarão barreiras de contenção, bem como o reforço no efetivo será intensificado.\"",
+    "gabarito": "CERTO",
+    "comentario": "A estrutura apresenta orações coordenadas e subordinadas perfeitamente estruturadas. A conjunção correlativa/aditiva \"bem como\" introduz elementos sem gerar quebras sintáticas indevidas, e a pontuação e a concordância verbal de cada oração subordinada e principal obedecem rigorosamente aos padrões da norma culta exigidos pela banca.",
+    "id": "e6faa9ed-40e6-4cbe-b774-c72c48e2d79b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "No trecho \"A equipe técnica visou o documento antes de encaminhá-lo ao setor competente\", o emprego do verbo \"visar\" está em conformidade com a norma-padrão, sendo empregado como transitivo direto com o sentido de conferir ou dar visto.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo visar, quando empregado no sentido de conferir, examinar ou apostar visto (como em documentos, passaportes ou vistos consulares), classifica-se como transitivo direto, dispensando o uso de preposição. A construção está gramaticalmente correta.",
+    "id": "4f879ace-6665-48dd-9f1a-91d79f995cdf",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Na frase \"O policial aspirava o cargo máximo da corporação com afinco\", a regência verbal atende rigorosamente às exigências da gramática normativa.",
+    "gabarito": "ERRADO",
+    "comentario": "O verbo aspirar, no sentido de almejar, desejar ou ter pretensão, é transitivo indireto e exige a preposição a. O correto seria: \"O policial aspirava ao cargo máximo...\". Como transitivo direto, aspirar significa apenas inalar ou sorver.",
+    "id": "5cc977c7-702b-4420-978a-2e3eecaa5982",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "A substituição da expressão \"assistiram ao desfile\" por \"assistiram o desfile\" mantém a correção gramatical e o sentido original do texto, visto que o verbo assistir aceita dupla regência nessa acepção.",
+    "gabarito": "ERRADO",
+    "comentario": "Na acepção de ver, presenciar ou contemplar, o verbo assistir é obrigatoriamente transitivo indireto, regendo a preposição a (assistiram ao desfile). Ele só atua preferencialmente como transitivo direto (sem preposição) quando possui o sentido de prestar assistência ou ajudar.",
+    "id": "061641be-8e32-4bca-8055-5d710bcc5514",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Na frase \"O motorista desobedeceu às normas de trânsito estabelecidas pelo código\", o acento indicativo de crase é obrigatório em virtude da regência do verbo desobedecer e da presença de artigo definido feminino plural.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo desobedecer é transitivo indireto e exige a preposição a. O substantivo feminino normas está no plural e admitiu o artigo feminino plural as. Desse modo, ocorre a fusão da preposição exigida pelo regente com o artigo do regido, justificando plenamente o acento grave obrigatório (às).",
+    "id": "4007cc2f-3aad-4e22-ab57-8104ea6d3732",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Em \"A medida drástica implicará em severas punições aos infratores\", o emprego da preposição \"em\" após o verbo implicar está gramaticalmente correto e alinhado à norma culta.",
+    "gabarito": "ERRADO",
+    "comentario": "No sentido de acarretar, trazer como consequência ou resultar, o verbo implicar é transitivo direto, logo não deve vir acompanhado de preposição. O correto seria: \"A medida drástica implicará severas punições...\".",
+    "id": "19d70b22-aa34-4d65-8633-d05b87d14fce",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "A frase \"Prefiro a fiscalização rigorosa a tolerar irregularidades\" apresenta paralelismo sintático inadequado e viola a regência exigida pelo verbo preferir.",
+    "gabarito": "ERRADO",
+    "comentario": "O verbo preferir rege a estrutura \"preferir isto a aquilo\". Na frase, há o confronto estrutural entre um substantivo (a fiscalização) e uma oração reduzida (a tolerar), o que é aceito na norma-padrão desde que mantida a preposição regida (a). A regência de preferir foi respeitada (alguém prefere algo a outra coisa).",
+    "id": "beb5d015-88d6-48f5-a41c-2966e6d296d8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Na oração \"A delegacia abriu inquérito relativo à investigações de crimes cibernéticos\", o emprego do acento grave indicativo de crase está incorreto.",
+    "gabarito": "CERTO",
+    "comentario": "O nome relativo rege a preposição a (relativo a). No entanto, o substantivo feminino investigações está no plural (às investigações), mas o \"a\" empregado na frase está no singular e desacompanhado de artigo plural explícito (ou seja, há apenas a preposição pura). Regra prática do CEBRASPE: \"A\" no singular antes de palavra no plural = sem crase. O correto seria relativo a investigações.",
+    "id": "5760d7d1-a883-4a48-b5f8-dfd2ac4f2b8a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "O emprego do acento indicativo de crase em \"O patrulhamento ostensivo visa a garantir a segurança nas rodovias federais\" constitui erro de gramática, pois o termo regido é um verbo.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo garantir está no infinitivo. A regra normativa é categórica: é proibido o uso de crase antes de verbos, pois estes não aceitam artigo definido feminino antes de si. Portanto, o \"a\" presente na frase é apenas a preposição pura exigida pelo verbo visar (no sentido de objetivar).",
+    "id": "93527859-8938-4f53-8df8-449ae0f5f4c7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Em \"O agente encaminhou o relatório à chefia imediata\", a supressão do acento indicativo de crase alteraria a correção gramatical do texto.",
+    "gabarito": "CERTO",
+    "comentario": "O verbo encaminhar é transitivo direto e indireto (encaminhar algo a alguém). O substantivo chefia é feminino e admite o artigo a. A supressão do acento grave eliminaria a preposição exigida pelo verbo, resultando em erro de regência verbal e destruindo a fusão gramatical obrigatória.",
+    "id": "3025f482-dc28-415e-86e3-0a8fd222e2f3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Na expressão \"O chefe deu ordens severas a qualquer subordinado presente\", a ausência de crase antes do pronome indefinido \"qualquer\" está em total conformidade com a norma-padrão da língua portuguesa.",
+    "gabarito": "CERTO",
+    "comentario": "Pronomes indefinidos (como qualquer, alguém, tudo) não são precedidos por artigo definido feminino. Logo, embora o verbo dar exija a preposição a (dar algo a alguém), a inexistência do segundo elemento formador (o artigo) impede a ocorrência de crase, tornando a frase correta sem o acento grave.",
+    "id": "26ffb21c-2442-4fdc-942c-6e5bcd6ad3cc",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Considerando o emprego de parônimos na norma-padrão, julgue o item a seguir: Na frase “O laudo pericial serviu para ratificar as suposições iniciais da investigação”, a substituição da forma verbal “ratificar” por retificar preservaria tanto a correção gramatical quanto o sentido original do texto.",
+    "gabarito": "ERRADO",
+    "comentario": "Os verbos ratificar e retificar são parônimos com significados opostos em contextos de validação documental. Ratificar significa confirmar, validar ou corroborar (sentido adequado ao texto, pois o laudo confirma as suposições). Já retificar significa corrigir ou endireitar. Substituir um pelo outro altera profundamente o sentido original da frase, tornando o item incorreto.",
+    "id": "78686100-e09c-4312-ba78-68acffba48a2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "No que se refere às relações semânticas e à substituição de vocábulos em textos oficiais e narrativos, julgue o item a seguir: O termo “iminente”, quando empregado para qualificar uma crise orçamentária, pode ser substituído por eminente sem prejuízo semântico, visto que ambos possuem idêntica aplicação na língua culta.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro reside na confusão entre parônimos. Iminente refere-se a algo que está prestes a acontecer, que é imediato (adequado a uma crise prestes a eclodir). Por sua vez, eminente qualifica o que é superior, ilustre ou de grande destaque (como uma autoridade eminente). Os vocábulos são semanticamente distintos e não intercambiáveis.",
+    "id": "2196a577-9e58-433d-878f-157f5c6b1980",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Com base nos mecanismos de coesão lexical e semântica, julgue o item: A substituição da expressão “veio ao encontro dos interesses da corporação” por veio de encontro aos interesses da corporação mantém inalterado o sentido de harmonia e aprovação expresso no enunciado original.",
+    "gabarito": "ERRADO",
+    "comentario": "A locução prepositiva \"ao encontro de\" denota acordo, harmonia, convergência ou favorabilidade. Em contrapartida, \"de encontro a\" expressa oposição, choque, colisão ou desfavorabilidade. Portanto, a alteração modifica o sentido original de concordância para uma acepção de conflito ou oposição.",
+    "id": "e923b36f-4582-45dd-8461-e52c8e448116",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Acerca da polissemia e da variação semântica contextual, julgue o item a seguir: Em um texto jornalístico, o vocábulo “operação” assume acepções distintas conforme seja aplicado a uma intervenção cirúrgica, a uma manobra militar ou a uma transação financeira, o que caracteriza o fenômeno da polissemia.",
+    "gabarito": "CERTO",
+    "comentario": "A polissemia é a propriedade legítima de uma mesma unidade lexical (com uma única raiz etimológica) expandir seus significados de acordo com o contexto de atuação. A palavra \"operação\" mantém sua matriz conceitual de \"ação coordenada para atingir um fim\", mas atualiza conteúdos semânticos específicos na medicina, nas forças armadas e na economia.",
+    "id": "cefca154-c81a-4e15-a11a-301348e01baf",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "No que tange à distinção entre sentido literal e figurado, julgue o item a seguir: Na oração “O recém-empossado policial demonstrou pulso de ferro diante das pressões externas”, a expressão destacada opera em registro conotativo, expressando firmeza de caráter e rigor na conduta por meio de uma metáfora.",
+    "gabarito": "CERTO",
+    "comentario": "O enunciado emprega o termo \"pulso de ferro\" não em sua acepção denotativa (um membro físico feito do metal ferro), mas de maneira figurada (conotativa), estabelecendo uma relação de semelhança (metáfora) para indicar rigidez moral e autoridade inabalável.",
+    "id": "c2fa4218-71d7-4766-b9c9-1b47975167a5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Com relação à precisão lexical e substituição de termos, julgue o item a seguir: A substituição do verbo “descriminar” por discriminar na frase “O colegiado reuniu-se para descriminar a conduta do agente público sob investigação” preserva rigorosamente o sentido pretendido pela norma culta.",
+    "gabarito": "ERRADO",
+    "comentario": "Os parônimos apresentam divergência semântica crítica. Descriminar significa desculpabilizar, tirar a culpa ou absolver de um crime. Discriminar, por sua vez, significa diferenciar, separar ou discernir (e, por extensão, discriminar no sentido pejorativo de preconceito). No contexto de analisar a conduta de um investigado para apurar responsabilidades, o termo adequado seria avaliar ou discriminar detalhadamente os atos, mas o emprego de descriminar alteraria o sentido para uma absolvição prévia.",
+    "id": "83eec274-0173-4ca6-9143-0f981cd21604",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Estrutura morfossintática do período",
+    "pergunta": "Julgue o item a seguir com base nas regras de substituição vocabular em textos dissertativos: O segmento “medidas que visam ao desenvolvimento regional” pode ser corretamente reescrito como “medidas que aspiram o desenvolvimento regional”, mantendo-se inalterados a regência e o sentido original.",
+    "gabarito": "ERRADO",
+    "comentario": "O verbo aspirar, no sentido de almejar ou desejar, rege preposição obrigatória com a partícula \"a\" (transitivo indireto: aspirar ao desenvolvimento), assim como o verbo visar no sentido de objetivo (visar ao desenvolvimento). No entanto, o trecho original utiliza o verbo visar com regência correta (visam ao). Caso se substitua por aspirar, a regência exige a preposição, mas o erro do item está em desconsiderar que a construção original já possuía a preposição correta (visam ao) e a equivalência semântica entre \"visar a\" e \"aspirar a\" exige a manutenção da preposição. Na assertiva, a ausência de crase ou preposição após \"aspiram\" (caso estivesse omitida) geraria erro gramatical, ou se a banca considerou a troca direta, o verbo aspirar exigiria \"aspiram ao\". De todo modo, a regência exige ajuste obrigatório da preposição.",
+    "id": "60725246-15ce-43bf-a115-a864a91eb2c1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "No tocante às estratégias de coesão lexical por substituição de hiperônimos e hipônimos, julgue o item a seguir: O emprego da palavra “veículo” para retomar o termo específico “motocicleta” em um parágrafo descritivo constitui um mecanismo legítimo de coesão referencial por substituição lexical mediante o uso de hiperônimo.",
+    "gabarito": "CERTO",
+    "comentario": "O hiperônimo é o termo de sentido mais abrangente que engloba outros mais específicos (hipônimos). \"Veículo\" é hiperônimo de \"motocicleta\", \"carro\" e \"caminhão\". Utilizar um hiperônimo para retomar um hipônimo evita repetições vocabulares excessivas e garante a progressão e a coesão referencial do texto.",
+    "id": "b6ec8490-8686-4b07-aec4-7d2681b66606",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "A respeito do uso de homônimos e parônimos em provas de proficiência linguística, julgue o item a seguir: As formas verbais “emergir” e “imergir” comportam-se como homônimas perfeitas em virtude da semelhança gráfica, embora apresentem significados complementares na descrição de deslocamentos verticais.",
+    "gabarito": "ERRADO",
+    "comentario": "Os vocábulos emergir e imergir não são homônimos perfeitos (homógrafos e homófonas), tampouco homônimos em geral; eles são parônimos, pois possuem grafias e pronúncias parecidas, mas distintas, além de raízes etimológicas diferentes. Enquanto emergir significa vir à tona, imergir significa afundar ou mergulhar.",
+    "id": "1d827768-9740-4dde-ba45-057eb31f5b72",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "Julgue o item a seguir considerando a adequação vocabular e o nível de formalidade exigido pelo CEBRASPE: A substituição do adjetivo “vultoso” por vultuoso no fragmento “A operação policial gerou um vultoso volume de apreensões na rodovia” preserva a correção gramatical e o sentido original do texto.",
+    "gabarito": "ERRADO",
+    "comentario": "Trata-se de erro clássico de parônimos. Vultoso significa volumoso, de grande proporção ou vulto (aplicado perfeitamente a volumes expressivos de apreensões). Por outro lado, vultuoso é um termo médico que qualifica a congestão da face, aspecto avermelhado ou inchado do rosto (como em \"face vultuosa\"). A troca de um pelo outro gera impropriedade semântica absoluta e inaceitabilidade na norma-padrão.",
+    "id": "3347cb43-c9a0-45f5-b422-8d6129af4ef9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"Embora os índices de criminalidade rodoviária tenham apresentado redução no último trimestre, as autoridades de trânsito mantêm o estado de alerta nas rodovias federais.\"\n\nJulgue o item a seguir: No período acima, a substituição da conjunção “Embora” por “Ainda que” preservaria tanto a correção gramatical quanto o sentido original do texto.",
+    "gabarito": "CERTO",
+    "comentario": "A conjunção “Embora” possui valor concessivo, introduzindo uma oração subordinada adverbial concessiva que expressa um fato contrário à oração principal, mas incapaz de anulá-lo. O vocábulo “Ainda que” é uma locução conjuntiva concessiva equivalente, amplamente intercambiável com “embora” na norma-padrão. Portanto, a substituição mantém intactas tanto a correção gramatical quanto a relação lógico-semântica de concessão.",
+    "id": "db669fb4-673f-4d73-bbe4-fa9f63bad195",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"O policial rodoviário constatou que o veículo circulava com pneus desgastados e solicitou a imediata regularização da situação.\"\n\nJulgue o item a seguir: A reescrita do trecho como “Constatou-se, pelo policial rodoviário, que o veículo circulava com pneus desgastados...” preserva a correção gramatical e a voz verbal original do período.",
+    "gabarito": "ERRADO",
+    "comentario": "Na frase original, o verbo “constatou” está na voz ativa (“O policial rodoviário constatou...”). Na proposta de reescrita, ao utilizar a estrutura “Constatou-se”, formou-se uma voz passiva sintética (pronominal), em que o índice de indeterminação do sujeito ou partícula apassivadora altera a regência e a estrutura sintática da voz verbal. Além disso, a conversão incorreta do agente da passiva introduzida por “por” (ou “pelo”) gera inadequação morfossintática e estilística na norma culta para esse tipo de estrutura apassivada.",
+    "id": "84b2858f-97af-43a5-9d43-3c64005a1b88",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"As equipes de fiscalização atuaram rigorosamente para que fossem coibidas as irregularidades no transporte de cargas perigosas.\"\n\nJulgue o item a seguir: Estariam mantidos a correção gramatical e o sentido original caso a oração final “para que fossem coibidas” fosse substituída por “a fim de coibir”.",
+    "gabarito": "CERTO",
+    "comentario": "A expressão “para que” introduz uma oração subordinada adverbial final reduzida ou desenvolvida que expressa propósito/finalidade. A locução prepositiva “a fim de” seguida de verbo no infinitivo (“coibir”) constitui uma redução equivalente de oração final, mantendo perfeitamente o sentido pretendido de objetivo e preservando a correção gramatical sem qualquer desvio normativo.",
+    "id": "da152e6f-9805-475e-9773-5beca4c43848",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"O condutor cuja CNH estava vencida foi autuado em flagrante durante a blitz na rodovia.\"\n\nJulgue o item a seguir: Caso o trecho fosse reescrito como “O condutor, a qual a CNH estava vencida, foi autuado...”, a estrutura estaria gramaticalmente correta, pois o pronome relativo concordaria com o termo feminino “CNH”.",
+    "gabarito": "ERRADO",
+    "comentario": "O pronome relativo cujo (e suas flexões, como cujos, cuja, cujas) é exclusivo para estabelecer relação de posse e concorda em gênero e número com o objeto possuído (o termo subsequente, CNH). Contudo, a estrutura sintática exige que o pronome relativo adequado para retomar o possuidor antecedente com noção de posse seja obrigatoriamente cujo (ou da qual se reestruturada a frase). O uso de “a qual” isolado destrói a coesão referencial de posse e gera erro grave de regência e concordância relativa.",
+    "id": "1d035cc6-965f-45fb-8e1a-434c33380698",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"Caso ocorram fortes chuvas na pista, a velocidade máxima permitida deverá ser reduzida preventivamente.\"\n\nJulgue o item a seguir: A substituição da conjunção “Caso” por “Desde que” preservaria integralmente o sentido condicional e a correção gramatical do texto.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora “Caso” seja uma conjunção estritamente condicional, a expressão “Desde que”, embora possa denotar condição, assume frequentemente valor restritivo ou temporal com forte nuance de simultaneidade/proporção dependendo do tempo verbal, gerando alteração semântica sutil. Mais importante: no rigor da tipologia de conectivos do CEBRASPE, a troca altera o eixo hipotético puro (“caso ocorram” = eventualidade futura incerta) para uma exigência de pre-requisito (“desde que” = na condição estrita de que ocorram), o que modifica o sentido original pretendido pelo autor.",
+    "id": "f388a67b-1216-4e4b-a69f-9c819ee14990",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"O projeto de segurança viária visa à modernização dos radares eletrônicos nas rodovias federais.\"\n\nJulgue o item a seguir: Sem prejuízo da correção gramatical e do sentido original, o trecho destacado poderia ser reescrito como “...visa a modernização dos radares...”, com a supressão do sinal indicativo de crase.",
+    "gabarito": "ERRADO",
+    "comentario": "O verbo visar, no sentido de ter por objetivo ou finalidade (como empregado no texto), é transitivo indireto e rege a preposição “a”. O substantivo feminino “modernização” é precedido pelo artigo definido “a”. A fusão da preposição exigida pelo verbo com o artigo que determina o substantivo resulta obrigatoriamente no acento indicativo de crase (à). A supressão do acento provocaria incorreção gramatical por falha na regência verbal.",
+    "id": "acd0b825-e366-4d95-855a-74b5462a594a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "\"Muitos motoristas ignoram as normas de segurança; por conseguinte, aumentam os índices de acidentes graves.\"\n\nJulgue o item a seguir: A coesão sequencial e o sentido original do período seriam mantidos caso o articulador “por conseguinte” fosse substituído por “portanto” ou “logo”.",
+    "gabarito": "CERTO",
+    "comentario": "O articulador “por conseguinte” exerce função coordenativa conclusiva. “Portanto” e “logo” são conjunções coordenativas conclusivas clássicas, plenamente sinônimas e intercambiáveis na coesão sequencial, preservando rigorosamente o sentido de consequência lógica decorrente da oração anterior.",
+    "id": "3a5f7a49-e87c-4b40-85e9-0422f0070477",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+    "pergunta": "\"O policial efetuou a abordagem do veículo suspeito na alça de acesso ao posto policial.\"\n\nJulgue o item a seguir: Caso a estrutura fosse reescrita na voz passiva analítica como “A abordagem do veículo suspeito foi efetuada pelo policial na alça de acesso ao posto policial”, a correção gramatical e os sentidos originais seriam integralmente preservados.",
+    "gabarito": "CERTO",
+    "comentario": "Trata-se de uma conversão perfeita da voz ativa para a voz passiva analítica. O objeto direto (“a abordagem...”) virou sujeito paciente (“A abordagem... foi efetuada”); o sujeito da ativa (“O policial”) transformou-se no agente da passiva (“pelo policial”); e o adjunto adverbial de lugar manteve-se inalterado. Não há qualquer desvio gramatical ou distorção semântica.",
+    "id": "a41e706c-2e38-432f-9737-45f3af79b55c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "\"A autoridade policial despachou favoravelmente o requerimento apresentado pelo condutor autuado.\"\n\nJulgue o item a seguir: A substituição do verbo “despachou” por “deferiu” no contexto apresentado preserva a correção gramatical e o sentido original do enunciado.",
+    "gabarito": "CERTO",
+    "comentario": "No âmbito jurídico e administrativo, o ato de despachar favoravelmente um pedido equivale estritamente ao verbo deferir (conceder, atender, despachar favoravelmente). Os parônimos e sinônimos contextuais aplicados demonstram equivalência semântica exata, sem prejuízo à norma culta.",
+    "id": "ec77998c-a59c-4581-b19d-d32257337f9f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+    "pergunta": "\"O excesso de velocidade nas rodovias implica riscos iminentes à vida dos usuários.\"\n\nJulgue o item a seguir: Caso a palavra “iminentes” fosse substituída por “eminentes”, a correção gramatical do texto seria mantida, embora houvesse alteração radical de sentido.",
+    "gabarito": "ERRADO",
+    "comentario": "A troca de parônimos altera o sentido e invalida a adequação semântica e gramatical ao contexto. Iminente significa aquilo que está prestes a acontecer, que é imediato (adequado a “riscos iminentes”). Já eminente significa algo elevado, ilustre, superior (aplicável a pessoas notáveis, como um “eminente jurista”). A substituição gera inadequação vocabular severa, tornando o item incorreto.",
+    "id": "fa2a2a1d-2132-44b9-8f20-e6b9940cd49f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "A impessoalidade, atributo essencial da redação oficial, materializa-se na elaboração de expedientes sempre em nome do serviço público, devendo a linguagem afastar quaisquer impressões individuais ou marcas de subjetividade do emissor.",
+    "gabarito": "CERTO",
+    "comentario": "O texto reproduz fielmente a diretriz do manual oficial quanto ao princípio da impessoalidade. Os expedientes administrativos não expressam opiniões pessoais ou emoções de quem os redige, mas traduzem a vontade e o interesse estritamente estatais e coletivos.",
+    "id": "4a5eaa29-0e34-4dff-b9d1-b2bb4a2b995b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Nas comunicações oficiais regidas pelo Padrão Ofício, a concordância verbal com os pronomes de tratamento deve ser feita na segunda pessoa do plural, em consonância com a origem direta do interlocutor a quem se destina a mensagem.",
+    "gabarito": "ERRADO",
+    "comentario": "O item apresenta um erro clássico cobrado pela banca. Embora os pronomes de tratamento (Vossa Excelência, Vossa Senhoria) refiram-se à segunda pessoa (com quem se fala), a concordância gramatical do verbo e dos pronomes possessivos deve ser feita obrigatoriamente na terceira pessoa (ele/ela, seu/sua).",
+    "id": "672f02eb-0aaf-4a0d-85a7-23d7688f59d6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Com a unificação promovida nas edições recentes dos manuais de redação da administração pública federal, as distinções formais entre aviso, ofício e memorando foram abolidas, passando a adotar-se o termo ofício de maneira uniforme para todas essas finalidades.",
+    "gabarito": "CERTO",
+    "comentario": "Perfeito. A terceira edição do manual oficial aboliu a separação baseada na antiga tipologia funcional entre aviso, ofício e memorando, adotando a nomenclatura única de \"ofício\" sob o conceito abrangente de Padrão Ofício.",
+    "id": "773ced8d-dde1-4253-840f-1988a17a7251",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O vocativo empregado no início das comunicações oficiais é um elemento sintático integrante da oração principal e, por essa razão, deve ser isolado por dois-pontos, dispensando o uso de vírgula.",
+    "gabarito": "ERRADO",
+    "comentario": "O vocativo é um termo extrassintático (elemento não oracional de chamamento ou invocação) e, segundo a gramática normativa e as regras de redação oficial, deve ser sempre seguido de vírgula, e nunca de dois-pontos.",
+    "id": "95c87901-2184-4c6a-84d7-94ad796f4c84",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Por constituir um meio de comunicação digital de alta celeridade e amplo uso corporativo, o correio eletrônico oficial dispensa a observância da norma padrão da língua, admitindo o uso de abreviações informais e ícones emocionais no corpo da mensagem.",
+    "gabarito": "ERRADO",
+    "comentario": "O e-mail institucional submete-se integralmente aos rigores da Redação Oficial. O fato de ser um meio eletrônico não flexibiliza a exigência de formalidade, impessoalidade e uso da norma padrão, sendo expressamente vedados o uso de abreviações de internet (vc, pq), gírias e emoticons.",
+    "id": "2d9e172a-8d7f-4e53-bd52-6315cc8765ce",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "De acordo com as normas de formatação do Padrão Ofício, a numeração das páginas constitui um elemento obrigatório que deve constar centralizado no rodapé de todas as folhas do documento, inclusive na capa e na primeira página.",
+    "gabarito": "ERRADO",
+    "comentario": "A numeração de páginas não é obrigatória em todas as folhas; ela é exigida estritamente a partir da segunda página da comunicação, devendo ser posicionada de forma centralizada no rodapé.",
+    "id": "de8ce3b0-0c97-46f6-818a-a8bd3978de9b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O fecho padronizado \"Respeitosamente\" deve ser empregado nas comunicações oficiais dirigidas a autoridades de hierarquia superior à do remetente, abrangendo expressamente os expedientes remetidos ao Presidente da República.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está rigorosamente correta. O fecho Respeitosamente aplica-se a autoridades superiores ao emissor, o que engloba de forma explícita o Presidente da República. Para autoridades de mesma hierarquia ou inferior, utiliza-se Atenciosamente.",
+    "id": "a412bf1f-4cb0-4ecb-bedf-aa21f4dd82fa",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Para que uma mensagem de correio eletrônico (e-mail) enviada por órgão público possua valor documental equivalente ao documento original impresso, faz-se necessária a adoção de certificação digital compatível com os padrões da ICP-Brasil.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme estipulado com base na legislação de regência (Medida Provisória n. 2.200-2/2001) incorporada pelo manual oficial, o reconhecimento do e-mail institucional como documento original com plena validade jurídica exige imperativamente a certificação digital pela infraestrutura oficial (ICP-Brasil).",
+    "id": "fd5ac29e-48c3-4c47-8c65-ac15e9f6c482",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Na identificação do signatário de um documento oficial, caso a autoridade emissora seja do sexo feminino, o respectivo cargo deve sofrer a devida flexão para o gênero feminino, garantindo a correção gramatical e a precisão do registro.",
+    "gabarito": "CERTO",
+    "comentario": "A regra oficial determina que, ao identificar o signatário (nome e cargo), o cargo ocupado por pessoa do sexo feminino deve obrigatoriamente flexionar-se no gênero feminino (por exemplo, Diretora-Geral ou Coordenadora Administrativa).",
+    "id": "a613bf84-4afa-46a7-9ed2-dba487505977",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "A inclusão de termos como \"informatividade\" e \"naturalidade\" entre as exigências estruturais do Manual de Redação da Presidência da República configura inovação recente que amplia o escopo dos atributos clássicos da redação pública.",
+    "gabarito": "ERRADO",
+    "comentario": "Esta é uma pegadinha recorrente da banca. Os atributos oficiais da redação pública limitam-se àqueles consagrados no manual (COCCIFU). Termos como \"informatividade\" e \"naturalidade\" não constam no rol oficial e invalidam qualquer assertiva que os aponte como diretrizes da Redação Oficial.",
+    "id": "fdec44b7-1ed8-4c25-8317-cf8af9aea6be",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O atributo da concisão, essencial aos textos oficiais, fundamenta-se na economia de pensamento e autoriza a eliminação de trechos densos e passagens substanciais que apresentem maior complexidade técnica, de modo a tornar a leitura mais rápida para o cidadão.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto porque distorce o conceito de concisão. No Manual de Redação da Presidência da República, a concisão é definida como a qualidade de transmitir o máximo de informações com o mínimo de palavras. Contudo, o texto ressalta expressamente que a concisão não se confunde com economia de pensamento, sendo terminantemente proibida a eliminação de passagens substanciais ou dados fundamentais para reduzir o tamanho do documento. O corte restringe-se a palavras inúteis e redundâncias.",
+    "id": "2f0b47d4-ed7d-43f0-8b48-c15e30dc64df",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "A exigência de impessoalidade na redação oficial reflete-se na ausência de marcas de individualidade de quem emite o documento, uma vez que a comunicação é sempre formalizada em nome do serviço público e voltada ao atendimento do interesse geral dos cidadãos.",
+    "gabarito": "CERTO",
+    "comentario": "O item reproduz fielmente a diretriz de impessoalidade prevista no manual de regência. A impessoalidade elimina impressões individuais, subjetivismo e juízos de valor pessoais, ancorando a produção documental na vontade estatal e no interesse coletivo, independentemente da autoridade ou do servidor que redija ou assine o expediente.",
+    "id": "8963d8a4-590e-4d34-a648-6528bcc41654",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O uso da norma padrão da língua portuguesa nos atos normativos e expedientes oficiais implica a adoção de um registro formal, culto e desprovido de regionalismos, o que, por sua vez, valida o emprego de jargões burocráticos e fórmulas sintáticas arcaicas para conferir maior solenidade ao texto público.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro do item está na segunda metade. Embora a redação oficial exija o uso da norma padrão e repudie regionalismos, o Manual de Redação da Presidência da República estabelece expressamente que o jargão burocrático e os padrões arcaicos de construção de frases devem ser evitados, pois limitam a compreensão do cidadão e ferem o princípio da clareza.",
+    "id": "06b7982b-976b-4536-bb7f-a23d3c0309da",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Caso um documento oficial apresente termos técnicos indispensáveis à exatidão da matéria tratada, o redator deve explicitar o seu significado no próprio texto ou assegurar que sejam de compreensão acessível, preservando assim o atributo da clareza.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. A regra geral da clareza prioriza palavras e expressões simples em seu sentido comum; no entanto, quando o texto versar sobre assunto técnico de uso inevitável, é obrigatório explicitar os conceitos, termos técnicos e siglas, garantindo que o receptor (que pode ser um cidadão leigo) compreenda integralmente a mensagem veiculada.",
+    "id": "62a51d8a-7168-4a18-a9bc-314d93824093",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Entre as qualidades que caracterizam a redação oficial, encontram-se a objetividade, a clareza, a precisão e a informatividade, sendo esta última o atributo responsável por mensurar a densidade de dados estatísticos inseridos no corpo do expediente.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto porque insere o termo \"informatividade\" no rol dos atributos oficiais. O manual de referência estabelece um conjunto fechado de atributos (clareza, precisão, objetividade, concisão, coesão, coerência, impessoalidade, formalidade, padronização e uso da norma padrão). A informatividade não integra essa taxonomia oficial.",
+    "id": "e5db811b-6a6f-4a08-9f81-e3ceaf62fd34",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O atributo da precisão complementa a clareza e manifesta-se, entre outros fatores, pela escolha de termos que evitem a duplicidade de interpretações e pela restrição ao uso de sinonímia com propósitos meramente estilísticos ou ornamentais.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto e alinhado aos fundamentos da precisão textual. Enquanto textos literários buscam a variação vocabular para criar efeitos estéticos, o texto oficial veda o uso de sinônimos puramente estilísticos quando estes puderem gerar imprecisão conceitual ou duplo sentido, priorizando o rigor técnico e a univocidade dos termos.",
+    "id": "11fbf89b-7204-43ed-9ae8-770d9dc2940d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "A padronização das comunicações oficiais é um aspecto estético secundário, de modo que os diferentes órgãos da administração pública federal possuem total autonomia para alterar a diagramação, as fontes e os modelos de documentos conforme o estilo de seus dirigentes.",
+    "gabarito": "ERRADO",
+    "comentario": "O item contradiz diretamente a doutrina oficial. A padronização não é acessória nem secundária; ela decorre da unidade institucional da Administração Pública. O respeito aos padrões de diagramação, à identidade visual e à tipografia estabelecidos no manual garante legibilidade, segurança jurídica e uniformidade aos atos do Estado.",
+    "id": "5d51d40a-b31b-4d8a-ac5e-1c022aeac35f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O uso de expressões de cunho pessoal, afetivo ou confessional é estritamente vedado nos expedientes oficiais, visto que o universo temático das comunicações da administração pública cinge-se a matérias de interesse público e coletivo.",
+    "gabarito": "CERTO",
+    "comentario": "Item correto. Em decorrência direta do princípio da impessoalidade, a redação oficial não comporta manifestações de cunho subjetivo, emocional ou particular (como ocorre em cartas pessoais ou crônicas literárias), restringindo-se estritamente à esfera das atribuições institucionais e do interesse público.",
+    "id": "1f4e7101-215a-41ba-a8ac-91b12014621c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "Para que se atinja o atributo da objetividade, recomenda-se que o redator organize o texto de forma a ir diretamente ao ponto central da mensagem, distinguindo e hierarquizando as ideias fundamentais daquelas secundárias que não agregam relevância à comunicação.",
+    "gabarito": "CERTO",
+    "comentario": "O item descreve com exatidão a recomendação metodológica da objetividade. Ser objetivo exige planejamento prévio do emissor para identificar o núcleo da mensagem, estruturando as informações principais e descartando dados secundários irrelevantes que apenas gerem ruído na comunicação.",
+    "id": "d961ab88-7766-4824-b351-f589e92df176",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LÍNGUA PORTUGUESA",
+    "topico_edital": "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+    "pergunta": "O emprego da primeira pessoa do plural (\"nós\") em comunicações oficiais compromete irremediavelmente a impessoalidade do texto, configurando desvio obrigatório em qualquer expediente emitido por órgãos públicos.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto. O uso do \"nós\" (plural institucional ou de modéstia) é plenamente aceito e recorrente em documentos oficiais (como ofícios e exposições de motivos), desde que o emissor esteja se posicionando legitimamente em nome da instituição pública que representa, mantendo o teor impessoal e isento de marcas puramente individuais.",
+    "id": "871ed255-381d-44d1-ad28-01b40be82810",
+    "prova": "inédita"
   }
 ]
