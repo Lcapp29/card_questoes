@@ -6748,5 +6748,635 @@
     "comentario": "O item está incorreto. O uso do \"nós\" (plural institucional ou de modéstia) é plenamente aceito e recorrente em documentos oficiais (como ofícios e exposições de motivos), desde que o emissor esteja se posicionando legitimamente em nome da instituição pública que representa, mantendo o teor impessoal e isento de marcas puramente individuais.",
     "id": "871ed255-381d-44d1-ad28-01b40be82810",
     "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A formação histórica do território brasileiro caracterizou-se por uma nítida separação funcional entre o espaço rural e o urbano, de modo que, até a consolidação da industrialização em meados do século XX, a agricultura nacional operava de forma totalmente autônoma em relação às cidades e aos centros fabris.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto porque a agricultura brasileira, mesmo nos períodos anteriores à industrialização plena (como no período colonial ou na República Velha), mantinha laços de dependência e articulação com as cidades portuárias e núcleos manufatureiros locais (a exemplo dos engenhos). Com a industrialização a partir de 1930 e a posterior modernização agrícola, essa articulação aprofundou-se em uma interdependência estrutural, na qual o campo passou a consumir insumos industriais e a abastecer o mercado urbano, invalidando a ideia de autonomia absoluta ou isolamento setorial.",
+    "id": "4f9152f8-e080-49e8-b341-5584a374f5c4",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "Os Complexos Agroindustriais (CAIs) representam uma etapa avançada da integração econômica, estruturando-se em cadeias produtivas que articulam desde a pesquisa científica e a produção de insumos industriais até o beneficiamento, a logística de transporte e a comercialização global dos produtos agropecuários.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. Os CAIs refletem exatamente a superação do conceito tradicional de agricultura isolada. Eles integram o setor montante (indústrias de máquinas, fertilizantes e biotecnologia localizadas nas cidades), a produção rural propriamente dita (\"dentro da porteira\") e o setor jusante (indústrias de processamento, frigoríficos, armazéns e redes de exportação), formando uma rede altamente interdependente e competitiva.",
+    "id": "bf857c9c-cde7-4408-8bd5-14108279d734",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A modernização da agricultura brasileira ocorrida a partir da década de 1960, marcada pela difusão de pacotes tecnológicos e pelo apoio estatal por meio de crédito subsidiado e da criação da Embrapa, distribuiu-se de maneira homogênea e igualitária por todas as regiões do país, erradicando as desigualdades estruturais no campo.",
+    "gabarito": "ERRADO",
+    "comentario": "Pegadinha clássica do CEBRASPE. A modernização agrícola (conhecida como modernização conservadora) foi altamente seletiva e concentradora, priorizando as grandes propriedades voltadas para a exportação e as regiões com melhor infraestrutura prévia (sobretudo o Centro-Sul). O processo aprofundou as desigualdades regionais e sociais, marginalizou a agricultura familiar e gerou forte concentração fundiária, em vez de promover uma distribuição homogênea ou igualitária.",
+    "id": "bf6357c8-ffd6-427d-b993-bd90e1efb134",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O fenômeno geográfico conhecido como \"urbanização do rural\" manifesta-se pela incorporação de elementos tecnológicos, padrões de consumo e fluxos urbanos e industriais no espaço agrário, redefinindo as funções das cidades médias do interior, que passam a atuar como polos de apoio à produção agroindustrial.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. Com o avanço do agronegócio moderno e a tecnificação do campo, as fronteiras espaciais entre o rural e o urbano tornaram-se fluidas. Cidades médias do interior (como Rondonópolis-MT e Rio Verde-GO) assumiram funções logísticas, financeiras e de beneficiamento essenciais, consolidando o conceito de \"urbanização do rural\" pela forte inserção de lógica empresarial e industrial nas atividades agropecuárias.",
+    "id": "9ba87e8c-8d14-4ad3-a972-5f8276fea14e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "No âmbito da geopolítica do território brasileiro, a atuação da Polícia Rodoviária Federal (PRF) restringe-se estritamente ao policiamento preventivo de trânsito e à aplicação de infrações nas rodovias federais, não possujući qualquer interface com a dinâmica de circulação de riquezas ou com a proteção dos corredores de exportação do agronegócio.",
+    "gabarito": "ERRADO",
+    "comentario": "Item incorreto. A atuação da PRF possui profundo impacto geopolítico e econômico. Como o Brasil possui uma matriz de transportes fortemente concentrada no modal rodoviário, a PRF desempenha um papel central na segurança, fiscalização e fluidez dos corredores logísticos e rotas de escoamento de commodities (como a BR-163), combatendo o roubo de cargas e garantindo a integridade da infraestrutura crítica para a economia nacional.",
+    "id": "aa44c31e-d1cb-44ad-9df8-89569a6070b7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A industrialização brasileira por Substituição de Importações (ISI), acelerada a partir da Revolução de 1930, alterou a dinâmica econômica ao transformar a agricultura em um pilar de sustentação para o mercado interno, fornecendo matérias-primas essenciais para a indústria de bens de consumo não duráveis e consumindo manufaturados nacionais.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. A partir de 1930, com a crise do modelo cafeeiro e a retração externa, o Brasil voltou-se para o desenvolvimento do mercado interno via ISI. A agricultura adaptou-se a esse novo eixo, fornecendo gêneros alimentícios para a população urbana em crescimento e matérias-primas (como algodão para o setor têxtil e produtos agrícolas para a indústria alimentícia), além de absorver gradualmente implementos industriais.",
+    "id": "988c8200-d8af-404f-a940-2ef91ff17139",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "A desconcentração industrial recente e a expansão do agronegócio para as regiões Centro-Oeste e Norte do país implicaram a superação definitiva das disparidades históricas nacionais, eliminando a centralidade econômica e de comando financeiro exercida pelas metrópoles do Sudeste.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto porque comete um exagero conceitual comum nas provas do CEBRASPE. Embora tenha ocorrido uma importante desconcentração produtiva e a emergência de novos polos agroindustriais no interior, as metrópoles do Sudeste (especialmente São Paulo) mantêm a supremacia sobre os centros de comando financeiro, corporativo, tecnológico e de decisão estratégica do país, persistindo as assimetrias regional históricas.",
+    "id": "4733a370-801f-4fe4-94c1-fd52901ad328",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O processo de modernização conservadora do campo, ao introduzir a mecanização intensiva e o uso sistêmico de insumos químicos na agricultura, gerou como consequência social direta a redução drástica da necessidade de mão de obra rural, impulsionando o êxodo rural e o crescimento desordenado das periferias urbanas.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. A substituição do trabalho humano por tratores, colheitadeiras e defensivos químicos aumentou a produtividade agrícola por hectare, mas reduziu drasticamente a absorção de força de trabalho no campo. Esse fator provocou um intenso e desordenado êxodo rural, direcionando milhões de trabalhadores para os centros urbanos, onde o mercado de trabalho muitas vezes não conseguiu absorvê-los formalmente, gerando expansão da informalidade e periferização.",
+    "id": "be1604ca-dfa5-4c8f-af54-76e9d8edbf6d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A inserção do Brasil nas cadeias globais de valor por meio do agronegócio contemporâneo garantiu a plena autonomia tecnológica do país, tornando o parque industrial nacional imune às flutuações de preços internacionais de insumos e commodities agrícolas.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto. Apesar de o Brasil figurar como uma potência agroexportadora global, o setor apresenta forte vulnerabilidade estrutural: há expressiva dependência da importação de insumos tecnológicos de alto valor agregado (como fertilizantes químicos e princípios ativos defensivos). Além disso, a economia permanece altamente exposta à volatilidade dos preços internacionais das commodities e às exigências de mercados externos.",
+    "id": "4ed335fa-bf91-4227-b753-269ca719049b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "Os circuitos espaciais da produção no Brasil contemporâneo evidenciam que a infraestrutura logística — composta por rodovias, ferrovias, hidrovias, portos e armazéns — é um elemento estruturante que condiciona a competitividade econômica e a articulação coesa entre as regiões produtoras e os centros consumidores.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. A eficiência da agroindústria moderna e da divisão interregional do trabalho é indissociável da infraestrutura de circulação. Os circuitos espaciais conectam as áreas de cultivo intensivo (como o Cerrado) aos portos exportadores por meio de eixos logísticos integrados, sendo fundamentais para viabilizar o escoamento da produção em escala continental com menores custos operacionais.",
+    "id": "518bcac7-e67d-4c4e-8337-d8d91bcd31de",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O processo de urbanização brasileiro, intensificado a partir da segunda metade do século XX, caracterizou-se pela transição de um perfil predominantemente agrário para um cenário urbano consolidado, sendo correto afirmar que a urbanização mede o aumento quantitativo e proporcional da população residente nas cidades em relação ao total do país.",
+    "gabarito": "CERTO",
+    "comentario": "O item conceitua com precisão técnica a urbanização, que expressa exatamente a relação percentual entre o contingente demográfico urbano e a população total, diferindo do mero crescimento físico das cidades (crescimento urbano). Com mais de 87% da população em áreas urbanas segundo o Censo do IBGE, o Brasil reflete plenamente essa transição demográfica estrutural.",
+    "id": "bdf82e92-f7f2-43bd-bad8-bd007a947d67",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "A Teoria Neomalthusiana, formulada em meados do século XX, inova em relação à teoria malthusiana original ao sustentar que o crescimento demográfico acelerado nos países em desenvolvimento atua como o principal fator causador da pobreza, da miséria e da degradação ambiental, defendendo, por conseguinte, a intervenção estatal por meio de políticas de controle de natalidade.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva descreve perfeitamente o núcleo da Teoria Neomalthusiana. Enquanto Malthus focava na escassez estrita de alimentos frente à progressão geométrica populacional, os neomalthusianos expandiram o escopo para a pressão sobre os recursos naturais globais e o subdesenvolvimento socioeconômico, propondo ativamente o planejamento familiar compulsório e o controle populacional por parte dos governos.",
+    "id": "491bbaab-1ae1-48a7-a90d-d4a816986300",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O fenômeno conhecido como movimento pendular refere-se ao deslocamento sazonal de trabalhadores da pecuária extensiva que acompanham os rebanhos entre o sertão nordestino e o Pantanal em busca de pastagens naturais durante os períodos de estiagem.",
+    "gabarito": "ERRADO",
+    "comentario": "O enunciado descreve a transumância (migração sazonal ligada à pecuária e ao clima), e não o movimento pendular. O movimento pendular caracteriza-se pelo deslocamento diário, de caráter rotineiro e de curta duração (como casa-trabalho ou casa-escola), típico de regiões metropolitanas e gerador de intenso fluxo nas rodovias de acesso aos grandes centros.",
+    "id": "cd31f987-b0f7-48db-a0fe-cfcd9df8dacb",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "Conforme as diretrizes da geografia urbana moderna e as formulações de Milton Santos, o processo de metropolização no Brasil gerou uma rede urbana integrada pelo meio técnico-científico-informacional, na qual a hierarquia urbana tradicional foi rigidamente mantida sem alterações nos fluxos de comando econômico.",
+    "gabarito": "ERRADO",
+    "comentario": "A pegadinha reside na parte final da assertiva. Embora o meio técnico-científico-informacional tenha integrado a rede urbana, a hierarquia urbana tradicional não foi mantida de forma rígida e linear. Pelo contrário, com a globalização e a desconcentração industrial, cidades médias assumiram novas centralidades e fluxos autônomos, rompendo com a rigidez da antiga subordinação estrita às metrópoles nacionais.",
+    "id": "aae1dfe7-b2bf-46a6-b36d-d1ea0cff17c4",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "A Teoria Reformista contrapõe-se às abordagens malthusianas ao argumentar que a superpopulação e a pobreza não constituem a causa dos problemas sociais, mas sim o efeito de uma estrutura socioeconômica injusta e excludente baseada na má distribuição de renda e de recursos.",
+    "gabarito": "CERTO",
+    "comentario": "O item resume com exatidão a tese central da Teoria Reformista (ou marxista/da redistribuição). Os reformistas sustentam que a miséria decorre da concentração de riquezas nas mãos de minorias privilegiadas. Para eles, ao promover o desenvolvimento social, a educação e a melhoria das condições de vida, a própria taxa de natalidade decresce de forma natural, tornando desnecessárias as medidas coercitivas de controle populacional.",
+    "id": "cce937e2-018c-43e2-abbd-ffdf6884bef3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O espraiamento urbano (sprawl), característico do crescimento horizontal desordenado das cidades em direção às periferias e municípios vizinhos, reduz a dependência de transportes individuais e otimiza a mobilidade urbana nas regiões metropolitanas fiscalizadas pela PRF.",
+    "gabarito": "ERRADO",
+    "comentario": "O espraiamento urbano provoca exatamente o oposto: ele gera alta dependência de transporte individual (automóveis e motocicletas), devido à ineficiência ou ausência de redes de transporte público de massa nas áreas periféricas distantes, sobrecarregando severamente a malha rodoviária metropolitana e provocando longos congestionamentos diários.",
+    "id": "43634232-3ae4-4fe4-91f8-428d3e4b3701",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O êxodo rural ocorrido de forma intensa no Brasil a partir da segunda metade do século XX foi impulsionado tanto por fatores de repulsão no campo — como a modernização e a mecanização agrícola que reduziram a oferta de postos de trabalho — quanto por fatores de atração exercidos pelas cidades industriais.",
+    "gabarito": "CERTO",
+    "comentario": "A explicação contempla a dinâmica dual clássica do êxodo rural brasileiro. A expulsão do homem do campo ocorreu devido à concentração fundiária e à intensa mecanização da agropecuária (Revolução Verde), combinada com o forte apelo da industrialização urbana em polos como o Sudeste, gerando um inchaço urbano desordenado.",
+    "id": "7ad3ffd7-080b-48f9-adb6-4403d01446fe",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "O bônus demográfico, período em que a proporção da população em idade economicamente ativa (PEA) supera a de dependentes (crianças e idosos), representa uma janela de oportunidade econômica transitória que exige investimentos maciços em educação e qualificação para garantir o aproveitamento produtivo da força de trabalho.",
+    "gabarito": "CERTO",
+    "comentario": "O conceito de bônus demográfico está perfeitamente delimitado. O Brasil encontra-se exatamente nessa transição demográfica em que a base de jovens se estreita e a de idosos ainda não atingiu o ápice, gerando uma alta proporção de adultos em idade de trabalhar; contudo, sem políticas públicas educacionais adequadas, essa \"janela\" pode ser desperdiçada, resultando em desafios econômicos futuros com o envelhecimento populacional.",
+    "id": "ee887db5-25d9-42d0-a667-92751f37f11b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "A conurbação caracteriza-se estritamente pela separação administrativa e física de municípios contíguos que mantêm fronteiras rígidas, impedindo o compartilhamento de redes de infraestrutura urbana e de fluxos diários de circulação de veículos.",
+    "gabarito": "ERRADO",
+    "comentario": "A definição está totalmente invertida. A conurbação é justamente o processo de fusão física e material entre duas ou mais cidades cujas manchas urbanas se expandiram a ponto de unirem-se, tornando os limites municipais originais imperceptíveis na paisagem e exigindo gestão integrada de infraestrutura e trânsito.",
+    "id": "a4c10afc-34cf-4329-9cd2-4c8a8b7ed769",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "No contexto da geopolítica das migrações internas brasileiras, a criação de Brasília na década de 1960 e a subsequente expansão da fronteira agrícola moderna em direção ao Centro-Oeste funcionaram como importantes eixos atratores de fluxos populacionais interregionais, reconfigurando a ocupação demográfica do interior do país.",
+    "gabarito": "CERTO",
+    "comentario": "O item aborda um clássico vetor da ocupação e migração interna brasileira do século XX: a marcha para o oeste e a integração territorial promovida pela transferência da capital federal (Brasília) e pelo avanço da agroindústria e da soja na região Centro-Oeste, alterando o vazio demográfico histórico do interior planáltico.",
+    "id": "de3ff077-ca52-4da4-891d-b99ffba48d67",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A consolidação dos Complexos Agroindustriais (CAIs) no Brasil evidencia uma profunda interdependência estrutural em que a produção rural e a indústria urbana integram uma mesma cadeia produtiva contínua, na qual o campo consome insumos tecnológicos e fornece matérias-primas para o beneficiamento urbano.",
+    "gabarito": "CERTO",
+    "comentario": "Os CAIs representam a superação do isolamento entre campo e cidade. A agricultura moderna depende diretamente da indústria química e mecânica (fertilizantes, defensivos, tratores), enquanto o setor secundário depende das matérias-primas agrícolas para processamento e exportação, caracterizando uma nítida interdependência funcional.",
+    "id": "b0be9302-1025-42b3-848e-17cd20c12071",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "O processo de modernização conservadora da agricultura brasileira, intensificado a partir das décadas de 1960 e 1970, caracterizou-se pela difusão igualitária de tecnologias e créditos subsidiados por todo o território nacional, erradicando a concentração fundiária histórica.",
+    "gabarito": "ERRADO",
+    "comentario": "A modernização foi chamada de \"conservadora\" justamente porque introduziu forte aparato técnico-industrial e crédito farto sem alterar a estrutura agrária concentrada. O processo ocorreu de forma seletiva, beneficiando prioritariamente grandes produtores do Centro-Sul e marginalizando a agricultura familiar.",
+    "id": "dd25ab9c-176d-457d-8d71-e6387d13e6b5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A criação da Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA), em 1973, representou um marco tecnológico fundamental ao desenvolver inovações adaptadas às condições tropicais, viabilizando a expansão da fronteira agrícola em direção ao bioma Cerrado.",
+    "gabarito": "CERTO",
+    "comentario": "A EMBRAPA cumpriu papel indutor estratégico na pesquisa científica agronômica, criando cultivares e tecnologias de correção de solo (como a calagem) que permitiram transformar o Cerrado em uma das regiões agrícolas mais produtivas do planeta.",
+    "id": "b985a0e6-0232-4b5e-ac0b-73130cf03e4a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "No contexto da integração urbano-industrial e agrícola, as cidades médias do interior brasileiro — a exemplo de Rondonópolis (MT) e Rio Verde (GO) — desempenham papel passivo, limitando-se estritamente à função de áreas residenciais para trabalhadores rurais desempregados.",
+    "gabarito": "ERRADO",
+    "comentario": "As cidades médias do interior assumiram funções ativas e complexas, convertendo-se em polos regionais de desenvolvimento. Elas abrigam indústrias de beneficiamento, armazéns de estocagem, redes de transporte, cooperativas e serviços financeiros essenciais à dinâmica agroindustrial.",
+    "id": "b2435ae7-f301-42c5-b309-ea1eef052916",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A expansão da fronteira agrícola moderna para o Centro-Oeste e para áreas de transição na Amazônia ocorreu de maneira espontânea pelas forças de mercado, prescindindo de grandes projetos estatais de infraestrutura de transportes e de incentivos fiscais.",
+    "gabarito": "ERRADO",
+    "comentario": "A expansão da fronteira agrícola foi ativamente impulsionada pelo Estado por meio de grandes projetos de infraestrutura (abertura de rodovias federais, hidrelétricas) e concessão de incentivos fiscais e linhas de crédito direcionadas a grandes grupos empresariais.",
+    "id": "d8b392d9-73ea-411e-8d13-48d209b4f451",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Estrutura urbana, metrópoles e migrações",
+    "pergunta": "Uma das principais consequências socioespaciais diretas da mecanização intensiva do campo foi a redução drástica da necessidade de mão de obra agrícola tradicional, o que acelerou o êxodo rural e contribuiu para o inchaço das periferias urbanas e o crescimento da informalidade.",
+    "gabarito": "CERTO",
+    "comentario": "A substituição do trabalho humano por máquinas e implementos agrícolas gerou forte expulsão populacional do campo (êxodo rural). Como as cidades receptoras nem sempre absorveram formalmente esse contingente, houve expansão das periferias urbanas e aumento da economia informal.",
+    "id": "232c3062-0f7f-4bb6-b0ec-1da1b5264f52",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A atuação da Polícia Rodoviária Federal (PRF) na fiscalização e na segurança das rodovias federais possui relevância geopolítica e econômica direta para o escoamento da produção agroindustrial brasileira rumo aos portos exportadores.",
+    "gabarito": "CERTO",
+    "comentario": "Como o modal rodoviário é predominante na matriz de transportes do Brasil e escoa a maior parte das commodities agrícolas, a segurança viária e o patrulhamento ostensivo realizados pela PRF em rodovias estratégicas garantem a integridade dos fluxos logísticos nacionais.",
+    "id": "182835e6-1ee5-4bd8-8b12-a4506dd56c2f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A agricultura de precisão e a biotecnologia aplicadas ao campo contemporâneo reduziram a dependência do produtor rural em relação aos dados digitais, softwares, sistemas de informação e parcerias com o setor industrial urbano.",
+    "gabarito": "ERRADO",
+    "comentario": "Ocorre exatamente o oposto. Com a agricultura de precisão, o produtor rural transformou-se em gestor de sistemas complexos, tornando-se cada vez mais dependente de softwares, análise de dados, georreferenciamento e insumos tecnológicos de alto valor gerados pela indústria urbana.",
+    "id": "2739533c-e854-4493-8843-c3431c8a79ef",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "O conceito de \"urbanização do rural\" traduz a dinâmica contemporânea na qual o espaço agrário modernizado incorpora fluxos, padrões de consumo, infraestruturas e relações tipicamente associados ao meio urbano-industrial.",
+    "gabarito": "CERTO",
+    "comentario": "A \"urbanização do rural\" expressa a diluição das fronteiras rígidas entre campo e cidade, com o espaço agrário absorvendo tecnologias industriais, redes de comunicação, padrões gerenciais e exigências logísticas típicas das áreas urbanas.",
+    "id": "85237f3a-77ea-43f4-920d-24d62953318e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A inserção do agronegócio brasileiro nas cadeias globais de valor eliminou por completo a vulnerabilidade da economia nacional frente às oscilações de preços internacionais, flutuações cambiais e exigências ambientais externas.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora tenha projetado o Brasil como potência exportadora global, a forte conexão com os mercados internacionais expõe a economia agrícola brasileira a vulnerabilidades severas perante crises externas, variações cambiais, barreiras sanitárias e pressões internacionais por sustentabilidade ambiental.",
+    "id": "148138b9-16ae-401c-aefe-6b91498563e3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "O atual predomínio do modal rodoviário na matriz de transportes brasileira é fruto de um processo histórico consolidado na segunda metade do século XX, fortemente associado à industrialização, à atração de montadoras automobilísticas e à política de expansão viária implementada no período do governo de Juscelino Kubitschek.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta. O \"rodoviarismo\" brasileiro ganhou força institucional e material com o Plano de Metas, priorizando a abertura de estradas e rodovias federais radiais em detrimento da expansão ferroviária, moldando permanentemente a logística e a urbanização do país.",
+    "id": "72a00fe5-0ffc-4aaf-a5e9-d433b41e3973",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "Do ponto de vista econômico e energético, o modal rodoviário apresenta maior eficiência e menor custo por tonelada-quilômetro (TKU) do que o modal ferroviário e o hidroviário para o transporte de grandes volumes de commodities minerais a longas distâncias.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva está errada. O modal rodoviário é o mais custoso e energeticamente menos eficiente para o transporte de massas volumosas a longas distâncias. As ferrovias e as hidrovias superam amplamente o transporte rodoviário nesses quesitos, sendo ideais para o escoamento de grãos e minérios em grandes eixos de exportação.",
+    "id": "21474008-3513-40c9-b7f9-d57810a2d276",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A cabotagem, modalidade de transporte aquaviário que consiste na navegação realizada exclusivamente entre portos situados no território nacional, configura-se como uma alternativa estratégica para aliviar o fluxo de veículos de carga nas rodovias federais e reduzir custos logísticos.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta. A definição conceitual de cabotagem está exata (navegação costeira ou fluvial entre portos do mesmo país). Devido à extensa costa atlântica brasileira, o incentivo à cabotagem é visto como política pública prioritária para a descongestão das rodovias e a otimização da matriz de transportes.",
+    "id": "d809a684-96ee-4801-a0f9-b982fa824070",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A rodovia federal BR-163 desempenha papel secundário na circulação de riquezas do país, sendo utilizada quase exclusivamente para o turismo regional na Região Sul, sem relevância expressiva para o escoamento da produção agrícola do Centro-Oeste.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva está errada. A BR-163 é um dos corredores logísticos mais estratégicos do agronegócio brasileiro contemporâneo, conectando o estado de Mato Grosso — um dos maiores produtores de grãos do país — aos portos localizados na Região Norte, facilitando a exportação agrícola.",
+    "id": "05afb9e0-969a-4354-a6aa-3dccbb6ba438",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "Com a promulgação do Novo Marco Legal das Ferrovias (Lei nº 14.273/2021), o setor ferroviário nacional passou a contar com a possibilidade de expansão da malha por meio do regime de autorização privada, simplificando os procedimentos para que empresas interessadas construam e operem linhas férreas com investimentos próprios.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta. A principal inovação do Novo Marco Legal das Ferrovias foi a desburocratização do setor ao instituir o regime de autorização, permitindo que a iniciativa privada implante novos ramais ferroviários de forma mais ágil e sem depender exclusivamente do tradicional e engessado modelo de concessão pública.",
+    "id": "cfaefd7e-c0b5-428c-8911-b1c6136eb6d7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "O transporte ferroviário caracteriza-se pela altíssima flexibilidade espacial e pela capacidade de realizar entregas diretas do tipo porta a porta em qualquer localidade urbana ou rural do país, superando nesse aspecto o modal rodoviário.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva está errada. A grande flexibilidade espacial e a capacidade de entrega porta a porta são características exclusivas do modal rodoviário. O transporte ferroviário possui rotas fixas e rígidas, dependendo obrigatoriamente de terminais de transbordo e de integração com caminhões para finalizar a entrega.",
+    "id": "ba8048c4-7e92-42a6-aae2-f9193aa1bdbe",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "Na Região Amazônica, a densa e caudalosa rede hidrográfica desempenha o papel fundamental que as rodovias desempenham em outras regiões do país, servindo como a principal via de circulação, integração e transporte de passageiros e mercadorias.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta. Devido às características geográficas, ambientais e às restrições para a abertura e manutenção de rodovias em meio à floresta tropical úmida, os rios amazônicos funcionam historicamente como as \"estradas\" naturais da região, viabilizando a capilaridade logística local.",
+    "id": "72931bf0-0b61-44f5-b5db-3a59572965e6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "O transporte aeroviário é o modal economicamente mais adequado e predominante no Brasil para o escoamento em massa de commodities agrícolas de baixo valor agregado e alto volume, como a soja e o milho em grão.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva está errada. O modal aeroviário é inviável economicamente para o transporte de grandes volumes de commodities de baixo valor agregado devido aos seus custos operacionais elevadíssimos. Ele é voltado essencialmente para passageiros, cargas de alto valor agregado, itens perecíveis ou materiais que exijam extrema urgência na entrega.",
+    "id": "5b5b3a6c-e805-4395-9e84-5fc072523b17",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A integração multimodal — que consiste na articulação coordenada de diferentes modais de transporte ao longo de uma mesma cadeia logística — é um mecanismo inútil para a economia brasileira, visto que o modal rodoviário supre com absoluta perfeição todas as demandas de transporte do país de forma isolada.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva está errada. A integração multimodal é justamente a grande solução apontada por especialistas e pelo planejamento logístico para mitigar os altos custos de transporte no Brasil. Combinar a capilaridade do rodoviário com a alta capacidade de ferrovias, hidrovias e da cabotagem otimiza o sistema e reduz o Custo Brasil.",
+    "id": "5ff23891-252f-4eae-bc3c-c846e88449d4",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A fiscalização exercida pela Polícia Rodoviária Federal nas rodovias federais abrange não apenas a segurança viária e o combate a infrações de trânsito, mas também a repressão a crimes transfronteiriços e ao tráfico de drogas e armas que utilizam a malha rodoviária como principal rota de escoamento.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta, refletindo diretamente as atribuições constitucionais e legais da PRF. As rodovias federais funcionam como eixos fundamentais não só da economia, mas também da mobilidade de organizações criminosas, exigindo atuação fiscalizatória e repressiva qualificada por parte da instituição policial.",
+    "id": "0260adf0-4819-4ca8-9732-e03b1e5506d7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "O processo de internacionalização da economia brasileira, a partir da abertura comercial implementada na década de 1990, representou uma ruptura com o modelo histórico de substituição de importações, expondo a indústria nacional a uma maior concorrência externa e inserindo o país nas cadeias globais de valor.",
+    "gabarito": "CERTO",
+    "comentario": "A década de 1990 marcou a transição de uma economia protegida e voltada para o mercado interno (característica da substituição de importações) para uma economia liberalizada, com redução de tarifas de importação e incentivo à atração de investimentos estrangeiros diretos, integrando o Brasil de forma mais intensa ao comércio internacional.",
+    "id": "c1dc8c4c-e4b3-4062-9c95-e90c9b35ad18",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "Do ponto de vista da integração regional, o Mercado Comum do Sul (Mercosul) caracteriza-se juridicamente como uma união aduaneira que adota uma Tarifa Externa Comum (TEC) para o comércio com países terceiros, embora ainda enfrente desafios operacionais e exceções que limitam sua consolidação como mercado comum pleno.",
+    "gabarito": "CERTO",
+    "comentario": "O Mercosul opera essencialmente como uma união aduaneira imperfeita, pois há livre comércio interno de bens entre os estados-partes e a adoção formal da Tarifa Externa Comum (TEC), mas ainda carece da plena circulação de fatores produtivos e de harmonização institucional típica de um mercado comum perfeito.",
+    "id": "2d5e0e1d-a1fb-42e5-bc71-25d56ca97dda",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "Integram o rol de Estados-partes fundadores e signatários do Tratado de Assunção, documento que originou o Mercosul em 1991, o Brasil, a Argentina, o Paraguai, o Uruguai e o Chile.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da assertiva está em incluir o Chile como membro fundador. Os Estados-partes signatários do Tratado de Assunção em 1991 foram exclusivamente Brasil, Argentina, Paraguai e Uruguai. O Chile participa do bloco na condição de estado associado.",
+    "id": "940d4b21-48e6-415d-9737-3067c43ee46a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A pauta de exportações brasileiras nas últimas décadas has sido fortemente marcada pela comercialização de commodities agrícolas e minerais, tendo a China se consolidado como o principal destino das vendas externas do Brasil.",
+    "gabarito": "CERTO",
+    "comentario": "A inserção internacional do Brasil contemporâneo consolidou a primazia do setor primário-exportador (com destaque para a soja, o minério de ferro e o petróleo bruto), sendo a China o principal parceiro comercial e o maior importador desses produtos da economia brasileira.",
+    "id": "b3d5bf29-49db-47ca-b85c-72c665b5d7f0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "O regime aduaneiro especial conhecido como drawback consiste em um obstáculo tarifário protecionista imposto pela SECEX para dificultar a importação de matérias-primas concorrentes da indústria nacional.",
+    "gabarito": "ERRADO",
+    "comentario": "O drawback não é um obstáculo protecionista, mas sim um incentivo fiscal à exportação. Ele consiste na suspensão ou isenção de tributos incidentes sobre a importação de insumos que serão utilizados na fabricação de produtos destinados ao mercado externo, aumentando a competitividade do exportador brasileiro.",
+    "id": "d3d9ea0d-d4da-4309-bdf3-a79358bb9e53",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "Em decorrência de instabilidades geopolíticas recentes e interrupções nas rotas logísticas globais, observa-se o fortalecimento de estratégias empresariais de nearshoring, que buscam aproximar a produção industrial de mercados consumidores ou de países considerados aliados estratégicos.",
+    "gabarito": "CERTO",
+    "comentario": "O nearshoring e o friendshoring são tendências contemporâneas da reconfiguração das cadeias globais de valor, nas quais as empresas transnacionais relocalizam suas plantas produtivas para regiões geográficas mais próximas ou para nações politicamente alinhadas, mitigando riscos logísticos e geopolíticos.",
+    "id": "ed371624-993e-4900-9127-adb140e26465",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A adoção de uma moeda única circulante em todos os países membros é um dos atributos fundamentais que estruturam o funcionamento atual do Mercosul, nos moldes do que ocorre na Zona do Euro.",
+    "gabarito": "ERRADO",
+    "comentario": "Os países do Mercosul mantêm soberania monetária total, utilizando cada qual a sua própria moeda nacional (Real, Peso Argentino, Guarani e Peso Uruguaio). O bloco não possui uma união monetária ou moeda única.",
+    "id": "c9c80150-fcc7-4710-9661-c3376833f7b7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "A política de defesa comercial brasileira conta com instrumentos legais, como a aplicação de taxas antidumping, cujo objetivo é neutralizar os efeitos danosos de práticas comerciais desleais de concorrentes estrangeiros no mercado interno.",
+    "gabarito": "CERTO",
+    "comentario": "As medidas antidumping constituem instrumentos legítimos de defesa comercial previstos em acordos internacionais e na legislação nacional (conduzidos pela SECEX) para proteger a indústria doméstica contra a exportação de produtos a preços inferiores aos praticados em seus mercados de origem, causando prejuízo material.",
+    "id": "356308bf-034c-4a9e-b4e5-ee679697f921",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - O Brasil político e Organização do Estado",
+    "pergunta": "O grupo denominado BRICS, que reúne economias emergentes de expressão global, teve sua composição permanentemente fixada desde a sua fundação, sem possibilidade de ampliação de membros plenos ao longo de sua trajetória geopolítica.",
+    "gabarito": "ERRADO",
+    "comentario": "O BRICS não possui composição estática; o bloco tem passado por processos de expansão geopolítica com a incorporação de novos membros plenos, visando ampliar sua representatividade no cenário econômico e diplomático internacional.",
+    "id": "eb0be0a0-32f7-44cd-ae00-99182daa35c0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Rede de transporte e logística no Brasil",
+    "pergunta": "A expansão das exportações de commodities pelo Brasil gera forte demanda por infraestrutura de transporte terrestre, exigindo eficiência logística na malha rodoviária federal para o escoamento da produção agrícola do interior em direção aos portos exportadores.",
+    "gabarito": "CERTO",
+    "comentario": "A dinâmica espacial do agronegócio exportador brasileiro (com destaque para o eixo do MATOPIBA e regiões produtoras do Centro-Oeste) depende criticamente da malha rodoviária federal para o transporte de grãos até os terminais portuários, conectando diretamente a geografia econômica dos fluxos internacionais às atribuições de fiscalização e gestão de tráfego da PRF.",
+    "id": "9e86aed0-d812-4d56-9a6d-98b698fa4dd6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O espaço geográfico não se restringe à mera localização física dos recursos naturais, consubstanciando-se na totalidade das relações sociais, econômicas, políticas e culturais que moldam e organizam o território brasileiro.",
+    "gabarito": "CERTO",
+    "comentario": "O conceito de espaço geográfico na geografia contemporânea e na gestão ambiental supera a visão meramente física ou naturalista, compreendendo-o como o produto contínuo da ação humana sobre a natureza, integrando infraestrutura, dinâmicas produtivas e relações sociais.",
+    "id": "0025e471-57f4-43a3-bd31-053e65e6e7ac",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A paisagem deve ser entendida como um conceito sinônimo de espaço geográfico, uma vez que ambos se limitam estritamente à dimensão visual e natural dos ecossistemas terrestres, sem relação com as intervenções humanas.",
+    "gabarito": "ERRADO",
+    "comentario": "A paisagem é apenas a dimensão visível, a face aparente do espaço geográfico. O espaço geográfico é um conceito muito mais amplo, que abrange as estruturas sociais, econômicas e políticas invisíveis a olho nu que organizam o território, diferindo frontalmente da paisagem.",
+    "id": "c4aa799f-0dc6-45fd-ad8c-12c8d17cda02",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O bioma Cerrado desempenha um papel geoestratégico fundamental na recarga de importantes aquíferos brasileiros e na formação de cabeceiras de grandes bacias hidrográficas, razão pela qual é reconhecido geograficamente como o \"berço das águas\" do país.",
+    "gabarito": "CERTO",
+    "comentario": "O Cerrado abriga as nascentes das principais bacias hidrográficas do Brasil (como São Francisco, Paraná-Paraguai e Tocantins-Araguaia), sendo amplamente catalogado pela literatura geográfica e ambiental como o verdadeiro \"berço das águas\" nacional.",
+    "id": "3c6e3aef-d1ac-4f20-bdb9-1bb79cf7c22b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "Nos imóveis rurais situados em áreas de floresta localizados na Amazônia Legal, o percentual mínimo exigido pelo Código Florestal para a instituição de Reserva Legal é de oitenta por cento da propriedade.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o Código Florestal (Lei nº 12.651/2012), a exigência de Reserva Legal na Amazônia Legal varia conforme o ecossistema predominante no imóvel, sendo de 80% em áreas de floresta, 35% em áreas de cerrado e 20% em áreas de campos gerais.",
+    "id": "7761db1a-7466-45d6-8531-5bd24d32ee1b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A Avaliação de Impacto Ambiental (AIA) possui natureza estritamente punitiva e repressiva, devendo ser aplicada pelos órgãos de fiscalização apenas após a consumação de danos ambientais irreversíveis por grandes obras de infraestrutura rodoviária.",
+    "gabarito": "ERRADO",
+    "comentario": "A Avaliação de Impacto Ambiental (AIA) tem caráter eminentemente preventivo. Ela constitui um conjunto de procedimentos técnico-administrativos aplicados de forma prévia à concessão de licenças para empreendimentos potencialmente causadores de degradação ambiental.",
+    "id": "2f58f4a4-80e4-4b16-93d0-65933e5528e9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O uso de geotecnologias, como Sistemas de Informação Geográfica (SIG) e sensoriamento remoto orbital, potencializa a fiscalização e o monitoramento de desmatamentos ilegais e áreas de risco nas rodovias federais e regiões de fronteira.",
+    "gabarito": "CERTO",
+    "comentario": "As geotecnologias modernas permitem a análise espacial integrada, o mapeamento digital de feições terrestres e a detecção remota de mudanças na cobertura vegetal, fornecendo subsídios vitais para o monitoramento territorial executado por órgãos estatais e forças de segurança.",
+    "id": "1fa48009-6a27-4eee-872d-aed91030756a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "As Áreas de Preservação Permanente (APPs), instituídas ao longo de margens de rios e em topos de morro pelo Código Florestal, admitem a supressão de vegetação nativa para qualquer atividade econômica privada, desde que haja autorização municipal simplificada.",
+    "gabarito": "ERRADO",
+    "comentario": "As APPs são zonas de proteção integral ou de uso severamente restrito. A supressão de vegetação em APP somente é permitida em hipóteses excepcionais de utilidade pública, interesse social ou baixo impacto ambiental expressamente previstos em lei, sendo vedada a supressão livre para fins estritamente econômicos privados.",
+    "id": "254ba002-e329-4a0e-956b-02e2dbba0c17",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O Cadastro Ambiental Rural (CAR) constitui um registro eletrônico de âmbito nacional, obrigatório para todos os imóveis rurais, integrando dados ambientais estratégicos para o controle de passivos e o planejamento sustentável do território.",
+    "gabarito": "CERTO",
+    "comentario": "O CAR é um instrumento de gestão territorial criado pelo Código Florestal que mapeia digitalmente a situação das APPs, Reservas Legais e áreas consolidadas de cada propriedade ou posse rural brasileira.",
+    "id": "56e2003a-e9b1-486c-bc55-6313e872aa98",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A distribuição homogênea dos recursos hídricos no território brasileiro assegura a plena disponibilidade de água em todas as regiões, tornando desnecessária a adoção de obras de engenharia hídrica, como transposições e açudes, no Semiárido.",
+    "gabarito": "ERRADO",
+    "comentario": "A hidrografia brasileira é marcada por forte assimetria espacial: há uma enorme concentração de água na Região Norte e escassez crônica estrutural no Semiárido nordestino, o que impõe a necessidade de planejamento complexo, projetos de transposição e obras de infraestrutura hídrica.",
+    "id": "8a30be7b-2803-4f62-8520-a6d25ab1faf0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A governança ambiental eficaz no Brasil fundamenta-se no pacto federativo e na responsabilidade compartilhada entre União, Estados e Municípios, exigindo obrigatoriamente a articulação com a sociedade civil e o setor produtivo.",
+    "gabarito": "CERTO",
+    "comentario": "A gestão ambiental brasileira, estruturada sob os ditames da Constituição Federal e da Política Nacional do Meio Ambiente, apoia-se na descentralização administrativa, na competência comum federativa de proteção ambiental e no princípio da participação social ativa.",
+    "id": "20d7964d-e275-4d8e-82bf-a956ad7fb051",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O espaço geográfico brasileiro resulta da contínua transformação da natureza pelas atividades humanas, sendo a paisagem a expressão visível dessa interação e objeto essencial para o planejamento territorial e a gestão de riscos ambientais nas rodovias federais.",
+    "gabarito": "CERTO",
+    "comentario": "O conceito de espaço geográfico abrange a totalidade das interações entre sociedade e natureza, materializadas por meio do trabalho e da técnica. A paisagem corresponde à dimensão visível desse espaço, permitindo aos planejadores e órgãos de segurança e fiscalização, como a PRF, identificar vulnerabilidades geográficas, áreas de risco de encostas e impactos antrópicos ao longo da malha rodoviária.",
+    "id": "925d13e7-025d-48a0-b571-5f19ff53d46a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "Os domínios morfoclimáticos e biomas brasileiros apresentam características ecológicas distintas, sendo correto afirmar que o Cerrado, reconhecido como o principal celeiro agrícola do país, desempenha papel hidrológico estratégico conhecido como o \"berço das águas\", devido à recarga de importantes aquíferos nacionais.",
+    "gabarito": "CERTO",
+    "comentario": "O bioma Cerrado destaca-se não apenas por sua expressiva conversão para a agropecuária moderna, mas fundamentalmente por sua geomorfologia e solos profundos que funcionam como uma verdadeira esponja natural, alimentando as principais bacias hidrográficas do Brasil (Amazônica, São Francisco, Prata e Tocantins-Araguaia), razão pela qual é amplamente denominado \"berço das águas\".",
+    "id": "ff3eb9b6-a9d1-4a0e-9cc0-58c6be2289b8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "Conforme as diretrizes do Código Florestal brasileiro (Lei n. 12.651/2012), as Áreas de Preservação Permanente (APPs) localizadas no entorno de cursos d'água e em topos de morros admitem o livre desmatamento e a exploração madeireira comercial, desde que o proprietário rural compense a área em outra bacia hidrográfica.",
+    "gabarito": "ERRADO",
+    "comentario": "As Áreas de Preservação Permanente (APPs) são regidas pelo princípio da proteção integral, sendo expressamente proibida a supressão de sua vegetação nativa para exploração econômica comercial, salvo hipóteses restritas de utilidade pública, interesse social ou baixo impacto ambiental previstas em lei, não havendo permissão para livre desmatamento ou compensação irrestrita nos moldes descritos.",
+    "id": "40ec63ab-0d52-4080-b089-8b3d5b4ffd0e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A exigência de percentuais de Reserva Legal (RL) varia conforme o bioma e a localização geográfica do imóvel rural no território nacional, fixando-se em 80% na propriedade situada em área de floresta na Amazônia Legal, e em 20% nas propriedades localizadas nas demais regiões do país.",
+    "gabarito": "CERTO",
+    "comentario": "O Código Florestal estabelece critérios diferenciados para a Reserva Legal com base na macrorregião e na tipologia vegetal. Na Amazônia Legal, a exigência é de 80% para imóveis situados em área de floresta (e 35% em área de cerrado na mesma região), enquanto para os demais biomas e regiões do território brasileiro o percentual padrão obrigatório é de 20%.",
+    "id": "5b1b2093-8423-4802-ab86-8b6499a0d4e2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O uso de geotecnologias, como Sistemas de Informação Geográfica (SIG) e imagens obtidas por sensoriamento remoto, restringe-se ao mapeamento cartográfico militar, possuindo baixa aplicabilidade operacional para as forças policiais rodoviárias no combate ao transporte interestadual de madeira ilegal.",
+    "gabarito": "ERRADO",
+    "comentario": "As geotecnologias (SIG, sensoriamento remoto, georreferenciamento e plataformas de monitoramento via satélite) possuem ampla e crescente aplicabilidade na gestão e fiscalização ambiental. Órgãos de segurança pública e fiscalização rodoviária utilizam dados espaciais integrados para auditar guias de trânsito florestal (DOF), identificar desmatamentos marginais às rodovias e reprimir o tráfico de recursos naturais.",
+    "id": "9f6762f7-9abd-407f-a76a-7b3fd1cdff02",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O bioma Caatinga, restrito ao semiárido brasileiro, apresenta expressiva biodiversidade adaptada a condições de estresse hídrico, sendo vulnerável a processos de desertificação potencializados pelo manejo inadequado do solo e pela supressão vegetal para fins energéticos locais.",
+    "gabarito": "CERTO",
+    "comentario": "A Caatinga é um bioma exclusivamente brasileiro, adaptado ao clima semiárido (vegetação xerófila). A pressão antrópica decorrente da agropecuária extensiva sem manejo, do sobrepastoreio e da retirada de cobertura vegetal para produção de lenha acelera processos graves de degradação do solo, culminando em núcleos de desertificação no Nordeste.",
+    "id": "f2392c72-4d48-4f52-bbc4-2609409d98f5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A fiscalização, o licenciamento e o controle ambiental no Brasil constituem competências administrativas exclusivas da União, estando os estados e os municípios proibidos de legislar ou atuar na proteção de seus ecossistemas locais.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com a Constituição Federal, a proteção do meio ambiente e o combate à poluição em qualquer de suas formas constituem competência comum da União, dos Estados, do Distrito Federal e dos Municípios. O Sistema Nacional do Meio Ambiente (SISNAMA) opera de forma descentralizada e integrada entre os entes federativos.",
+    "id": "bb996fff-c1c5-40a8-8b3b-042da83f758c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "A Amazônia Legal abrange a maior floresta tropical úmida do planeta e desempenha papel climático fundamental em escala continental, sendo o desmatamento ilegal e as queimadas antrópicas os principais vetores de emissão de gases de efeito estufa e perda de serviços ecossistêmicos na região.",
+    "gabarito": "CERTO",
+    "comentario": "A Amazônia exerce regulação climática indispensável por meio da evapotranspiração (geração de umidade transportada pelos ventos para outras regiões do país). O avanço da grilagem de terras, do corte raso madeireiro e das queimadas associadas à conversão do solo em pastagens representa a principal ameaça à integridade do bioma e à estabilidade climática global.",
+    "id": "5fa9fe82-382b-4ca3-a13d-8861b398a597",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O bioma Pampa, localizado na Região Sul do país, caracteriza-se por extensas áreas de florestas ombrófilas densas e relevo montanhoso acidentado, assemelhando-se estruturalmente aos ecossistemas da Região Norte.",
+    "gabarito": "ERRADO",
+    "comentario": "O Pampa caracteriza-se por vegetação predominantemente rasteira e campestre (campos subtropicais), com relevo suave-ondulado composto por coxilhas, distindo-se completamente das florestas ombrófilas densas e da estrutura fitogeográfica da Região Norte (Amazônia).",
+    "id": "e1d57a83-8410-41b5-b077-4807d474e012",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "GEOPOLÍTICA",
+    "topico_edital": "GEOPOLÍTICA - Gestão ambiental e biomas",
+    "pergunta": "O Cadastro Ambiental Rural (CAR) é um registro eletrônico público e obrigatório para todos os imóveis rurais do país, integrando dados ambientais estratégicos para o monitoramento de Áreas de Preservação Permanente (APPs), Reservas Legais e áreas produtivas consolidadas.",
+    "gabarito": "CERTO",
+    "comentario": "O CAR, instituído pelo Código Florestal, constitui instrumento fundamental de gestão territorial e ambiental. Trata-se de um registro eletrônico georreferenciado obrigatório para todas as propriedades e posses rurais, permitindo o controle de passivos ambientais, o monitoramento de desmatamentos e o planejamento de políticas públicas de regularização fundiária e ambiental.",
+    "id": "e8709be9-8f12-472b-88dd-674fad12006b",
+    "prova": "inédita"
   }
 ]
