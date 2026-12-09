@@ -7378,5 +7378,950 @@
     "comentario": "O CAR, instituído pelo Código Florestal, constitui instrumento fundamental de gestão territorial e ambiental. Trata-se de um registro eletrônico georreferenciado obrigatório para todas as propriedades e posses rurais, permitindo o controle de passivos ambientais, o monitoramento de desmatamentos e o planejamento de políticas públicas de regularização fundiária e ambiental.",
     "id": "e8709be9-8f12-472b-88dd-674fad12006b",
     "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "Com base na Lei n. 11.343/2006, o porte de drogas para consumo pessoal é punido com penas restritivas de direitos e advertência, não havendo previsão legal de cominação de pena privativa de liberdade para essa conduta específica.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 28 da Lei de Drogas estabelece infração penal sui generis, cujas únicas sanções cabíveis são a advertência sobre os efeitos das drogas, a prestação de serviços à comunidade e a medida educativa de comparecimento a programa ou curso educativo, sendo vedada a imposição de pena privativa de liberdade.",
+    "id": "7feeb52a-d7d7-4387-b40c-532f03c40c2c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "A quantidade de até 40 gramas de cannabis sativa apreendida com o indivíduo estabelece presunção absoluta de destinação para consumo pessoal, impedindo qualquer atuação policial voltada à lavratura de auto de prisão em flagrante por tráfico de drogas.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme fixado pelo STF no julgamento do Tema 506 (RE 635.659), a presunção de que o portador de até 40 gramas de maconha é usuário é relativa. A autoridade policial e seus agentes não estão impedidos de realizar a prisão em flagrante por tráfico quando estiverem presentes outros elementos concretos que indiquem intuito de mercancia, como a apreensão de balanças de precisão, dinheiro fracionado ou cadernos de contabilidade do tráfico.",
+    "id": "ffd341d0-c452-44d4-81d9-70fa64889f01",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "O crime de tráfico privilegiado (art. 33, § 4º, da Lei de Drogas) exige, para a sua concessão, que o agente preencha cumulativamente os requisitos de primariedade, bons antecedentes, não se dedicar a atividades criminosas e não integrar organização criminosa, possuindo natureza jurídica de crime equiparado a hediondo.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva acerta ao mencionar que os requisitos são cumulativos, mas erra ao classificar o tráfico privilegiado como crime equiparado a hediondo. O STF e o STJ firmaram entendimento pacífico de que a causa de diminuição de pena do art. 33, § 4º, afasta a hediondez do delito de tráfico.",
+    "id": "298a03cf-3902-4880-8c2c-5c5e2d6822a7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "Para a configuração da causa de aumento de pena relativa à transnacionalidade do delito de tráfico de drogas, exige-se obrigatoriamente a comprovação da efetiva transposição das fronteiras nacionais pelo agente ou pela substância entorpecente.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos da jurisprudência consolidada do Superior Tribunal de Justiça (Súmula 607), a majorante do tráfico transnacional de drogas configura-se com a prova inequívoca da destinação internacional das substâncias, ainda que não consumada a efetiva transposição de fronteiras.",
+    "id": "8c3db753-22bf-4f51-a9e8-aa5f9ed77bc8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "Os prazos para a conclusão do inquérito policial nos crimes previstos na Lei de Drogas são diferenciados em relação ao Código de Processo Penal, estabelecendo-se em 30 dias se o indiciado estiver preso e em 90 dias se estiver solto, admitindo-se a duplicação em ambos os casos mediante pedido justificado.",
+    "gabarito": "CERTO",
+    "comentario": "A norma especial do art. 51 da Lei n. 11.343/2006 determina expressamente que o inquérito policial será concluído em 30 dias se o indiciado estiver preso, e em 90 dias se estiver solto, podendo os prazos ser duplicados pelo juiz, ouvido o Ministério Público, mediante pedido justificado da autoridade policial.",
+    "id": "b7e07868-9749-4166-9afb-c3cc349043a0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "Caso o usuário de drogas recuse injustificadamente o cumprimento das medidas educativas impostas judicialmente com base no art. 28 da Lei de Drogas, o magistrado poderá aplicar de forma alternativa a pena de multa ou a admoestação verbal.",
+    "gabarito": "ERRADO",
+    "comentario": "O § 6º do art. 28 da Lei de Drogas determina que as medidas coercitivas diante da recusa injustificada devem ser aplicadas de maneira sucessiva (primeiro a admoestação verbal e, caso esta não surta efeito, a multa de 40 a 100 dias-multa), e não de forma alternativa ao arbítrio do julgador.",
+    "id": "b566a29b-1075-4786-9f95-8a32a25f1019",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "O crime de financiamento ou custeio do tráfico de drogas (art. 36 da Lei de Drogas) possui a pena mais severa prevista no diploma legal e é classificado expressamente como crime equiparado a hediondo, independentemente da comprovação de intuito de lucro pelo agente.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 36 tipifica o financiamento com reclusão de 8 a 20 anos, figurando como o delito mais grave da lei de drogas, sendo equiparado a hediondo por força legal. Além disso, a jurisprudência reforça que o tipo penal não exige a intenção de obter lucro para a sua consumação.",
+    "id": "b2738599-32bc-4f7a-a503-527479b1713f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "O delito de associação para o tráfico (art. 35 da Lei de Drogas) configura-se pela união estável e permanente de duas ou mais pessoas para a prática reiterada ou não dos crimes de tráfico, sendo classificado juridicamente como crime equiparado a hediondo.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da assertiva reside no final: o crime de associação para o tráfico (art. 35) não integra o rol de crimes equiparados a hediondos na legislação brasileira, diferentemente do tráfico propriamente dito e do financiamento.",
+    "id": "d3c4d515-5be6-4b27-b572-37227374ffc1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "Nas hipóteses de apreensão de drogas desacompanhadas de prisão em flagrante, a legislação determina que a destruição dos entorpecentes seja realizada por incineração no prazo máximo de 30 dias contados da apreensão, reservando-se a quantidade estritamente necessária para a realização do laudo definitivo.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente a regra do art. 50-A da Lei de Drogas, que disciplina o procedimento simplificado de incineração de drogas apreendidas sem flagrante, assegurando a guarda de amostra representativa para a perícia definitiva.",
+    "id": "99b91cb8-d08e-4b83-874f-09c0e703f71d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Lei de Drogas",
+    "pergunta": "Para a incidência da causa de aumento de pena prevista no art. 40, inciso III, da Lei de Drogas (cometimento da infração nas imediações de estabelecimentos de ensino), exige-se que o comprador da substância possua vínculo direto com a instituição de ensino afetada.",
+    "gabarito": "ERRADO",
+    "comentario": "O STJ possui entendimento pacificado no sentido de que a majorante do art. 40, inciso III, incide de forma objetiva quando a comercialização ou prática delitiva ocorre nas imediações de escolas ou hospitais, sendo irrelevante que o adquirente seja aluno ou possua vínculo com o estabelecimento protegido.",
+    "id": "d0e079a6-3372-4e95-810b-1adba52b09e3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A nenhuma pessoa física ou jurídica, de direito público ou privado, é lícito reter documento de identificação pessoal do cidadão, sendo tal conduta vedada mesmo quando o documento for apresentado por meio de fotocópia autenticada.",
+    "gabarito": "CERTO",
+    "comentario": "O item reproduz a exata dicção do art. 1º da Lei n. 5.553/1968. A proibição da retenção é absoluta como regra geral e abrange expressamente os documentos apresentados por fotocópia autenticada ou pública-forma.",
+    "id": "08bd6dfa-2f32-421a-9530-bf7502eead3a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Caso um órgão público exija a apresentação de documento de identificação para a prática de determinado ato administrativo, o funcionário responsável poderá reter o documento pelo prazo improrrogável de até dez dias para a conferência de dados.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da questão está no prazo. Nos termos do art. 2º da Lei n. 5.553/1968, o prazo máximo previsto para a extração dos dados necessários e posterior devolução do documento é de até 5 (cinco) dias, e não dez dias.",
+    "id": "e9ae4510-d018-4a1e-a6d0-a2176aa0c502",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A retenção indevida de documento de identificação pessoal por parte de preposto de uma empresa privada configura crime de menor potencial ofensivo, sujeito à pena de reclusão.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva apresenta duas incorreções graves: primeiro, a retenção indevida não é crime, mas sim contravenção penal (art. 3º); segundo, a pena cominada é de prisão simples (e não reclusão).",
+    "id": "c2487a5e-3464-48bf-8015-a9c27075eaa7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "O rol de documentos de identificação pessoal protegidos pela Lei n. 5.553/1968 é taxativo, razão pela qual documentos como a Carteira Nacional de Habilitação (CNH), por não constarem expressamente no texto do artigo 1º, podem ser retidos legitimamente por particulares.",
+    "gabarito": "ERRADO",
+    "comentario": "O entendimento pacificado é de que o rol de documentos previsto no art. 1º da lei é meramente exemplificativo. Quaisquer documentos equiparados por lei a documento de identidade (como a CNH, o CPF e o Passaporte) gozam da mesma proteção legal, sendo vedada a sua retenção.",
+    "id": "c1ba62e8-e9e0-4d3c-abf7-b691070993b0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Para o controle de acesso de pessoas às dependências de um órgão público, é lícita a exigência de apresentação do documento de identidade, devendo os dados ser anotados no ato e o documento devolvido imediatamente ao interessado.",
+    "gabarito": "CERTO",
+    "comentario": "A questão reflete perfeitamente a exceção legal disposta no art. 2º, § 2º, da Lei n. 5.553/1968. A exigência de apresentação para cadastro é lícita, desde que a retenção seja instantânea apenas para anotação, seguida de restituição imediata.",
+    "id": "9aaec3b8-4543-4237-913e-8357ee000b5e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A retenção de documento de identificação pessoal por determinação judicial está sujeita ao prazo máximo de cinco dias, salvo prorrogação expressamente autorizada pelo tribunal competente.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com o art. 2º, § 1º, da Lei n. 5.553/1968, além do prazo de 5 dias previsto para atos administrativos ordinários, somente por ordem judicial poderá ser retido qualquer documento de identificação, sendo que a retenção por ordem judicial não possui prazo fixado em lei.",
+    "id": "dd2e4a4a-9e4a-42e3-8de2-79701c4f6d61",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Configura contravenção penal a conduta de reter indevidamente documento de identificação pessoal, sendo a ação penal pública de natureza incondicionada.",
+    "gabarito": "CERTO",
+    "comentario": "A infração penal descrita no art. 3º da Lei n. 5.553/1968 é expressamente classificada como contravenção penal, punida com prisão simples ou multa. Por ser infração penal de natureza comum sem exigência de representação, rege-se pela regra geral das contravenções: ação penal pública incondicionada.",
+    "id": "47e73cfb-0dc0-48a7-a8d1-b2e1569b68a9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Se um funcionário público subordinado realizar a retenção ilegal de documento de identificação por ordem expressa de seu superior hierárquico, a responsabilidade pela contravenção penal recairá sobre o superior que emitiu a ordem, e não sobre o subordinado que a executou.",
+    "gabarito": "CERTO",
+    "comentario": "A premissa está correta no âmbito da dogmática penal aplicada a esta legislação especial: quando o preposto atua em estrito cumprimento de ordem de superior hierárquico que determina a retenção indevida, a responsabilidade penal desloca-se para quem ordenou a prática ilegal.",
+    "id": "c10e7777-416a-4df4-b88d-5bde8d5508ae",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Por se tratar de uma contravenção penal de natureza dolosa, a tentativa de retenção de documento de identificação pessoal é punida com a pena reduzida de um a dois terços.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme a regra geral do Direito Penal brasileiro (art. 14, parágrafo único, do Código Penal c/c a Lei das Contravenções Penais), as contravenções penais não admitem tentativa. Portanto, a tentativa de retenção de documento é fato atípico.",
+    "id": "917ea0b5-9acc-4ba2-8abd-0aa091720dfa",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Ainda que o documento de identificação pessoal esteja em formato digital (como a CNH digital ou o RG digital em aplicativos oficiais do governo), a lógica de proibição da retenção de acessos e dispositivos físicos de custódia indevida alinha-se ao espírito protetivo da Lei n. 5.553/1968 contra qualquer forma de cerceamento da identificação do cidadão.",
+    "gabarito": "CERTO",
+    "comentario": "A interpretação teleológica e sistêmica da legislação protetiva dos documentos de identificação abrange a ratio legis da norma: impedir que o cidadão fique privado do acesso ou do uso de seus meios de identificação oficial, princípio que se irradia inclusive para os meios tecnológicos modernos de identificação pessoal.",
+    "id": "fe63a2d0-dc52-4039-ac8d-7ff1fd937e5f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n O crime de homicídio simples, quando cometido por um único agente em atividade típica de grupo de extermínio, integra o rol dos crimes hediondos.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 1º, inciso I, da Lei n. 8.072/1990, o homicídio simples, via de regra, não é hediondo, exceto quando praticado em atividade típica de grupo de extermínio, expressamente ressalvado pela norma, ainda que cometido por um (1) só agente. A assertiva reproduz a exata dicção legal.",
+    "id": "04a42ca5-8221-4713-9379-f8388d6e094d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n Por possuírem natureza eminentemente grave e repugnante, os crimes hediondos são classificados pelo ordenamento jurídico pátrio como imprescritíveis e inafiançáveis.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da questão reside em afirmar que os crimes hediondos são imprescritíveis. Conforme a Constituição Federal e a legislação penal, os crimes hediondos são inafiançáveis e insuscetíveis de graça ou anistia, mas prescrevem normalmente. A imprescritibilidade é restrita ao racismo e à ação de grupos armados contra a ordem constitucional e o Estado Democrático.",
+    "id": "93dd851b-c6d4-4b12-86f4-271a29353405",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n A forma tentada de um crime hediondo afasta a aplicação do regime jurídico severo da Lei dos Crimes Hediondos, exigindo-se a consumação do delito para o reconhecimento de sua hediondez.",
+    "gabarito": "ERRADO",
+    "comentario": "O parágrafo único do art. 1º (e o caput do art. 1º em diversas passagens) da Lei n. 8.072/1990 estabelece expressamente que os crimes são considerados hediondos tanto na forma consumada quanto tentada, não havendo distinção para fins de reconhecimento da hediondez.",
+    "id": "48ee802c-696f-4c1d-84eb-88af7f788f0d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n O crime de tortura, embora receba tratamento rigoroso e seja equiparado aos crimes hediondos para fins de proibições constitucionais e legais, não figura propriamente no rol taxativo dos crimes hediondos da Lei n. 8.072/1990.",
+    "gabarito": "CERTO",
+    "comentario": "A tortura é um crime equiparado a hediondo (mnemônico TTT: Tortura, Tráfico e Terrorismo), nos termos do art. 2º da Lei n. 8.072/1990 e do art. 5º, inciso XLIII, da Constituição Federal. Embora seus efeitos jurídicos penais e de execução sejam equiparados, doutrinariamente e legalmente diferencia-se do rol de crimes hediondos propriamente ditos.",
+    "id": "0916e1e2-0cfd-4036-9a8b-bd100bbda278",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n Com a edição do Pacote Anticrime, o furto qualificado pelo emprego de explosivo ou de artefato análogo que cause perigo comum passou a integrar o rol dos crimes hediondos, o que não ocorreu com o crime de roubo com o emprego de explosivos.",
+    "gabarito": "CERTO",
+    "comentario": "O item está rigorosamente correto. O art. 1º, inciso IX, da Lei n. 8.072/1990 incluiu expressamente o furto qualificado pelo emprego de explosivo (Art. 155, § 4º-A, do CP) no rol de hediondos. O roubo com emprego de explosivos, por sua vez, não foi incluído pelo legislador no rol taxativo, constituindo lacuna literal relevante cobrada por bancas.",
+    "id": "47c77f93-8b16-4d2c-8c4d-1f132a08b6b7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n O prazo da prisão temporária para os investigados pela prática de crimes hediondos ou equiparados é de trinta dias, prorrogável por igual período em caso de extrema e comprovada necessidade.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente o art. 2º, § 4º, da Lei n. 8.072/1990, que estabelece o prazo diferenciado de 30 dias, prorrogável por mais 30 dias, derrogando o prazo comum da lei de prisão temporária (que é de 5 dias prorrogáveis) para os delitos hediondos e equiparados.",
+    "id": "8ed62083-7861-46a1-8a46-592a1b1563ff",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n A decretação da prisão preventiva de um indivíduo acusado da prática de crime hediondo pode ocorrer de forma automática pelo juiz, exclusivamente em razão da gravidade abstrata do delito imputado.",
+    "gabarito": "ERRADO",
+    "comentario": "A gravidade abstrata do crime hediondo não autoriza a decretação automática de prisão preventiva (ou temporária). É imprescindível a demonstração concreta dos requisitos cautelares previstos no Código de Processo Penal (fumus commissi delicti e periculum libertatis), conforme jurisprudência pacífica do STF.",
+    "id": "96bf0cb0-a9e6-4fdf-9f84-42e83fc70f19",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n Condenado primário pela prática de crime hediondo sem resultado morte precisará cumprir ao menos 70% da pena privativa de liberdade para alcançar a progressão de regime prisional.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto de acordo com o art. 112, inciso V, da Lei de Execução Penal (LEP), com a redação dada pelas atualizações normativas aplicáveis. O requisito objetivo para a progressão de regime do apenado primário condenado por crime hediondo ou equiparado sem resultado morte é o cumprimento de 70% da pena.",
+    "id": "dca56b14-9290-452c-99bd-0fd72855c174",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n Embora os crimes hediondos sejam inafiançáveis por expressa determinação constitucional e legal, o Supremo Tribunal Federal entende ser cabível a concessão de liberdade provisória sem fiança nesses casos.",
+    "gabarito": "CERTO",
+    "comentario": "Perfeito. A Constituição Federal e a Lei n. 8.072/1990 vedam a fiança para os crimes hediondos e equiparados (tornando-os inafiançáveis). Contudo, o STF firmou entendimento de que a vedação da fiança não impede o magistrado de conceder a liberdade provisória sem fiança, desde que ausentes os requisitos autorizadores da prisão preventiva.",
+    "id": "f85038d5-9b9c-45ef-bfb3-699839f96af1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Julgue o item a seguir, com base na Lei n. 8.072/1990:\n\n Todas as modalidades de tráfico ilícito de entorpecentes previstas na Lei de Drogas são consideradas crimes equiparados a hediondos, visto que a lei não faz distinção entre as condutas de uso, transporte e financiamento.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da questão está em generalizar. O STF possui jurisprudência pacífica no sentido de que não são todas as condutas da Lei de Drogas que se equiparam a hediondos. A equiparação recai especificamente sobre o tráfico ilícito fundamental e suas equiparações diretas (arts. 33, caput e § 1º, 34, 36 e 37), excluindo, por exemplo, o mero porte de drogas para consumo pessoal (art. 28) e o tráfico privilegiado (art. 33, § 4º).",
+    "id": "7edf2428-0ae2-4402-bb80-8f918e16ad63",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "O delito de tortura, em todas as suas modalidades tipificadas na legislação ordinária, admite a forma culposa de execução, especialmente quando o agente público atua com negligência no trato de presos sob sua custódia.",
+    "gabarito": "ERRADO",
+    "comentario": "A Lei n. 9.455/1997 não prevê a modalidade culposa para nenhum dos crimes de tortura. O crime é sempre punido a título de dolo (intenção de praticar a conduta descrita). Mesmo na tortura omissiva (§ 2º), exige-se que o garante se omita dolosamente, tendo o dever jurídico de evitar ou apurar a conduta.",
+    "id": "91685dc2-8bff-41c5-8c53-8a1c17a97108",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Considere que um policial rodoviário federal, com o escopo exclusivo de obter de um suspeito a confissão sobre o local onde estaria ocultada uma arma de fogo utilizada em roubo recente, venha a constrangê-lo mediante grave ameaça, causando-lhe intenso sofrimento mental. Nessa situação hipotética, estará configurado o crime de tortura-prova.",
+    "gabarito": "CERTO",
+    "comentario": "A conduta amolda-se perfeitamente ao art. 1º, inciso I, alínea \"a\", da Lei n. 9.455/1997, que tipifica o constrangimento mediante violência ou grave ameaça causando sofrimento físico ou mental com o fim de obter informação, declaração ou confissão da vítima ou de terceira pessoa (modalidade doutrinariamente conhecida como tortura-prova).",
+    "id": "815756d6-a0fb-4f0a-821b-02b11d54a098",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Conforme o entendimento consolidado dos tribunais superiores, a condenação definitiva por crime de tortura impõe obrigatoriamente ao magistrado a fixação do regime inicial fechado para o cumprimento da pena privativa de liberdade.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora o art. 1º, § 7º, da Lei n. 9.455/1997 estabeleça o regime inicial fechado obrigatório, o Supremo Tribunal Federal (STF) e o Superior Tribunal de Justiça (STJ) firmaram entendimento pacífico no sentido de afastar a obrigatoriedade automática, aplicando-se as regras gerais do Código Penal para a fixação do regime prisional conforme o caso concreto.",
+    "id": "6794a0fe-e1f5-4841-979e-e16e755b0446",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A prática de tortura contra pessoa presa ou sujeita a medida de segurança por meio de ato não previsto em lei configura o respectivo crime independentemente da exigência de um fim especial de agir (dolo específico) por parte do agente público.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 1º, § 1º, da Lei n. 9.455/1997 tipifica a conduta de submeter pessoa presa ou sujeita a medida de segurança a sofrimento físico ou mental por meio de ato não previsto em lei ou não resultante de medida legal. Para esta específica figura delitiva, o tipo penal não exige finalidade especial (como obter confissão ou castigar), bastando o dolo genérico de praticar a conduta descrita.",
+    "id": "4b09d249-e3d5-4d32-96bc-69aff893dbb5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Para a caracterização do crime de tortura, é imprescindível a constatação de lesões corporais de natureza física na vítima, sendo juridicamente impossível a configuração do delito quando o sofrimento imposto for exclusivamente de ordem psicológica ou mental.",
+    "gabarito": "ERRADO",
+    "comentario": "O tipo penal da Lei n. 9.455/1997 tipifica expressamente as condutas causadoras de sofrimento físico ou mental. Portanto, o sofrimento puramente psicológico ou mental é plenamente hábil para a configuração do crime de tortura, dispensando-se a existência de vestígios físicos ou lesões corporais.",
+    "id": "3d7c98f7-c50c-45a1-8ae8-9c5ddfaa8a79",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Caso um policial seja condenado definitivamente pela prática de crime de tortura no exercício de suas funções, a perda do cargo público decorrerá como efeito automático da condenação, tornando desnecessária fundamentação específica na sentença para além da expressa declaração do efeito.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 1º, § 5º, da Lei n. 9.455/1997, a condenação acarretará a perda do cargo, função ou emprego público e a interdição para seu exercício pelo dobro do prazo da pena aplicada. O STF e o STJ pacificaram que tal efeito penal é automático, exigindo apenas a expressa declaração na sentença condenatória, sem necessidade de motivação complexa adicional.",
+    "id": "c0b6ff51-ecd0-487b-b428-9b2005e45dec",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "O crime de tortura possui natureza material, consumando-se apenas com a efetiva produção do resultado naturalístico consistente no sofrimento físico ou mental suportado pela vítima, sendo plenamente admissível a tentativa.",
+    "gabarito": "CERTO",
+    "comentario": "A tortura é crime material (ou de resultado), pois o tipo penal exige a ocorrência de um resultado naturalístico (o sofrimento físico ou mental, ou os resultados qualificados de lesão grave/morte). Por ser crime plurissubseccional (que admite fracionamento do iter criminis), a tentativa é perfeitamente admissível (ex: o agente inicia as agressões com dolo de tortura, mas é interrompido por terceiros antes de causar o sofrimento efetivo).",
+    "id": "d3392620-72cf-4e03-8fa9-5f484f06a1e0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A pena do crime de tortura será aumentada de um terço até a metade se o delito for cometido por agente público contra pessoa maior de sessenta anos de idade.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da assertiva está na fração da causa de aumento. O art. 1º, § 4º, da Lei n. 9.455/1997 prevê que o aumento de pena aplicável tanto pelo cometimento por agente público quanto por ser praticado contra maior de 60 anos (além de criança, gestante, portador de deficiência ou adolescente) é de um sexto até um terço (1/6 a 1/3), e não de um terço até a metade.",
+    "id": "0a65a0aa-1a26-4306-a90a-57317448d787",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A lei penal brasileira é aplicável ao crime de tortura praticado fora do território nacional, desde que a vítima seja de nacionalidade brasileira ou que o autor do fato seja encontrado em local sob jurisdição brasileira.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz a exata literalidade do art. 2º da Lei n. 9.455/1997, que consagra a extraterritorialidade incondicionada/especial para o delito de tortura, bastando que a vítima seja brasileira ou que o agente se encontre em local sob jurisdição brasileira.",
+    "id": "9d4a38d4-2376-4b7f-844a-75dfb984fae1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Determinado indivíduo, com o intuito de aplicar castigo pessoal a seu filho menor de idade mantido sob sua autoridade e guarda, submeteu-o a intenso sofrimento físico mediante violência moderada. Nessa situação, a conduta não configura crime de tortura, visto que o tipo penal exige violência grave para todas as suas modalidades.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva erra ao afirmar que o tipo penal exige violência grave. O art. 1º, inciso II (tortura-castigo), exige o emprego de violência ou grave ameaça para submeter alguém sob guarda, poder ou autoridade a intenso sofrimento físico ou mental, mas a lei não restringe o conceito de violência a \"grave\", bastando que o resultado da violência ou grave ameaça gere o intenso sofrimento exigido pelo tipo.",
+    "id": "6b7ec9b6-de46-4815-a331-2fdb0484a2b6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "O policiamento rodoviário federal ostensivo, executado com vistas à preservação da ordem pública e da incolumidade das pessoas nas rodovias federais, constitui atividade institucional permanente da PRF.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz a essência do art. 144, § 2º, da Constituição Federal e o disposto no Decreto n. 1.655/1995, que qualificam a PRF como órgão permanente destinado ao patrulhamento ostensivo e policiamento das rodovias federais.",
+    "id": "2e1909f6-5a51-4ee2-84c4-28b09673d299",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "Compete à Polícia Rodoviária Federal a execução de serviços de prevenção de acidentes, atendimento às vítimas e salvamento nas rodovias e estradas federais.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 1º, inciso IV, do Decreto n. 1.655/1995 e o art. 47, inciso IV, do Decreto n. 9.662/2019, constitui competência direta da PRF executar serviços de prevenção, atendimento de acidentes e salvamento de vítimas nas rodovias federais.",
+    "id": "bdd755f6-ee8e-4cee-8bd8-730ae74352e9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "Incumbe privativamente à PRF a coordenação geral e o planejamento autônomo de todas as medidas de segurança e escoltas nos deslocamentos do Presidente da República em território nacional.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora a PRF execute as medidas de segurança e escoltas (conforme o art. 1º, VIII, do Decreto n. 1.655/1995), o dispositivo legal ressalva expressamente que tal atuação ocorre sob a coordenação do órgão competente, e não de forma isolada ou autônoma pela PRF.",
+    "id": "37c4fa97-a382-4a76-9dda-efd7203a6780",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "O documento de identidade funcional emitido aos servidores policiais da PRF confere o direito ao livre porte de arma em todo o território nacional, além de franco acesso aos locais sob fiscalização do órgão.",
+    "gabarito": "CERTO",
+    "comentario": "A afirmação reproduz literalmente o comando do art. 2º do Decreto n. 1.655/1995, que assegura o livre porte de arma e o franco acesso aos locais fiscalizados exclusivamente aos servidores policiais da instituição.",
+    "id": "97b69989-2ad0-4655-8cba-781ce3d95723",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "Caso uma construtora realize obra irregular à margem de uma rodovia federal, interrompendo faixa de rolamento sem autorização, a PRF terá competência legal para promover a interdição da obra e aplicar as multas civis e sanções urbanísticas cabíveis à empresa infratora.",
+    "gabarito": "ERRADO",
+    "comentario": "A PRF possui competência para assegurar a livre circulação e promover a interdição de construções e obras não autorizadas que afetem a rodovia (art. 1º, VII, do Decreto n. 1.655/1995), porém não possui competência para aplicar multas civis ou sanções urbanísticas gerais, que fogem ao seu poder de polícia de trânsito e segurança viária.",
+    "id": "97efcddd-a042-4e86-9d7c-79df9aa95080",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "O Decreto n. 9.662/2019 incluiu expressamente no rol de autoridades passíveis de escolta de segurança e planejamento por parte da PRF o Vice-Presidente da República.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 47, inciso XI, do Decreto n. 9.662/2019 atualizou o rol de autoridades contempladas com medidas de segurança e escolta nas rodovias federais, inserindo expressamente o Vice-Presidente da República, o que diferencia o texto atual em relação à redação original do Decreto n. 1.655/1995.",
+    "id": "b2ac4389-72dc-45f8-a6e8-5efb5d5b017a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "Constitui atribuição legal da Polícia Rodoviária Federal a lavratura do Termo Circunstanciado de Ocorrência (TCO) relativo a infrações de menor potencial ofensivo constatadas no exercício de suas funções.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta em virtude da inclusão promovida pelo Decreto n. 10.073/2019 no art. 47, inciso XII, do Decreto n. 9.662/2019, que passou a prever expressamente a competência da PRF para lavrar o termo circunstanciado de que trata o art. 69 da Lei n. 9.099/1995.",
+    "id": "fee216dc-fb78-4ec1-99ed-2d49b8b65fbc",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "A atuação da PRF restringe-se estritamente ao patrulhamento ostensivo de trânsito, sendo vedado ao órgão o exercício de poderes de autoridade de trânsito ou a aplicação de penalidades como multas e advertências.",
+    "gabarito": "ERRADO",
+    "comentario": "Errado. A PRF exerce plenamente os poderes de autoridade de trânsito nas rodovias e estradas federais, cumprindo e fazendo cumprir a legislação pertinente, aplicando multas, advertências e demais penalidades cabíveis dentro de sua esfera de competência (Art. 1º, II e III, do Decreto n. 1.655/1995 e Art. 47, II, do Decreto n. 9.662/2019).",
+    "id": "03be7521-8060-4f89-8390-b469c9fe9084",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "O documento de identidade funcional dos servidores da PRF, sejam eles policiais ou administrativos, assegura o livre porte de arma em todo o território nacional.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro reside em estender a prerrogativa aos servidores administrativos. O art. 2º do Decreto n. 1.655/1995 restringe expressamente o livre porte de arma e o franco acesso aos servidores policiais da corporação.",
+    "id": "48c11b84-c2c7-4295-9f7e-a6ab3627d880",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)",
+    "pergunta": "Ingressa no campo das competências institucionais da PRF planejar, coordenar e executar o policiamento, a prevenção e a repressão de crimes não apenas nas rodovias federais, mas também nas demais áreas de interesse da União.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reflete a literalidade do art. 47, inciso I, do Decreto n. 9.662/2019, que ampliou e consolidou a atuação da PRF na prevenção e repressão de crimes tanto nas rodovias federais quanto nas demais áreas de interesse da União.",
+    "id": "d316c24b-f341-4d46-974f-8eea552896d2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "No âmbito dos Juizados Especiais Criminais, consideram-se infrações penais de menor potencial ofensivo todas as contravenções penais e os crimes a que a lei comine pena máxima não superior a dois anos, cumulada ou não com multa.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz a literalidade do art. 61 da Lei n. 9.099/1995, que define de forma exata o âmbito material de incidência das infrações de menor potencial ofensivo.",
+    "id": "5c7cf07a-53fd-492c-967e-54bd07dce953",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "Caso o acusado de uma infração de menor potencial ofensivo não seja localizado no endereço fornecido para fins de citação pessoal no Juizado Especial Criminal, admitir-se-á a citação editalícia para garantir a celeridade processual.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos do parágrafo único do art. 66 da Lei n. 9.099/1995, o JECrim não admite citação por edital. Caso o acusado não seja encontrado para a citação pessoal, o juiz remeterá as peças existentes ao Juízo comum para adoção do procedimento ordinário ou sumário previsto em lei.",
+    "id": "4f80000e-3abe-4c48-9b0d-8bb369e24ae5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "O descumprimento injustificado das cláusulas estabelecidas em transação penal homologada judicialmente configura, além da revogação do benefício, a prática do crime autônomo de desobediência pelo beneficiário.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme fixado pela Súmula Vinculante 35 do STF, o descumprimento das cláusulas da transação penal retoma a situação anterior e possibilita ao Ministério Público a continuidade da persecução penal mediante oferecimento de denúncia, sem configurar o crime de desobediência.",
+    "id": "12c0603f-bc28-4fea-83fe-ec7c6b6c8b68",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "A suspensão condicional do processo é cabível nos crimes em que a pena mínima cominada for igual ou inferior a um ano, independentemente de se tratar de infração de menor potencial ofensivo stricto sensu.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta e reflete o caput do art. 89 da Lei n. 9.099/1995. O instituto do sursis processual exige apenas que a pena mínima seja igual ou inferior a um ano, abrangendo crimes cuja pena máxima ultrapasse dois anos (desde que respeitados os demais requisitos).",
+    "id": "4806f5fc-bfe9-41a9-9ae5-220541a73111",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Aos crimes praticados com violência doméstica e familiar contra a mulher, cuja pena máxima não ultrapasse dois anos, aplicam-se plenamente os institutos da transação penal e da suspensão condicional do processo previstos na Lei n. 9.099/1995.",
+    "gabarito": "ERRADO",
+    "comentario": "O art. 41 da Lei n. 11.340/2006 (Lei Maria da Penha) afasta integralmente a incidência da Lei n. 9.099/1995 aos crimes praticados em contexto de violência doméstica e familiar contra a mulher, entendimento pacificado na Súmula 536 do STJ.",
+    "id": "12f1dc6b-e548-4ef0-973c-09ea0a67dc62",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "Lavrado o Termo Circunstanciado de Ocorrência (TCO) pela autoridade policial, ao autor do fato que for imediatamente encaminhado ao Juizado ou assumir o compromisso formal de a ele comparecer não se imporá prisão em flagrante, nem se exigirá fiança.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva transcreve com exatidão a regra protetiva do parágrafo único do art. 69 da Lei n. 9.099/1995, que consagra o escopo descarcerizador do microssistema dos juizados.",
+    "id": "fd7785d5-5a10-4859-ac10-a7532f233fd5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "Durante o período de prova da suspensão condicional do processo, o prazo prescricional da pretensão punitiva continuará correndo normalmente, sobrestando-se apenas os atos instrutórios.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos expressos do art. 89, § 6º, da Lei n. 9.099/1995, durante o prazo de suspensão do processo, não correrá a prescrição, havendo expressa causa suspensiva da prescrição.",
+    "id": "080429a0-a91d-461c-89df-fb5e8f55281e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "A sentença que homologa a transação penal faz coisa julgada material, impedindo qualquer rediscussão dos fatos ou posterior oferecimento de denúncia pelo Ministério Público, ainda que haja dolo ou fraude na celebração.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme a jurisprudência consolidada do STF e o teor da Súmula Vinculante 35, a homologação da transação penal não faz coisa julgada material; em caso de descumprimento das obrigações assumidas, retoma-se o status quo ante com possibilidade de oferecimento de denúncia.",
+    "id": "1842f84e-86df-49d2-a20a-f1efffa2f574",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "Dada a informalidade e a simplicidade que regem os Juizados Especiais Criminais, faculta-se ao réu comparecer aos atos processuais desacompanhado de advogado nas infrações de menor repercussão econômica.",
+    "gabarito": "ERRADO",
+    "comentario": "No âmbito criminal dos Juizados Especiais (JECrim), a defesa técnica exercida por advogado ou defensor público é obrigatória (art. 68 da Lei n. 9.099/1995). A dispensa de advogado ocorre apenas no Juizado Especial Cível para causas de menor valor, jamais no âmbito penal.",
+    "id": "a9d83430-a706-4ad1-a594-283e35770332",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PROCESSUAL PENAL",
+    "topico_edital": "DIREITO PROCESSUAL PENAL - Termo Circunstanciado de Ocorrência",
+    "pergunta": "O benefício da suspensão condicional do processo não é aplicável em relação às infrações penais cometidas em concurso material quando a pena mínima cominada, considerada pelo somatório, ultrapassar o limite de um ano.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz integralmente a diretriz da Súmula 243 do STJ, que veda a suspensão condicional do processo em casos de concurso material, formal ou continuidade delitiva quando o somatório ou a majoração da pena mínima ultrapassar o teto legal de um ano.",
+    "id": "0168260f-6d46-4402-9b09-316f5ece74a1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Fiscalização de Alcoolemia",
+    "pergunta": "Durante uma fiscalização de rotina em rodovia federal, um policial rodoviário federal aborda um condutor que apresenta odor etílico e dificuldade na fala. O condutor recusa-se a soprar o etilômetro. Diante da ausência de resultado numérico do bafômetro, o agente fica impedido de lavrar o auto de infração de natureza administrativa por alcoolemia.",
+    "gabarito": "ERRADO",
+    "comentario": "A recusa do condutor em se submeter ao teste de etilômetro configura infração administrativa autônoma prevista no art. 165-A do CTB (referenciada pela Resolução CONTRAN n. 432/2013), independentemente da ausência de quantificação por aparelho técnico ou da presença de sinais visíveis de embriaguez.",
+    "id": "efb7bef2-6d31-440a-93e2-86a880d03beb",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Fiscalização de Alcoolemia",
+    "pergunta": "Para fins de autuação administrativa decorrente do teste de etilômetro na fiscalização de trânsito, o agente da autoridade de trânsito deve utilizar o valor bruto aferido no visor do aparelho (medição bruta), visto que os descontos técnicos são aplicados exclusivamente na esfera judicial.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme a Resolução CONTRAN n. 432/2013, antes da autuação, deve ser descontado do resultado da medição o Erro Máximo Admissível previsto no Anexo I da norma, utilizando-se o Valor Considerado (VC). Jamais se autua com base na medição bruta.",
+    "id": "5bb19710-189f-4f92-a3c2-296d164b1981",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "O transporte de cargas sólidas a granel em vias abertas à circulação pública exige que a carga esteja totalmente coberta por lona ou dispositivo similar em bom estado de conservação, sendo vedado que a carga ultrapasse os limites físicos da carroceria do veículo.",
+    "gabarito": "CERTO",
+    "comentario": "A Resolução CONTRAN n. 946/2022 determina expressamente que toda carga de sólido a granel deve estar totalmente coberta por lona ou dispositivo similar (manual, mecânico ou automático) e proíbe que a carga exceda os limites da carroceria sob qualquer hipótese.",
+    "id": "6960fc21-b923-4f18-b467-67a89ea96eea",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+    "pergunta": "É permitida a concessão de Autorização Especial de Trânsito (AET) para regularizar o transporte de cargas volumosas nas partes externas de automóveis e camionetas, desde que o condutor comprove estabilidade estrutural do bagageiro de teto.",
+    "gabarito": "ERRADO",
+    "comentario": "A Resolução CONTRAN n. 955/2022 estabelece expressamente que é vedada, em qualquer hipótese, a concessão de Autorização Especial de Trânsito (AET) para o transporte de cargas nas partes externas dos veículos por ela abrangidos (automóveis, caminhonetes, camionetas e utilitários).",
+    "id": "0be13b72-0e88-4da1-bbe3-a73e16eba1d4",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)",
+    "pergunta": "O Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS), disciplinado pelo CONTRAN, está estruturado sob a abordagem de Sistema Seguro e Visão Zero, estabelecendo como meta global a redução, no período de 10 anos, de no mínimo à metade o índice de mortes no trânsito por 100 mil habitantes, tendo como base o ano de 2020.",
+    "gabarito": "CERTO",
+    "comentario": "A Resolução CONTRAN n. 1.004/2023 consolida os princípios do Sistema Seguro e da Visão Zero, fixando formalmente a meta global de reduzir à metade o índice de mortes por 100 mil habitantes em 10 anos, tomando por referência o índice apurado no ano de 2020, em perfeita consonância com as diretrizes legais do PNATRANS.",
+    "id": "d26cf981-c695-4f13-a14a-00443e294de4",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "No âmbito do Sistema Nacional de Trânsito, a retenção do veículo e o recolhimento do documento de habilitação constituem penalidades de natureza cautelar aplicadas exclusivamente após o trânsito em julgado do processo administrativo de trânsito.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva está incorreta porque mistura os conceitos de penalidade e medida administrativa. A retenção do veículo e o recolhimento do documento de habilitação são medidas administrativas (previstas no art. 269 do CTB), aplicadas de forma imediata pelo agente de trânsito no momento da constatação da infração, sem a necessidade de aguardar o trânsito em julgado de processo administrativo, diferentemente das penalidades.",
+    "id": "fb7b8ae2-4a7d-4689-92a2-ae15f3e5fa79",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "Para o condutor que exerce atividade remunerada (EAR) em seu veículo, a penalidade de suspensão do direito de dirigir por acúmulo de pontos será imposta sempre que ele atingir o limite de trinta pontos no período de doze meses, independentemente da gravidade das infrações cometidas.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz exatamente a regra do art. 261, § 5º, do CTB. O motorista que exerce atividade remunerada possui tratamento diferenciado: o limite para suspensão por pontos é fixado em 30 pontos, independentemente de ter cometido infrações gravíssimas, graves, médias ou leves.",
+    "id": "5cdac677-3063-41ec-a319-0e73b154d4f9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "A penalidade de advertência por escrito deverá ser imposta obrigatoriamente aos condutores que cometam infração de natureza leve ou média passível de multa, desde que o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
+    "gabarito": "CERTO",
+    "comentario": "A questão está correta, pois reflete a literalidade do art. 267 do CTB. A advertência por escrito substitui a pena de multa nas infrações de natureza leve ou média, desde que seja primário na prática de infrações no período de 12 meses anteriores.",
+    "id": "d504ecf9-ea5c-4dba-be1a-c37f1c17ccb2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "A imposição da penalidade de suspensão do direito de dirigir acarreta a manutenção dos pontos acumulados no prontuário do condutor para fins de contagem nos ciclos subsequentes, garantindo a continuidade do histórico do infrator.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva erra ao afirmar que os pontos são mantidos. Conforme expressamente estabelece o art. 261, § 10, do CTB, a imposição da penalidade de suspensão do direito de dirigir elimina a quantidade de pontos computados para fins de contagem subsequente, zerando o prontuário do condutor para aquele ciclo.",
+    "id": "7ad09fb1-2bd0-434a-a2b6-4c6ae1c92589",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "Caso um veículo seja flagrado transitando com excesso de peso bruto total cuja carga provenha de mais de um embarcador, a responsabilidade pela infração recairá solidariamente sobre todos os embarcadores identificados na documentação fiscal.",
+    "gabarito": "ERRADO",
+    "comentario": "A questão contraria o art. 257, § 5º e § 6º, do CTB. O embarcador só responde isoladamente quando for o único remetente e o peso declarado for inferior ao aferido. Quando a carga for proveniente de mais de um embarcador e ultrapassar o peso bruto total, o responsável pela infração é o transportador, e não os embarcadores solidariamente.",
+    "id": "5134098a-8daa-4513-acb7-189bc97f28e9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "No transporte de cargas sólidas a granel em vias abertas à circulação pública, a utilização de lona de cobertura é obrigatória, devendo o dispositivo estar em bom estado de conservação, ancorado à carroceria e garantir o encobrimento total da carga, sem prejuízo à sinalização e à iluminação do veículo.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme as normas de transporte de sólidos a granel, a carga deve obrigatoriamente estar totalmente coberta por lona ou dispositivo similar em bom estado, ancorado de forma segura e sem obstruir os equipamentos obrigatórios de iluminação e sinalização do veículo.",
+    "id": "3d9d73dc-7f63-415b-a596-e2140bab28bd",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)",
+    "pergunta": "A JARI, órgão colegiado integrante do Sistema Nacional de Trânsito, possui competência para fiscalizar as rodovias federais e proceder à revisão de ofício de autos de infração que apresentem vícios formais evidentes.",
+    "gabarito": "ERRADO",
+    "comentario": "A JARI possui competência exclusiva para julgar recursos interpostos contra penalidades, não exercendo atividades de fiscalização, autuação e não podendo revisar autos de ofício, pois sua atuação é estritamente vinculada à provocação por recurso formal.",
+    "id": "3352720d-d0ef-44f9-8069-d5ed9e472d87",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "O transporte excepcional de passageiros em compartimento de carga de veículos de carga ou mistos pode ser autorizado pela autoridade de trânsito local, mesmo havendo linha regular de transporte coletivo, desde que o veículo esteja devidamente adaptado com Certificado de Segurança Veicular (CSV).",
+    "gabarito": "ERRADO",
+    "comentario": "A existência de linha regular de transporte coletivo no trecho constitui óbice intransponível, sendo expressamente vedada a concessão de autorização para o transporte de passageiros em compartimento de carga, ainda que o veículo atenda a todos os requisitos técnicos de adaptação.",
+    "id": "81298dc3-334f-43bc-b347-1e647eb34227",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)",
+    "pergunta": "É vedada, em qualquer hipótese, a cumulação de funções entre membros de Juntas Administrativas de Recursos de Infrações (JARI) e integrantes do Conselho Estadual de Trânsito (CETRAN) ou do Conselho de Trânsito do Distrito Federal (ContranDIFE).",
+    "gabarito": "CERTO",
+    "comentario": "A regulamentação das JARI proíbe expressamente que seus integrantes façam parte simultaneamente do CETRAN ou do ContranDIFE, visando garantir a imparcialidade, a impessoalidade e a separação de instâncias no contencioso administrativo de trânsito.",
+    "id": "610d5e24-e3e3-419f-80b3-f0c989472180",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "Na fiscalização do tempo de direção do motorista profissional de transporte de cargas, o período em que o veículo permanece imobilizado em congestionamentos de trânsito é computado legalmente como intervalo de descanso obrigatório.",
+    "gabarito": "ERRADO",
+    "comentario": "Interrupções involuntárias do fluxo de tráfego, tais como congestionamentos e paradas em semáforos, configuram interrupções forçadas e não constituem intervalo de descanso válido para fins de apuração da jornada e dos tempos de condução do motorista profissional.",
+    "id": "299de084-49d7-478d-ae6d-9b024a170070",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "No âmbito da fiscalização de trânsito realizada pela Polícia Rodoviária Federal, a remoção do veículo e a retenção de documentos são classificadas juridicamente como medidas administrativas de caráter instrumental, diferenciando-se das penalidades por não constituírem sanções repressivas decorrentes de processo administrativo punitivo.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. As medidas administrativas (como retenção e remoção) possuem natureza preventiva, acautelatória e de polícia ostensiva, visando a imediata regularização da situação de trânsito ou cessação do perigo, sem se confundirem com as penalidades (multa, suspensão, cassação), que exigem o devido processo administrativo e contraditório prévio para sua imposição definitiva.",
+    "id": "e34af502-2dc3-4fe6-ad7f-f84e3e208e25",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "Para o condutor que exerce atividade remunerada (EAR) em seu veículo, a penalidade de suspensão do direito de dirigir por acumulação de pontos será imposta sempre que o motorista atingir o limite de 30 pontos no período de 12 meses, independentemente da gravidade das infrações cometidas.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme a regra específica do art. 261, § 5º, do CTB, o condutor que exerce atividade remunerada e possui tal informação registrada em sua CNH desfruta da prerrogativa de ter o teto de pontos unificado em 30 pontos, independentemente de ter cometido infrações médias, graves ou gravíssimas, afastando a regra escalonada geral de 20 ou 40 pontos.",
+    "id": "1d6c6763-59f1-48fb-9772-923ddd51fbe2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "Caso o órgão executivo de trânsito competente deixe de expedir a notificação da autuação no prazo máximo de sessenta dias contados da data da infração, o auto de infração será julgado insubsistente e arquivado.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da assertiva está no prazo. De acordo com o art. 281, parágrafo único, inciso II, do CTB, o prazo limite para a expedição da notificação da autuação é de 30 (trinta) dias, e não sessenta dias. Esgotado esse prazo sem a devida expedição, o auto de infração é arquivado.",
+    "id": "1310fa2c-d106-4681-85f3-9688776eefd8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "A penalidade de advertência por escrito deverá ser imposta obrigatoriamente pela autoridade de trânsito para infrações de natureza leve ou média, desde que o infrator não tenha cometido nenhuma outra infração nos últimos doze meses.",
+    "gabarito": "CERTO",
+    "comentario": "O item reproduz a literalidade do art. 267 do CTB. A advertência por escrito não é uma faculdade puramente discricionária desvinculada de requisitos, mas sim uma imposição legal (\"deverá ser imposta\") quando o condutor cometer infração de natureza leve ou média e ostentar primariedade no período de 12 meses anteriores.",
+    "id": "2e8bc2b2-7546-448a-9d83-9c6e1872afe5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "O motorista flagrado conduzindo veículo automotor sob a influência de álcool comete infração de natureza gravíssima, cuja penalidade de multa básica prevista no tipo infracional é multiplicada por dez vezes, acumulando-se obrigatoriamente a suspensão do direito de dirigir por 12 meses.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está rigorosamente correta. O art. 165 do CTB tipifica a conduta de dirigir sob a influência de álcool como infração gravíssima, punida com multa multiplicada por 10 (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses, além da retenção do veículo até a apresentação de condutor habilitado.",
+    "id": "37c640b6-6672-4465-97bc-aeeac6ce81a1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+    "pergunta": "Durante uma fiscalização de trânsito em rodovia federal, um agente da Polícia Rodoviária Federal aborda um automóvel de passeio equipado com bagageiro de teto cuja carga total ultrapassa a altura de 50 centímetros em relação ao teto do veículo. Nessa situação, o condutor incorre em descumprimento das normas de transporte externo estabelecidas pelo CONTRAN.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme as diretrizes da Resolução CONTRAN n. 955/2022, a altura máxima permitida para cargas transportadas em bagageiros ou suportes superiores instalados em automóveis é de 50 centímetros, já incluída a estrutura do acessório. Ultrapassar esse limite técnico caracteriza irregularidade passível de autuação.",
+    "id": "c2cd1d02-b02d-4abf-ac78-f1dc329c5d24",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "O motorista de um caminhão de carga utiliza cordas náuticas de alta resistência para realizar a fixação e o tensionamento de toras de madeira na carroceria, alegando perante a fiscalização que o material suporta com folga o peso dos feixes. Nessa situação, o procedimento adotado pelo condutor está em conformidade com as exigências de segurança viária.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos da Resolução CONTRAN n. 945/2022, o uso de cordas como dispositivo de amarração de carga é terminantemente proibido. As normas técnicas exigem o emprego exclusivo de dispositivos adequados de contenção, tais como cintas têxteis, correntes ou cabos de aço com fator de segurança mínimo correspondente ao dobro do peso da carga. As cordas são admitidas apenas para a fixação de lonas de cobertura.",
+    "id": "aad11502-7285-40dc-b0a2-7a0d88f6260e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "Para fins de fiscalização do tempo de direção do motorista profissional de transporte rodoviário de cargas, o período em que o veículo permanece retido em congestionamentos severos ao longo da rodovia deve ser contabilizado como intervalo de descanso obrigatório.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o arcabouço normativo da Resolução CONTRAN n. 525/2015, o tempo de direção compreende o período em que o veículo está em movimento e o condutor efetivamente ao volante. As interrupções involuntárias decorrentes do fluxo de trânsito, tais como paradas em semáforos ou retenções em congestionamentos, não configuram intervalo de descanso para fins de cumprimento da jornada profissional.",
+    "id": "f82c91a0-5dcd-425f-bf83-46ceb5ec938a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "A ausência de derramamento de carga sobre a pista de rolamento afasta por si só a lavratura de auto de infração por amarração inadequada, uma vez que a exigência de dispositivos de contenção está condicionada à efetiva queda de materiais durante o trajeto.",
+    "gabarito": "ERRADO",
+    "comentario": "A Resolução CONTRAN n. 945/2022 estabelece regras de segurança ativa e preventiva cujo objetivo é impedir qualquer movimento relativo da carga sob forças de inércia (frenagens, curvas). A inobservância dos requisitos técnicos de amarração, ancoragem e tensionamento configura infração de trânsito de natureza formal, independentemente de ter ocorrido ou não o derramamento físico da carga na via.",
+    "id": "6791bbdd-5444-4323-88de-3ec6e27e46bd",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "O motorista profissional de veículo destinado ao transporte rodoviário de cargas com PBT superior a 4.536 kg pode conduzir o veículo ininterruptamente por até seis horas antes de realizar o intervalo obrigatório de trinta minutos de descanso.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com os limites objetivos fixados pela Resolução CONTRAN n. 525/2015, é vedado ao motorista profissional de transporte de cargas dirigir por mais de 5 horas e meia ininterruptas, devendo ser observado o intervalo de descanso de no mínimo 30 minutos a cada período máximo de 6 horas de condução acumulada. O limite máximo de direção ininterrupta para cargas é de 5 horas e meia, tornando o enunciado incorreto ao estipular seis horas contínuas.",
+    "id": "e7c5b50c-2b59-46c5-8b21-b17e65f8dc92",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A aplicação subsidiária da Lei nº 9.099/1995 aos crimes de trânsito de menor potencial ofensivo afasta-se de forma expressa caso o condutor esteja sob a influência de álcool ou substância psicoativa que determine dependência, ainda que o resultado seja apenas uma lesão corporal culposa simples.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 291, § 1º, inciso I, do CTB, a vedação à aplicação dos institutos da Lei nº 9.099/1995 (como transação penal e composição civil) nas lesões corporais culposas incide especificamente quando o agente estiver sob a influência de álcool ou substância psicoativa, em concurso com a infração de lesão corporal qualificada ou nas hipóteses legais. A assertiva torna-se incorreta ao generalizar a exclusão desconsiderando a tipificação exata do parágrafo, embora a embriaguez qualifique o delito. (Nota técnica: o § 1º do art. 291 veda a aplicação dos arts. 74, 76 e 88 da Lei 9.099/95 à lesão corporal culposa se o agente estiver sob influência de álcool).",
+    "id": "f5fad2a3-9c8d-488f-93f4-ae805d10dfc7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O condutor de veículo automotor que pratica homicídio culposo na direção de veículo automotor fará jus à imunidade à prisão em flagrante e à dispensa de fiança, desde que preste pronto e integral socorro à vítima do sinistro.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz a literalidade do art. 301 do CTB. Nos casos de sinistros de trânsito que resultem em vítima (homicídio culposo ou lesão corporal culposa), não se imporá a prisão em flagrante nem se exigirá fiança se o condutor prestar pronto e integral socorro à vítima.",
+    "id": "98a37e5d-1ced-41da-a09f-8f7c183e0045",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A penalidade de suspensão da habilitação para dirigir veículo automotor inicia-se imediatamente após o trânsito em julgado da sentença penal condenatória, independentemente de o réu estar ou não recolhido a estabelecimento prisional por efeito de outra condenação.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva contraria expressamente o art. 293, § 2º, do CTB, o qual estabelece que a penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir veículo automotor não se inicia enquanto o sentenciado, por efeito de condenação penal, estiver recolhido a estabelecimento prisional.",
+    "id": "bb3c85c0-40f9-4c6d-906e-6b95070399d1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A multa reparatória prevista no Código de Trânsito Brasileiro possui natureza indenizatória, aplica-se sempre que houver prejuízo material resultante do crime e o seu pagamento depende de pedido expresso no decorrer da persecução penal.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. Conforme o art. 297 do CTB, a multa reparatória consiste no pagamento de quantia em favor da vítima com base no Código Penal sempre que houver prejuízo material. Ademais, a jurisprudência consolidada dos tribunais superiores exige o pedido expresso na denúncia ou queixa para a fixação de valores indenizatórios mínimos e reparatórios, assegurando o contraditório.",
+    "id": "7a20a530-91da-4414-9a9d-ccbe1b4fb806",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "Nos crimes previstos nos arts. 302 a 312 do CTB, caso o magistrado opte fundamentadamente pela substituição da pena privativa de liberdade por pena restritiva de direitos, a medida substitutiva aplicada deverá consistir obrigatoriamente em prestação de serviços à comunidade ou a entidades públicas vinculadas à reabilitação e ao atendimento de vítimas de trânsito.",
+    "gabarito": "CERTO",
+    "comentario": "A questão reflete exatamente o comando do art. 312-A do CTB. Quando o juiz aplica a substituição da pena privativa de liberdade por restritiva de direitos nos crimes de trânsito dos arts. 302 a 312, a modalidade de prestação de serviços deve se dar obrigatoriamente nas áreas de resgate, pronto-socorro ou recuperação de vítimas de trânsito especificadas na norma.",
+    "id": "dd28e859-1ad8-48b8-a8aa-cd2fa1604a40",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "As alterações legislativas recentes inseriram no Código de Trânsito Brasileiro a vedação expressa à substituição da pena privativa de liberdade por restritiva de direitos nos crimes de homicídio culposo e lesão corporal culposa qualificados pela condução sob influência de álcool ou substância psicoativa.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto e contempla a inovação do art. 312-B do CTB (introduzido pela Lei nº 14.071/2020), que afasta a regra geral benéfica do art. 44, inciso I, do Código Penal para os crimes de homicídio culposo (§ 3º do art. 302) e lesão corporal culposa (§ 2º do art. 303) cometidos sob influência de álcool ou substâncias psicoativas.",
+    "id": "ff883746-46dc-4fc2-9dce-11eef057c823",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O perdão judicial aplicável aos crimes de homicídio culposo e lesão corporal culposa no trânsito encontra previsão expressa e literal no texto permanente do Código de Trânsito Brasileiro, sendo amplamente concedido de forma automática pelo juiz quando as consequências atingirem o próprio cônjuge do condutor.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva é falsa porque o dispositivo do CTB que previa expressamente o perdão judicial (art. 300) foi vetado pelo Presidente da República. Atualmente, a concessão de perdão judicial em crimes de trânsito é tema de construção doutrinária e jurisprudencial por analogia às normas gerais do Código Penal (art. 121, § 5º, e art. 129, § 8º), não havendo previsão literal no corpo do CTB nem concessão automática.",
+    "id": "eb08f95e-2b5f-46d4-a6b4-07e841d6d03d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A decretação da suspensão da habilitação como medida cautelar, durante a fase de investigação policial ou de ação penal, poderá ocorrer por decisão fundamentada do juiz, de ofício, a requerimento do Ministério Público ou mediante representação da autoridade policial.",
+    "gabarito": "CERTO",
+    "comentario": "O item reproduz o teor do art. 294, caput, do CTB, que autoriza judicialmente a medida cautelar de suspensão da permissão ou habilitação em qualquer fase da investigação ou da ação penal, havendo necessidade para a garantia da ordem pública, podendo ser determinada de ofício ou mediante representação/requerimento dos legitimados.",
+    "id": "e841f79a-ddc9-4f9d-9c82-19e0cc6b2b20",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "Tratando-se de reincidência na prática de crimes previstos no Código de Trânsito Brasileiro, a aplicação judicial da penalidade de suspensão da permissão ou da habilitação para dirigir veículo automotor passa a ser obrigatória.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto nos termos do art. 296 do CTB: \"Se o réu for reincidente na prática de crime previsto neste Código, o juiz aplicará a penalidade de suspensão da permissão ou habilitação para dirigir veículo automotor, sem prejuízo das demais sanções penais cabíveis.\"",
+    "id": "9c9d8364-a73e-48b6-8edf-b4024daaa061",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A multa reparatória exigida no âmbito dos crimes de trânsito abrange de forma ampla e irrestrita a reparação por danos morais causados à vítima do sinistro, independentemente da demonstração de prejuízo material no processo.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto porque o art. 297 do CTB restringe expressamente a incidência da multa reparatória aos casos em que houver prejuízo material resultante do crime, não se destinando à reparação automática de danos morais, cuja quantificação refoge ao escopo restrito dessa multa penal reparatória específica.",
+    "id": "32d5558d-a2e7-455a-a6b6-97e9deb2a523",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O crime de embriaguez ao volante, tipificado no art. 306 do Código de Trânsito Brasileiro, classifica-se como delito de perigo abstrato, razão pela qual a sua tipificação penal prescinde da demonstração de dano potencial lesivo ou de efetiva exposição de terceiros a risco concreto.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme a jurisprudência pacificada do STF e do STJ, o crime de embriaguez ao volante é de perigo abstrato. A lei presume o perigo à coletividade a partir da alteração da capacidade psicomotora constatada por meio de concentração igual ou superior a 6 decigramas de álcool por litro de sangue, etilômetro ou sinais indicativos regulamentados, sendo desnecessária a comprovação de perigo concreto ou dano na via.",
+    "id": "890fa640-89b0-4e62-b2d8-e48ac3e8a5f7",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A conduta de dirigir veículo automotor sem possuir permissão para dirigir ou CNH, por si só, configura o crime previsto no art. 309 do CTB, mesmo que o condutor transite de forma prudente, uma vez que se trata de crime de perigo presumido.",
+    "gabarito": "ERRADO",
+    "comentario": "O crime do art. 309 do CTB exige expressamente em seu preceito primário que a conduta de dirigir sem habilitação gere perigo de dano. Trata-se de crime de perigo concreto, diferentemente do art. 310, exigindo-se a demonstração fática de que a condução anormal colocou em risco a segurança viária.",
+    "id": "19a7811b-b720-42d0-968d-97a49ae0d3eb",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O condutor devidamente habilitado que is flagrado conduzindo veículo automotor com a Carteira Nacional de Habilitação vencida há mais de trinta dias comete o crime de direção sem habilitação tipificado no art. 309 do Código de Trânsito Brasileiro.",
+    "gabarito": "ERRADO",
+    "comentario": "O STJ possui entendimento consolidado de que o condutor que possui CNH mas está com o documento vencido não pratica o crime do art. 309 do CTB. A situação configura infração administrativa de trânsito, pois o tipo penal exige que o agente sequer possua habilitação ou permissão (ou esteja com o direito cassado).",
+    "id": "fe15451f-2175-4e38-b928-595bc3a6555d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "Configura o crime de entrega de direção de veículo automotor a pessoa não habilitada (art. 310 do CTB) a conduta de proprietário que empresta seu automóvel a indivíduo sem CNH, sendo o delito de perigo abstrato e independentemente da ocorrência de dano ou perigo concreto na via.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz exatamente o enunciado da Súmula 575 do STJ: \"Constitui crime a conduta de permitir, confiar ou entregar a direção de veículo automotor a pessoa que não seja habilitada, ou que se encontre em qualquer das situações previstas no art. 310 do CTB, independentemente da ocorrência de lesão ou de perigo de dano concreto na condução do veículo.\"",
+    "id": "a29bc0e7-781c-4263-bab0-bb5d8e639587",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "A norma penal incriminadora que tipifica a fuga do local do acidente (art. 305 do CTB) é considerada inconstitucional pelo Supremo Tribunal Federal por violar o princípio constitucional da não autoincriminação.",
+    "gabarito": "ERRADO",
+    "comentario": "O STF, no julgamento do RE 971.959/RS (Repercussão Geral – Tema 907) e na ADC 35, firmou tese de que o art. 305 do CTB é totalmente constitucional, pois o tipo penal não obriga o condutor a produzir prova contra si mesmo, mas pune a conduta de evadir-se para frustrar a responsabilização cível ou penal.",
+    "id": "7c868f69-08d3-454f-aee7-5c6382765f8a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O motorista profissional condenado pela prática de homicídio culposo na direção de veículo automotor faz jus à substituição da pena de suspensão da habilitação por outra restritiva de direitos, sob pena de violação ao livre exercício profissional garantido na Constituição Federal.",
+    "gabarito": "ERRADO",
+    "comentario": "O STF, no julgamento do Tema 486 de Repercussão Geral (RE 607.107), fixou tese de que é constitucional a imposição da pena de suspensão da habilitação ao motorista profissional condenado por homicídio culposo no trânsito, sendo a restrição proporcional e compatível com a exigência de maior cautela da categoria.",
+    "id": "668f07bb-f9bf-4052-9698-3ab600448e19",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "Nos casos de sinistros de trânsito que resultem em vítima, ao condutor do veículo que prestar pronto e integral socorro àquela não se imporá a prisão em flagrante nem se exigirá fiança.",
+    "gabarito": "CERTO",
+    "comentario": "A questão cobra a literalidade do art. 301 do CTB, que consagra a imunidade ao flagrante e a dispensa de fiança ao condutor envolvido em sinistro com vítima que preste pronto e integral socorro, incentivando a assistência imediata.",
+    "id": "9554bec3-03a4-4fd5-884a-f4dc96fec643",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O crime de violação de suspensão ou proibição de se obter a habilitação para dirigir veículo automotor (art. 307 do CTB) configura-se tanto quando o agente descumpre uma suspensão imposta por decisão judicial quanto quando viola uma suspensão de natureza exclusivamente administrativa aplicada pelo DETRAN.",
+    "gabarito": "ERRADO",
+    "comentario": "O STJ firmou jurisprudência no sentido de que o crime do art. 307 do CTB é de natureza penal e pressupõe a violação de suspensão ou proibição imposta por decisão judicial. O descumprimento de penalidade estritamente administrativa configura infração administrativa, sendo atípica para fins do art. 307.",
+    "id": "b6950ee6-2630-4d0c-a5ec-bb995a17ac56",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "Se um condutor, em via pública, disputa corrida automobilística não autorizada gerando situação de risco, e da conduta resulta morte, o crime será qualificado pelo resultado, respondendo pelo art. 308, § 2º, do CTB, desde que as circunstâncias demonstrem que o agente não quis o resultado nem assumiu o risco de produzi-lo.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva transcreve com exatidão a hipótese do art. 308, § 2º, do CTB. Se ficar evidenciado que o racha resultou em morte, mas sem dolo direto ou eventual (culpa na modalidade preterdolosa ou ausência de elemento volitivo quanto ao resultado letal), aplica-se a pena qualificada do próprio CTB. Se houver dolo eventual (assunção do risco), o agente responderá por homicídio doloso perante o Tribunal do Júri (Código Penal).",
+    "id": "66517814-82d6-49c4-b33f-f17fe165d5e2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito",
+    "pergunta": "O delito de inovação artificiosa em caso de sinistro automobilístico com vítima, com o fim de induzir a erro o perito ou o juiz (fraude processual no trânsito, art. 312 do CTB), consuma-se com a efetiva alteração da cena do fato, independentemente de o perito ou o juiz terem sido efetivamente enganados.",
+    "gabarito": "CERTO",
+    "comentario": "O crime previsto no art. 312 do CTB é formal (ou de consumação antecipada). A consumação ocorre no exato momento em que o agente inova artificiosamente o estado de lugar, de coisa ou de pessoa, com o especial fim de agir (induzir a erro), sendo despiciendo o efetivo sucesso do engano sobre a autoridade policial, o perito ou o magistrado.",
+    "id": "c11555fa-0493-4329-9545-d552f2d3ccfb",
+    "prova": "inédita"
   }
 ]
