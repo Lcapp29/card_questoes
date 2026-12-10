@@ -8773,5 +8773,455 @@
     "comentario": "A norma estabelece expressamente que o silêncio da administração pública (órgão de trânsito) pelo prazo de 60 dias sem a prolação de decisão no recurso de reclassificação gera o efeito de aprovação tácita do pedido de reenquadramento apresentado pelo administrado.",
     "id": "ec85b642-bcf6-417d-b236-70ed39047631",
     "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "A responsabilização penal da pessoa jurídica por crimes ambientais depende necessariamente da identificação e da concomitante persecução penal da pessoa física que atuou em seu nome ou em seu benefício.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme jurisprudência pacífica do Supremo Tribunal Federal (STF) e do Superior Tribunal de Justiça (STJ), a responsabilidade penal da pessoa jurídica por crimes ambientais (art. 225, § 3º, da Constituição Federal) não está condicionada à simultânea persecução penal da pessoa física, sendo desnecessária a exigência da dupla imputação obrigatória.",
+    "id": "6e04a12e-f33e-4b90-831b-d9ccf50d0728",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "O delito de caça ilegal de espécimes da fauna silvestre, previsto no art. 29 da Lei n. 9.605/1998, caracteriza-se como crime de perigo abstrato, dispensando a comprovação de efetivo dano ou risco concreto à preservação da fauna.",
+    "gabarito": "CERTO",
+    "comentario": "O tipo penal do art. 29 da Lei n. 9.605/1998 consagra delito formal e de perigo abstrato. A realização de qualquer verbo nuclear (matar, perseguir, caçar, apanhar ou utilizar) sem a devida autorização presume a periculosidade da conduta, independentemente de demonstração de dano ambiental concreto.",
+    "id": "7302487d-2392-4a2e-a3fc-0329394cc04c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "Configura excludente de ilicitude o abate de animal silvestre realizado em estado de necessidade, com a finalidade exclusiva de saciar a fome do agente ou de sua família.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 37, inciso I, da Lei n. 9.605/1998 estabelece expressamente que não constitui crime o abate de animal quando realizado em estado de necessidade, para saciar a fome do agente ou de sua família, configurando hipótese legal de exclusão da ilicitude (causa justificante).",
+    "id": "716540fa-7953-4a36-b4af-4fdcbd7ae38f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "Caso um indivíduo pratique atos de maus-tratos qualificados por ferir gravemente um cão doméstico, a pena privativa de liberdade cominada ao crime será de reclusão, de dois a cinco anos, além de multa e proibição da guarda.",
+    "gabarito": "CERTO",
+    "comentario": "Nos termos do art. 32, § 1º-A, da Lei n. 9.605/1998 (incluído pela Lei n. 14.064/2020), quando a conduta de abuso ou maus-tratos recair especificamente sobre cães ou gatos, a pena aplicável passa a ser de reclusão, de 2 (dois) a 5 (cinco) anos, multa e proibição da guarda.",
+    "id": "781cac7f-2513-4845-bd97-903cf41935d9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "Nos crimes contra a flora, a destruição de floresta considerada de preservação permanente na modalidade culposa acarreta o acréscimo de metade da pena prevista para a forma dolosa.",
+    "gabarito": "ERRADO",
+    "comentario": "O parágrafo único do art. 38 da Lei n. 9.605/1998 determina que, se o crime contra a floresta de preservação permanente for culposo, a pena será reduzida à metade, e não majorada. O examinador frequentemente tenta inverter essa lógica para induzir o candidato ao erro.",
+    "id": "0824eeae-26a9-4864-bc30-85a4549533b2",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "O instituto do perdão judicial previsto na Lei de Crimes Ambientais pode ser aplicado pelo magistrado na hipótese de guarda doméstica de espécie silvestre, desde que o animal não seja considerado ameaçado de extinção.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 29, § 2º, da Lei n. 9.605/1998 faculta ao juiz, considerando as circunstâncias do caso concreto, deixar de aplicar a pena nos casos de guarda doméstica de espécie silvestre que não seja considerada ameaçada de extinção, reconhecendo aspectos socioculturais regionais.",
+    "id": "315b6df8-9183-466e-b624-55aa7b21d146",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "O crime de poluição, previsto no art. 54 da Lei n. 9.605/1998, admite expressamente a modalidade culposa, cujeta pena detentiva é mais branda que a cominada para a figura dolosa básica.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 54, caput, tipifica o crime doloso de poluição com pena de reclusão, de um a quatro anos, e multa. O § 1º do mesmo artigo prevê expressamente a forma culposa (\"Se o crime é culposo\"), com pena de detenção, de seis meses a um ano, e multa.",
+    "id": "de97660d-8e4e-4a14-a2af-d1b7db1172ec",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "A assinatura de Termo de Ajustamento de Conduta (TAC) com o órgão ambiental competente gera a extinção automática da punibilidade na esfera penal, impedindo a instauração da ação pelo Ministério Público.",
+    "gabarito": "ERRADO",
+    "comentario": "A jurisprudência do Superior Tribunal de Justiça (STJ) firmou o entendimento de que a celebração de Termo de Ajustamento de Conduta (TAC) na seara administrativa ou civil não impede nem extingue a ação penal, pois o acordo não elide a tipicidade formal da conduta delitiva, podendo, no máximo, repercutir na dosimetria da pena em caso de condenação.",
+    "id": "527f3963-f2f2-4840-abc9-34b83f6b9dc8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "Considerando a disciplina das sanções aplicáveis às pessoas jurídicas, as penas restritivas de direitos previstas na Lei de Crimes Ambientais possuem caráter originário, diferindo das penas restritivas aplicadas às pessoas físicas, que possuem natureza substitutiva.",
+    "gabarito": "CERTO",
+    "comentario": "As penas restritivas de direitos aplicadas às pessoas jurídicas nos termos do art. 22 da Lei n. 9.605/1998 (como suspensão de atividades e interdição) não substituem nenhuma pena privativa de liberdade (já que a pessoa jurídica não pode ser presa), possuindo natureza jurídica originária e autônoma.",
+    "id": "2fba6526-4706-42f9-b2a7-bc66957dc501",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Ambientais",
+    "pergunta": "O simples fato de um crime ambiental contra a fauna ser cometido em território nacional atrai automaticamente a competência da Justiça Federal para o seu processamento e julgamento.",
+    "gabarito": "ERRADO",
+    "comentario": "A competência para processar e julgar crimes ambientais é, em regra, da Justiça Estadual. Para que ocorra o deslocamento da competência para a Justiça Federal, exige-se a presença de interesse direto da União, de suas autarquias ou empresas públicas, ou a ocorrência de elementos específicos como a transnacionalidade (tráfico internacional) ou a prática em unidades de conservação federais ou parques nacionais.",
+    "id": "ea682eb9-552c-4533-9caf-e210a0b75180",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "Conforme a Lei nº 13.675/2018, a segurança pública é dever do Estado e responsabilidade de todos, compreendendo a atuação conjunta e coordenada da União, dos Estados, do Distrito Federal e dos Municípios, no âmbito das respectivas competências.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz a literalidade do art. 2º da Lei nº 13.675/2018, que consagra o caráter federativo e compartilhado da responsabilidade pela segurança pública no âmbito do Sistema Único de Segurança Pública (SUSP).",
+    "id": "50fde275-bc22-47f7-a430-c3ca6a882ef8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "Competem exclusivamente à União estabelecer as políticas públicas de segurança, sendo vedado aos Estados e aos Municípios a criação de políticas próprias nessa área.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro está em afirmar a exclusividade e a vedação aos demais entes. Conforme o art. 3º da Lei nº 13.675/2018, compete à União estabelecer a Política Nacional de Segurança Pública e Defesa Social (PNSPDS), mas aos Estados, ao Distrito Federal e aos Municípios compete estabelecer suas respectivas políticas, observando as diretrizes da norma nacional.",
+    "id": "93d295eb-48d9-4e95-b4d6-e46111bb4cc0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "O uso comedido e proporcional da força pelos agentes de segurança pública, pautado nos documentos internacionais de proteção aos direitos humanos de que o Brasil seja signatário, constitui um princípio da Política Nacional de Segurança Pública e Defesa Social.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta e transcreve fielmente o inciso IX do art. 4º da Lei nº 13.675/2018, dispositivo que elenca expressamente os princípios fundamentais da PNSPDS.",
+    "id": "982a4a2a-ca2d-4a72-81b4-03772d06661d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "Os órgãos de correição das instituições de segurança pública, dotados de autonomia, possuem competência para o gerenciamento e a realização de processos de apuração de responsabilidade funcional, por meio de sindicância e processo administrativo disciplinar.",
+    "gabarito": "CERTO",
+    "comentario": "A afirmação reflete exatamente o comando do art. 33 da Lei nº 13.675/2018, que confere aos órgãos de correição (corregedorias) a atribuição de apuração funcional disciplinar com garantia de autonomia no exercício de suas competências.",
+    "id": "124d8f1a-9fd3-4473-a2d9-e691c48c96a3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "A ouvidoria instituída no âmbito dos órgãos de segurança pública possui natureza investigativa e apuratória, cabendo-lhe aplicar sanções disciplinares diretas aos servidores que cometerem infrações funcionais.",
+    "gabarito": "ERRADO",
+    "comentario": "A ouvidoria não tem função investigativa punitiva ou disciplinar. De acordo com o art. 34 e seu parágrafo único da Lei nº 13.675/2018, à ouvidoria compete o recebimento e tratamento de representações, elogios e sugestões de qualquer pessoa, devendo encaminhá-los ao órgão competente para as providências legais. A apuração disciplinar cabe aos órgãos de correição.",
+    "id": "d2b6351a-5ba1-401e-bd98-6e5d346e2796",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "As Guardas Municipais e os órgãos do sistema penitenciário integram o rol de integrantes operacionais do Sistema Único de Segurança Pública (SUSP).",
+    "gabarito": "CERTO",
+    "comentario": "A questão está correta, pois o art. 9º, § 2º, incisos VII e VIII, da Lei nº 13.675/2018 elenca expressamente as guardas municipais e os órgãos do sistema penitenciário entre os integrantes operacionais do SUSP.",
+    "id": "399f0b3d-dab5-4bb7-9f73-0e6c891a9f6d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "O Plano Nacional de Segurança Pública e Defesa Social, instituído pela União, terá duração indeterminada, vigorando até a edição de uma nova lei federal que o revogue expressamente.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro reside no prazo de vigência. Conforme o art. 22, § 2º, da Lei nº 13.675/2018, o Plano Nacional de Segurança Pública e Defesa Social tem duração específica de 10 (dez) anos a contar de sua publicação.",
+    "id": "d1fc33a5-860d-4786-ac65-d06a32cd2782",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "O Sistema Nacional de Informações de Segurança Pública, Prisionais, de Rastreabilidade de Armas e Munições, de Material Genético, de Digitais e de Drogas (Sinesp) tem como um de seus objetivos produzir dados sobre a vitimização e a saúde dos profissionais de segurança pública.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta e encontra amparo direto no art. 36, incisos V e VI, da Lei nº 13.675/2018, que estabelece entre as finalidades do Sinesp a produção de dados estatísticos relativos à qualidade de vida, saúde e vitimização dos operadores de segurança pública.",
+    "id": "682a5413-065d-456c-afa4-54d63ee777f9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "O Programa Nacional de Qualidade de Vida para Profissionais de Segurança Pública (Pró-Vida) tem entre suas atribuições o desenvolvimento de ações direcionadas à prevenção da violência autoprovocada e do suicídio.",
+    "gabarito": "CERTO",
+    "comentario": "A questão está correta, nos termos do art. 42-A da Lei nº 13.675/2018, que determina expressamente que o Pró-Vida produza diretrizes e ações voltadas à prevenção da violência autoprovocada e do suicídio entre os profissionais da área.",
+    "id": "d75cdd7a-b5b5-407a-af91-31e12e06acc3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO CONSTITUCIONAL",
+    "topico_edital": "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)",
+    "pergunta": "Os entes federados que integram o SUSP estão dispensados de fornecer e atualizar dados no Sinesp, visto que o repasse de informações estatísticas tem caráter facultativo na legislação federal.",
+    "gabarito": "ERRADO",
+    "comentario": "O fornecimento e a atualização de dados no Sinesp são obrigatórios. Conforme o art. 37, § 2º, da Lei nº 13.675/2018, o integrante que deixar de fornecer ou atualizar seus dados e informações no Sinesp poderá não receber recursos nem celebrar parcerias com a União para financiamento de programas ou ações de segurança pública.",
+    "id": "c243c7c9-ec88-47eb-9cc7-a400a3add67d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "O particular que atuar em concurso de pessoas com um agente público, praticando conduta descrita como crime de abuso de autoridade, responderá penalmente pelo delito, desde que tenha plena ciência da condição funcional do coautor.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 2º da lei combinada com as regras gerais do Código Penal (art. 30), o particular que atua em coautoria ou participação responde pelo crime de abuso de autoridade se souber da condição de agente público do coautor, pois as elementares de caráter objetivo se comunicam.",
+    "id": "38c6c2fd-e9b3-43f3-adbe-daf9436a4ad1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A divergência na interpretação de lei ou na avaliação de fatos e provas por parte de autoridade policial ou judicial configura crime de abuso de autoridade quando resultar em prejuízo direto à liberdade de locomoção do investigado.",
+    "gabarito": "ERRADO",
+    "comentario": "O art. 1º, § 2º, da Lei nº 13.869/2019 estabelece expressamente que a divergência na interpretação de lei ou na avaliação de fatos e provas não configura crime de abuso de autoridade, afastando a tipicidade da conduta nesses cenários.",
+    "id": "da3fe6a9-6983-4ef9-8bbb-dda353b406dc",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Todos os crimes previstos na Lei nº 13.869/2019 são punidos exclusivamente a título de dolo, exigindo-se a presença de elemento subjetivo especial consistente na finalidade específica de prejudicar outrem, beneficiar a si ou a terceiro, ou atuar por mero capricho ou satisfação pessoal.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente a exigência do art. 1º, § 1º, da lei de regência. Não existe modalidade culposa de abuso de autoridade, sendo obrigatória a comprovação do dolo específico (especial fim de agir).",
+    "id": "7e63d356-9d0b-4b8a-b513-f9ff86deec9c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A pena privativa de liberdade cominada aos delitos previstos na Lei de Abuso de Autoridade é exclusivamente de detenção, sendo vedada a aplicação de penas restritivas de direitos de forma autônoma.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora todas as penas privativas de liberdade sejam realmente de detenção, o parágrafo único do art. 5º autoriza expressamente que as penas restritivas de direitos sejam aplicadas de forma autônoma ou cumulativa.",
+    "id": "7e9b72e0-27c6-46a0-8f3c-4aeec86791d1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Configura crime de abuso de autoridade o cumprimento de mandado de busca e apreensão domiciliar após as 21h ou antes das 5h, salvo nas hipóteses de exceção constitucional de flagrante delito, desastre ou prestação de socorro.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 22, § 1º, inciso III, da Lei nº 13.869/2019 tipifica como crime de abuso de autoridade o cumprimento de mandado de busca e apreensão domiciliar após as 21 horas ou antes das 5 horas, respeitados os limites legais e constitucionais de inviolabilidade de domicílio.",
+    "id": "a989574f-cc5f-47e2-83c4-05af4a0de63f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A condenação de um servidor público por crime de abuso de autoridade acarretará, de forma automática na própria sentença penal, a perda do cargo público e a inabilitação para o exercício de função pública por até 5 anos.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 4º, parágrafo único, da lei, os efeitos da perda do cargo e da inabilitação não são automáticos, exigindo expressamente a ocorrência de reincidência específica em crime de abuso de autoridade e declaração fundamentada na sentença.",
+    "id": "68374f47-eb56-41dc-8ce4-e24a8ee2ea74",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Os crimes previstos na Lei de Abuso de Autoridade processam-se mediante ação penal pública incondicionada, sendo admitida, contudo, a propositura de ação penal privada subsidiária da pública caso o Ministério Público permaneça inerte no prazo legal.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 3º da lei estabelece que a ação penal é pública incondicionada, prevendo em seu § 1º a subsidiariedade da ação privada caso o titular da ação (Ministério Público) não a intente no prazo legal, observando-se o prazo decadencial de 6 meses (§ 2º).",
+    "id": "daaf292e-b454-42d5-87ce-e4f815dd78b1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "O funcionário público aposentado que pratica ato com abuso de poderes inerentes ao cargo que ocupava anteriormente responderá criminalmente nos termos da Lei nº 13.869/2019, visto que o vínculo com a Administração Pública é perpétuo para efeitos penais.",
+    "gabarito": "ERRADO",
+    "comentario": "O entendimento doutrinário predominante, alinhado à mens legis, é de que o funcionário aposentado não pode figurar como sujeito ativo do crime de abuso de autoridade, pois rompeu o vínculo funcional com a Administração Pública, deixando de estar no exercício de função ou a pretexto de exercê-la.",
+    "id": "00dc863e-f6da-4ee6-b37e-299008278b74",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "Constitui crime de abuso de autoridade deixar o agente público de identificar-se ou identificar-se falsamente ao preso por ocasião de sua captura ou quando deva fazê-lo durante sua detenção ou prisão.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva descreve perfeitamente a conduta tipificada no art. 16 da Lei nº 13.869/2019, que visa garantir o direito constitucional do preso à identificação dos responsáveis por sua prisão ou interrogatório.",
+    "id": "50cb6ffb-807f-430e-9e07-e60272f04176",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Abuso de Autoridade e Tortura",
+    "pergunta": "A pena restritiva de direitos consistente na suspensão do exercício do cargo, da função ou do mandato, prevista na Lei de Abuso de Autoridade, acarreta obrigatoriamente a perda dos vencimentos e das vantagens durante o cumprimento da sanção.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 5º, inciso II, da Lei nº 13.869/2019 prevê expressamente que a suspensão do exercício do cargo, função ou mandato ocorre pelo prazo de 1 a 6 meses, com a perda dos vencimentos e das vantagens.",
+    "id": "14bd1c28-dc18-4854-a292-4ea40bcc1c8e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "O Sistema Nacional de Armas (SINARM), instituído no Ministério da Justiça no âmbito da Polícia Federal, possui circunscrição em todo o território nacional e abrange obrigatoriamente todas as armas de fogo existentes no país, inclusive aquelas pertencentes aos acervos das Forças Armadas e Auxiliares.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 1º e o parágrafo único do art. 2º da Lei n. 10.826/2003, as disposições do SINARM não alcançam as armas de fogo das Forças Armadas e Auxiliares, bem como as demais que constem de registros próprios, as quais são controladas pelo SIGMA (Comando do Exército).",
+    "id": "4c5425d0-b932-4d15-a85e-d27438318566",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "Para a aquisição de arma de fogo de uso permitido, o interessado deve comprovar idoneidade mediante certidões negativas de antecedentes criminais e demonstrar não estar respondendo a inquérito policial ou a processo criminal, além de possuir idade mínima de vinte e cinco anos.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente os requisitos exigidos pelos arts. 4º, inciso I, e 28 da Lei n. 10.826/2003, que estabelecem a exigência de idoneidade sem antecedentes/inquéritos e a idade mínima de 25 anos para a aquisição de arma de uso permitido.",
+    "id": "7d73e0d5-943f-4f37-81b1-5df9616fea22",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "A conduta de manter arma de fogo de uso permitido devidamente registrada, mas com o respectivo certificado de registro com prazo de validade vencido, configura o crime de posse irregular de arma de fogo de uso permitido.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com a jurisprudência pacificada do Superior Tribunal de Justiça (STJ), a posse de arma de fogo de uso permitido com registro vencido configura mera irregularidade administrativa, sendo atípica em âmbito penal, não caracterizando o delito do art. 12 da Lei n. 10.826/2003.",
+    "id": "3e4ffbb7-a12a-4e9b-8531-1b05aee284f9",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "O crime de porte ilegal de arma de fogo de uso permitido é classificado como crime de perigo abstrato, razão pela qual a apreensão do artefato desmuniciado ou a ausência de munição não afasta a tipicidade da conduta.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme entendimento consolidado do STF e STJ, os crimes de posse e porte de arma de fogo são de perigo abstrato, presumindo-se o risco à segurança coletiva. Por essa razão, a arma desmuniciada ou o porte isolado de munição sem o armamento ainda configuram a tipicidade penal.",
+    "id": "7387a11d-7dd9-4d03-94de-65b0de5cc099",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "O indivíduo que for flagrado transportando uma arma de fogo de uso restrito na via pública responderá pelo crime de porte ilegal de arma de fogo de uso permitido, visto que a circunstância espacial de estar fora de casa descaracteriza a restrição do armamento.",
+    "gabarito": "ERRADO",
+    "comentario": "Se a arma de fogo for de uso restrito (ou proibido), o fato de ser encontrada na via pública não altera a gravidade do tipo penal; o agente incidirá nas penas mais gravosas do art. 16 da Lei n. 10.826/2003, independentemente do local da abordagem.",
+    "id": "2abcc13d-a904-4c4d-99fd-362476ecbdf3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "O crime de disparo de arma de fogo possui natureza subsidiária, de modo que, se o disparo for efetuado pelo agente com a finalidade específica de cometer um crime contra a vida, o delito de disparo restará absorvido pelo crime-fim.",
+    "gabarito": "CERTO",
+    "comentario": "A literalidade do art. 15 da Lei n. 10.826/2003 exige expressamente que a conduta de disparar arma de fogo \"não tenha como finalidade a prática de outro crime\". Caso seja meio para execução de homicídio, o disparo é absorvido pelo crime contra a vida (princípio da consunção).",
+    "id": "205a229d-2e0a-4303-aba1-98f1d7708cad",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "As armas de fogo apreendidas que não mais interessarem à persecução penal devem ser encaminhadas pelo juiz competente ao Comando do Exército, no prazo de até quarenta e oito horas, para fins de destruição ou doação aos órgãos de segurança pública ou às Forças Armadas.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva transcreve com exatidão o regramento estabelecido no art. 25, caput, da Lei n. 10.826/2003 (com redação dada pela Lei n. 13.886/2019).",
+    "id": "e8aae909-4113-475d-96ea-f12802b0c27d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "A prática da conduta de suprimir ou alterar a numeração de identificação de uma arma de fogo configura o crime de porte ou posse de arma de uso restrito, com incidência direta nas figuras equiparadas previstas no parágrafo único do art. 16 da Lei n. 10.826/2003.",
+    "gabarito": "CERTO",
+    "comentario": "O art. 16, § 1º, inciso I, do Estatuto do Desarmamento tipifica expressamente como conduta equiparada a de suprimir ou alterar marca, numeração ou qualquer sinal de identificação de arma de fogo ou artefato, sujeitando o autor às penas do respectivo dispositivo.",
+    "id": "72644fc8-88d0-4669-ad66-a7cd72759884",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "O crime de comércio ilegal de arma de fogo, previsto no art. 17 da Lei n. 10.826/2003, configura-se com a venda eventual e isolada de uma arma de fogo por um cidadão comum, ainda que desprovida de habitualidade ou estrutura comercial.",
+    "gabarito": "ERRADO",
+    "comentario": "O crime do art. 17 é um crime próprio que exige o exercício de atividade comercial ou industrial (ainda que irregular ou clandestina, inclusive exercida em residência, conforme o § 1º). A venda eventual e isolada por particular sem essa característica não configura comércio ilegal, podendo amoldar-se a outras figuras típicas (como o fornecimento ilegal do art. 14 ou 16).",
+    "id": "731b95df-5f7c-42b7-82df-7d04bfa7bb71",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Estatuto do Desarmamento",
+    "pergunta": "Compete à Justiça Federal o julgamento do crime de tráfico internacional de arma de fogo, acessório ou munição, tipificado no art. 18 da Lei n. 10.826/2003, em virtude da transnacionalidade da conduta delitiva.",
+    "gabarito": "CERTO",
+    "comentario": "Dada a internacionalidade da conduta (importar, exportar ou favorecer a entrada/saída do território nacional), atrai-se a competência da Justiça Federal para o processo e julgamento do delito, em harmonia com o art. 109, inciso V, da Constituição Federal.",
+    "id": "9ba6945e-baa1-4095-8b04-50f75e40631b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Considerando as disposições da Lei n. 12.850/2013, para que se configure o crime de organização criminosa, exige-se a associação de, no mínimo, quatro pessoas, estruturalmente ordenadas e caracterizadas pela divisão de tarefas, voltadas à prática de infrações penais cujas penas máximas sejam superiores a quatro anos, ou que apresentem caráter transnacional.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz com exatidão a literalidade do art. 1º, § 1º, da Lei n. 12.850/2013. O conceito legal exige cumulativamente a reunião de 4 ou mais agentes, estrutura ordenada, divisão de tarefas (ainda que informal) e o patamar de pena superior a 4 anos ou a transnacionalidade da infração.",
+    "id": "19db0d6a-3d9e-4cb0-a8ea-cfbde30002e3",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "A realização da ação controlada, técnica especial de investigação aplicável ao crime organizado, depende de prévia e expressa autorização judicial fundamentada para o seu início.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva incorre em erro clássico explorado pelo CEBRASPE. A ação controlada (art. 8º da Lei n. 12.850/2013) independe de autorização judicial prévia, bastando a sua comunicação prévia ao juiz competente para que este estabeleça os limites e dê ciência ao Ministério Público.",
+    "id": "8242f699-a799-4291-b05f-8387e7e5e984",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "É legalmente admissível a prolação de sentença condenatória fundamentada exclusivamente nas declarações prestadas pelo colaborador no âmbito de um acordo de colaboração premiada devidamente homologado.",
+    "gabarito": "ERRADO",
+    "comentario": "O art. 4º, § 16, da Lei n. 12.850/2013 veda expressamente a prolação de sentença condenatória, bem como o recebimento de denúncia ou a decretação de medidas cautelares, fundamentadas apenas nas declarações do colaborador. O meio de prova exige corroboração por outros elementos probatórios.",
+    "id": "fa3b2271-f06b-43ff-a7e0-4a4e78e95e33",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "A infiltração de agentes de polícia em tarefas de investigação de organizações criminosas é medida excepcional que deve ser precedida de circunstanciada, motivada e sigilosa autorização judicial.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto e fundamentado no art. 10 da Lei n. 12.850/2013. A infiltração policial exige representação do delegado ou requerimento do MP e depende estritamente de prévia autorização judicial motivada e sigilosa, estabelecendo os limites da diligência.",
+    "id": "9d32d35e-5359-49dd-8406-d2476f316011",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "O delito de promoção, constituição, financiamento ou integração de organização criminosa consuma-se apenas quando o grupo atinge uma estrutura estritamente formal e rígida, sendo incompatível a divisão de tarefas realizada de maneira informal.",
+    "gabarito": "ERRADO",
+    "comentario": "A lei é expressa ao afirmar que a divisão de tarefas na organização criminosa caracteriza-se ainda que informalmente (art. 1º, § 1º). A exigência de formalidade rígida contraria o texto legal, tornando o item incorreto.",
+    "id": "1e605aa6-8804-422a-883b-6ec43207e7c1",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "Para fins de configuração do crime de organização criminosa, as infrações penais visadas pelo grupo devem possuir pena máxima superior a quatro anos, não se admitindo a tipificação se a pena máxima cominada for igual a quatro anos, exceto se houver transnacionalidade.",
+    "gabarito": "CERTO",
+    "comentario": "O conceito legal exige que as penas máximas sejam superiores a 4 anos. Crimes com pena máxima igual a 4 anos não preenchem o requisito quantitativo da lei, salvo se o crime for de caráter transnacional, hipótese em que o patamar de pena deixa de ser restritivo.",
+    "id": "0aede3d1-8a21-4396-8170-e1164793fa37",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "O juiz competente poderá participar diretamente das reuniões de negociação entre o delegado de polícia, o investigado e o defensor para a formalização do acordo de colaboração premiada, garantindo maior controle de legalidade.",
+    "gabarito": "ERRADO",
+    "comentario": "O art. 4º, § 6º, da Lei n. 12.850/2013 proíbe expressamente a participação do juiz nas negociações realizadas entre as partes para a formalização do acordo de colaboração premiada. O papel do magistrado restringe-se à posterior homologação e à verificação de regularidade, legalidade e voluntariedade.",
+    "id": "a00811f2-0028-48e6-b3a7-9e89ca11c195",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "A ação controlada que envolva a transposição de fronteiras entre o território nacional e outro país poderá ser executada de forma autônoma pelas autoridades policiais brasileiras, dispensando-se a cooperação internacional.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme estabelece o art. 9º da Lei n. 12.850/2013, se a ação controlada envolver transposição de fronteiras, o retardamento da intervenção somente poderá ocorrer com a cooperação das autoridades dos países que figurem como provável itinerário ou destino do investigado.",
+    "id": "52a2eeb9-e366-4213-afce-8e53fd21acbd",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "A legislação de regência das organizações criminosas admite expressamente a infiltração de agentes de polícia virtuais na internet, observando-se os requisitos legais de necessidade e o prazo máximo de renovações fixado em lei.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto. Os artigos 10-A e seguintes da Lei n. 12.850/2013 (inseridos por reformas legislativas) regulamentam expressamente a infiltração virtual de agentes na internet, exigindo demonstração de necessidade, limites temporais (até 6 meses por autorização, respeitado o teto máximo de 720 dias) e controle judicial.",
+    "id": "33b69a63-348d-40b4-acba-1333de83c17e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO ESPECIAL",
+    "topico_edital": "LEGISLAÇÃO ESPECIAL - Crimes Hediondos e Organização Criminosa",
+    "pergunta": "A pena aplicável ao crime de integrar organização criminosa é agravada no caso do agente que exerce o comando, individual ou coletivo, da estrutura criminosa, mesmo que ele não pratique pessoalmente atos de execução material dos crimes.",
+    "gabarito": "CERTO",
+    "comentario": "O item reflete fielmente o disposto no art. 2º, § 3º, da Lei n. 12.850/2013. A liderança ou o comando da organização criminosa constitui causa de aumento/agravação de pena, sendo irrelevante o fato de o mandante ou comandante não ter executado materialmente os atos delitivos precedentes.",
+    "id": "733392e1-9ce4-4119-acef-0b0fe4305c8a",
+    "prova": "inédita"
   }
 ]
