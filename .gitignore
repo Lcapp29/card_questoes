@@ -16,6 +16,7 @@ __pycache__/
 .env.*
 *.env
 !.env.example
+planejamento.md
 
 # ==========================================
 # 3. Aplicação Web de Cards (React / Vite)

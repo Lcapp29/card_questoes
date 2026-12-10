@@ -8323,5 +8323,455 @@
     "comentario": "O crime previsto no art. 312 do CTB é formal (ou de consumação antecipada). A consumação ocorre no exato momento em que o agente inova artificiosamente o estado de lugar, de coisa ou de pessoa, com o especial fim de agir (induzir a erro), sendo despiciendo o efetivo sucesso do engano sobre a autoridade policial, o perito ou o magistrado.",
     "id": "c11555fa-0493-4329-9545-d552f2d3ccfb",
     "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "A circulação de veículo novo nacional antes do registro e do licenciamento é autorizada de forma excepcional, sendo admitido o prazo de até trinta dias consecutivos para tal finalidade, independentemente da região da Federação em que o veículo circule.",
+    "gabarito": "ERRADO",
+    "comentario": "O prazo ordinário de circulação para veículos novos antes do registro é de 15 dias consecutivos, contados da data de saída do documento fiscal. A extensão para até 30 dias consecutivos é uma prerrogativa restrita aos veículos emplacados ou em trânsito nos estados integrantes da Região Norte, conforme disciplina expressa da Resolução CONTRAN n. 911/2022.",
+    "id": "b26979fe-2a3f-4e2e-a465-437f43cabadb",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "Para condutores e passageiros de motocicletas que utilizam vias públicas, a norma de trânsito admite o uso isolado de óculos de sol ou óculos corretivos em substituição aos óculos de proteção exigidos, desde que o condutor possua boa acuidade visual.",
+    "gabarito": "ERRADO",
+    "comentario": "A Resolução CONTRAN n. 940/2022 veda expressamente o uso isolado de óculos de sol, óculos corretivos comuns ou óculos de Equipamento de Proteção Individual (EPI) industrial como substitutos dos óculos de proteção regulamentados para a circulação em motocicletas, motonetas e ciclomotores.",
+    "id": "456258ee-40af-421f-924a-235cd50c4c2a",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+    "pergunta": "Constatada a circulação de um automóvel com índice de transmitância luminosa inferior ao permitido nas áreas indispensáveis à dirigibilidade, a aferição por meio de Medidor de Transmitância Luminosa (MTL) certificado exigirá, para fins de formalização do auto de infração, o cálculo do Valor Considerado mediante acréscimo percentual sobre a medição direta obtida pelo equipamento.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme estabelecido na Resolução CONTRAN n. 960/2022, a apuração administrativa da infração por insulfilm irregular requer a utilização de MTL homologado pelo INMETRO, aplicando-se o acréscimo de 7% à medição realizada para obtenção do Valor Considerado (VC=MR+7%), assegurando a margem técnica regulamentar em favor do administrado.",
+    "id": "1fcd2494-31fc-4baf-9337-e3a2fec29088",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "A alteração de características e modificações estruturais em veículos já registrados dependem de autorização prévia do órgão executivo de trânsito e de inspeção de segurança veicular, cuja inobservância configura irregularidade administrativa punível com as sanções previstas no CTB.",
+    "gabarito": "CERTO",
+    "comentario": "A exigência de prévia autorização administrativa (fundamentada no art. 98 do CTB) e a posterior emissão do Certificado de Segurança Veicular (CSV), normatizadas pela Resolução CONTRAN n. 916/2022, constituem etapas obrigatórias e cumulativas para a regularização de qualquer modificação veicular, sendo o descumprimento gerador de infração e medida administrativa.",
+    "id": "ddda478b-ee76-4594-80ee-13af7fe939c6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+    "pergunta": "Veículos destinados à prestação de serviços de utilidade pública, devidamente autorizados, podem manter o acionamento de suas lanternas especiais de advertência (amarelo-âmbar) de forma contínua durante todo o deslocamento em vias públicas, independentemente de estarem em efetiva operação no local do serviço.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com as diretrizes da Resolução CONTRAN n. 970/2022, o uso das lanternas especiais de utilidade pública é estritamente funcional e condicionado à efetiva operação no local do serviço. É expressamente vedado o acionamento ou energização do dispositivo luminoso durante os simples deslocamentos de trânsito em que o veículo não esteja prestando a atividade autorizada.",
+    "id": "42bea755-0df7-47d6-830e-16ed426111cf",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Fiscalização de Alcoolemia",
+    "pergunta": "Julgue o item a seguir, no estilo CEBRASPE (Certo ou Errado): Durante uma fiscalização de trânsito em rodovia federal, a equipe da PRF aborda um condutor que apresenta odor etílico e forte rubor facial. Convidado a realizar o teste do etilômetro, o motorista recusa-se expressamente a soprar o aparelho. Diante da ausência do resultado numérico do etilômetro e da recusa, o agente de trânsito fica legalmente impedido de lavrar o Auto de Infração de Trânsito por embriaguez ao volante, devendo apenas liberar o condutor.",
+    "gabarito": "ERRADO",
+    "comentario": "A recusa do condutor em se submeter ao teste de etilômetro não impede a autuação administrativa. Conforme o arcabouço normativo regulamentador da fiscalização de alcoolemia, a recusa aos testes gera diretamente a infração administrativa correspondente ao art. 165-A do CTB, de forma autônoma, sem prejuízo da tipificação penal caso sejam constatados sinais visíveis de alteração da capacidade psicomotora.",
+    "id": "e3d3e3b9-f081-4411-9a2b-6384deeab758",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "Julgue o item a seguir, no estilo CEBRASPE (Certo ou Errado): No transporte rodoviário de cargas de sólidos a granel, a lona de cobertura utilizada para vedar o material transportado deve cobrir totalmente a carga de forma eficaz e segura, sendo permitido que o dispositivo de cobertura encubra parcialmente as lanternas superiores da carroceria, desde que a fixação garanta que nenhum grão seja derramado na pista.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos da regulamentação específica sobre o transporte de sólidos a granel, a lona ou dispositivo de cobertura não pode, sob nenhuma hipótese, prejudicar a eficiência da iluminação, da sinalização e dos demais equipamentos obrigatórios do veículo, independentemente de a carga estar totalmente vedada contra derramamentos.",
+    "id": "0c2fa6ea-afa9-4748-b358-2d630de1f95e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "Julgue o item a seguir, no estilo CEBRASPE (Certo ou Errado): O transporte de bicicletas nas partes externas de automóveis e utilitários submete-se a rigorosos limites dimensionais e de peso. Caso a carga externa encubra de forma parcial ou total a placa de identificação ou a sinalização traseira do veículo, torna-se obrigatória a utilização de régua de sinalização acompanhada de uma segunda placa traseira.",
+    "gabarito": "CERTO",
+    "comentario": "A norma que rege o transporte externo de cargas e bicicletas em veículos de uso misto e particular determina expressamente que, quando houver encobrimento total ou parcial da sinalização traseira ou da placa de identificação, o uso da régua de sinalização e da segunda placa traseira passa a ser obrigatório.",
+    "id": "22ff2c21-fc92-4f7d-8a97-8f4ce09777e8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sinalização de Trânsito",
+    "pergunta": "Julgue o item a seguir, no estilo CEBRASPE (Certo ou Errado): Para a implantação de sinalização viária experimental não prevista no Código de Trânsito Brasileiro, os órgãos executivos de trânsito locais possuem autonomia irrestrita, dispensando-se a autorização do órgão máximo executivo de trânsito da União, desde que haja fundamentação técnica municipal.",
+    "gabarito": "ERRADO",
+    "comentario": "A sinalização experimental (aquela não prevista no CTB) exige obrigatoriamente autorização prévia, formal e precária do órgão máximo executivo de trânsito da União (SENATRAN), mediante a apresentação de proposta técnica detalhada, estatísticas de acidentes e termo de responsabilidade. Os órgãos locais não podem implantá-la de forma autônoma.",
+    "id": "a7925b4f-1223-4067-8567-ec4f2b01fd6f",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)",
+    "pergunta": "Julgue o item a seguir, no estilo CEBRASPE (Certo ou Errado): O Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS) fundamenta-se na abordagem de Sistema Seguro e Visão Zero, estabelecendo como premissa conceitual que o erro humano é inevitável, mas que mortes e lesões graves decorrentes de sinistros de trânsito não são aceitáveis, estruturando a gestão por meio de responsabilidade compartilhada entre todos os atores do trânsito.",
+    "gabarito": "CERTO",
+    "comentario": "O PNATRANS adota expressamente os pilares da Visão Zero e do Sistema Seguro, reconhecendo a inevitabilidade do erro humano aliada à inaceitabilidade de fatalidades viárias, exigindo uma gestão integrada, proativa e baseada na responsabilidade compartilhada entre projetistas, gestores, fiscalizadores e usuários.",
+    "id": "69ad2fd2-5b95-4c58-b229-b40af0051e51",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "O produto da arrecadação proveniente da cobrança de multas de trânsito pode ser livremente utilizado pelos órgãos executivos de trânsito para custear despesas correntes de pessoal e encargos sociais de seus servidores.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 320 do Código de Trânsito Brasileiro (CTB), o produto da arrecadação das multas de trânsito deve ser aplicado exclusivamente em sinalização, engenharia de tráfego, campo, policiamento, fiscalização e educação para o trânsito, sendo expressamente vedada a utilização desses recursos para o pagamento de despesas com pessoal e encargos sociais.",
+    "id": "8608fb23-b832-4087-9bbb-4a715aff7156",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "No âmbito do transporte rodoviário de cargas, o motorista profissional é obrigado a observar, dentro do período de 24 horas, o descanso mínimo de 11 horas, sendo vedado o fracionamento desse intervalo interjornadas.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta e reflete a regra vigente do art. 67-C do CTB, alinhada ao entendimento vinculante do Supremo Tribunal Federal na ADI n. 5.322, que declarou inconstitucional o fracionamento do repouso diário de 11 horas, tornando obrigatório o gozo ininterrupto desse intervalo no período de 24 horas.",
+    "id": "19847635-830b-4303-86cd-e39ea6a6b207",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sinalização de Trânsito",
+    "pergunta": "Em caso de conflito direto no trânsito urbano, as indicações do semáforo prevalecem sobre as ordens emanadas pelo agente de autoridade de trânsito.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com o art. 89 do CTB, a sinalização obedece a uma ordem estrita de prevalência na qual as ordens do agente de trânsito ocupam o primeiro lugar, superando inclusive as indicações do semáforo e as demais normas de circulação.",
+    "id": "497a0774-21db-43b7-b57d-c0d5841e4a94",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "O veículo removido para depósito em virtude de infração de trânsito e não reclamado por seu proprietário dentro do prazo legal poderá ser submetido a procedimento de leilão público.",
+    "gabarito": "CERTO",
+    "comentario": "A afirmação reproduz o comando do art. 328 do CTB. Os veículos removidos, apreendidos ou retidos que não forem reclamados por seus proprietários no prazo legal estabelecido são avaliados e levados a leilão público, destinando-se o valor apurado à quitação de débitos e despesas processuais.",
+    "id": "d409f6e5-8fee-44bb-a7be-802e1dfb024e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)",
+    "pergunta": "A educação para o trânsito constitui direito de todos e é considerada dever prioritário exclusivo do Ministério da Educação, não recaindo tal obrigação sobre os demais órgãos que compõem o Sistema Nacional de Trânsito.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos do art. 74 do CTB, a educação para o trânsito é direito de todos e constitui dever prioritário para todos os componentes do Sistema Nacional de Trânsito (SNT), e não de forma exclusiva de um único ministério, havendo atuação coordenada entre os órgãos de trânsito e de educação da União, Estados, Distrito Federal e Municípios.",
+    "id": "28961e42-8b8c-431d-a3d0-9270364acfd8",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Com base nas normas de trânsito e nas resoluções do CONTRAN relativas à gestão de veículos sinistrados, julgue o item a seguir: Um veículo envolvido em acidente de trânsito que sofra danos estruturais relevantes, mas passíveis de recuperação técnica, enquadra-se na categoria de média monta, sendo vedada a sua circulação nas vias terrestres até a efetiva regularização e emissão do respectivo certificado de segurança por entidade acreditada.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme a regulamentação aplicável aos veículos sinistrados, os danos de média monta (DMM) caracterizam avarias relevantes, porém recuperáveis. Nesses casos, o veículo recebe restrição administrativa no sistema, sendo expressamente proibida a sua circulação até que seja submetido a conserto e aprovado em inspeção técnica para obtenção do Certificado de Segurança Veicular (CSV) emitido por Instituição Técnica Licencizada (ITL) acreditada pelo INMETRO.",
+    "id": "7d5b7b6e-bdd3-444d-98ea-0d6efd9f4535",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Julgue o item a seguir, acerca dos critérios de identificação veicular e da estrutura do Número de Identificação do Veículo (VIN): O VIN é composto por 17 caracteres alfanuméricos, sendo o décimo caractere obrigatoriamente destinado a identificar o ano-modelo do veículo, o qual poderá corresponder ao ano anterior, ao mesmo ano ou ao ano imediatamente posterior ao da fabricação.",
+    "gabarito": "CERTO",
+    "comentario": "A norma técnica que disciplina a identificação veicular estabelece que o VIN possui exatamente 17 caracteres estruturados em seções (WMI, VDS e VIS). O décimo caractere identifica o ano-modelo, respeitando estritamente a baliza legal de que o ano-modelo pode ser o anterior, o mesmo ano ou o ano imediatamente posterior ao da fabricação, sendo vedado saltar esse intervalo.",
+    "id": "7637265f-3385-4ee5-bfb0-2badcee44416",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Habilitação",
+    "pergunta": "A respeito dos requisitos para a habilitação e condução de veículos automotores previstos no Código de Trânsito Brasileiro, julgue o item a seguir: O condutor habilitado na categoria B está autorizado a conduzir veículo automotor da espécie motor-casa, independentemente de seu peso bruto total ou de sua lotação de passageiros.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora a categoria B habilite para condução de veículos motorizados com PBT de até 3.500 kg e lotação de até 8 lugares (além do motorista), há uma regra específica e limitadora para a espécie motor-casa. Para conduzir veículos dessa espécie com a categoria B, o peso bruto total não pode exceder a 6.000 kg e a lotação não pode exceder a 8 lugares (excluído o motorista). Ultrapassados esses limites, a categoria exigida será superior.",
+    "id": "0ce22db7-0777-4ac1-b8e3-5de1fcddcc8d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "Julgue o item a seguir, acerca das exigências para o exercício da atividade de transporte remunerado de mercadorias em motocicletas e motonetas (moto-frete): A legislação de trânsito proíbe expressamente o transporte de combustíveis e de produtos inflamáveis ou tóxicos por motociclistas que exerçam a atividade de moto-frete, admitindo-se, como exceção legal, o transporte de gás de cozinha e de galões de água mineral, desde que utilizados com o auxílio de sidecar.",
+    "gabarito": "CERTO",
+    "comentario": "A regra de segurança para o moto-frete veda o transporte de cargas perigosas, inflamáveis, tóxicas ou combustíveis em motocicletas e motonetas. No entanto, o próprio texto normativo traz a exceção expressa para o gás de cozinha (GLP) e galões de água mineral, condicionando tal transporte obrigatoriamente ao uso de equipamento específico de estabilização e suporte, como o sidecar.",
+    "id": "d47df0f9-545b-465f-837c-1fc7faacdf90",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Acerca do processo de licenciamento, registro e das regras de circulação de veículos, julgue o item a seguir: A existência de multas de trânsito e débitos fiscais vinculados a um veículo impede a expedição de novo Certificado de Registro de Veículo (CRV), mas não constitui óbice legal para a realização da baixa definitiva do registro do veículo quando este for considerado irrecuperável.",
+    "gabarito": "CERTO",
+    "comentario": "O CTB e as normas de registro estabelecem que a expedição de novo Certificado de Registro de Veículo (CRV) está condicionada à prévia quitação de todos os débitos fiscais, encargos e multas vinculadas ao prontuário do veículo. Contudo, tratando-se de veículo irrecuperável ou destinado à desmontagem, a existência de débitos pendentes não impede a formalização da baixa definitiva do registro, devendo tais débitos ser cobrados diretamente do proprietário anterior.",
+    "id": "18deecee-0669-424a-9042-1b0dea9217d6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: O condutor que exerce atividade remunerada com o veículo (EAR) terá o direito de dirigir suspenso sempre que atingir, no período de 12 meses, o limite de trinta pontos, independentemente da natureza das infrações cometidas.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 261, § 5º, do CTB, no caso do condutor que exerce atividade remunerada (EAR) com o veículo, a penalidade de suspensão do direito de dirigir será imposta quando o infrator atingir o limite de 30 pontos, independentemente da natureza das infrações cometidas (se leves, médias, graves ou gravíssimas), sendo-lhe facultado participar de curso preventivo de reciclagem ao atingir tal patamar. Item correto.",
+    "id": "6d2adbaa-696c-4a7e-87fc-f8887aee9a7e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: Os veículos licenciados no exterior poderão sair do território nacional independentemente da quitação de multas de trânsito cometidas durante a circulação no país, ficando a cobrança restrita aos órgãos judiciais competentes em fase de execução fiscal.",
+    "gabarito": "ERRADO",
+    "comentario": "De acordo com o art. 118 do CTB, os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou depósito, judicial ou administrativo, dos valores correspondentes às infrações de trânsito cometidas e ao ressarcimento de danos causados ao patrimônio público ou de particulares. Item errado.",
+    "id": "c8211df0-77e4-4711-b289-6f57692418f5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Habilitação",
+    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: A renovação da Carteira Nacional de Habilitação (CNH) para um condutor com 45 anos de idade deverá observar o prazo de validade de dez anos, desde que aprovado nos exames de aptidão física e mental.",
+    "gabarito": "CERTO",
+    "comentario": "Nos termos do art. 147, § 2º, inciso I, do CTB (com redação consolidada pela Lei nº 14.071/2020), a CNH e a ACC terão validade de 10 (dez) anos para condutores com idade inferior a 50 anos. Como o motorista possui 45 anos, enquadra-se na regra de 10 anos. Item correto.",
+    "id": "5ab309fe-b272-46f4-8301-5b535f5d5f99",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: Em rotatórias não sinalizadas, a preferência de passagem pertence sempre ao veículo que estiver se aproximando pela direita do condutor, aplicando-se subsidiariamente as regras de rodovias federais.",
+    "gabarito": "ERRADO",
+    "comentario": "O art. 29, inciso III, alínea \"b\", do CTB estabelece claramente que, no caso de rotatória, a preferência de passagem é daquele que estiver circulando por ela, e não do veículo que vier pela direita. Item errado.",
+    "id": "be89a022-e4d3-43a7-9e3a-541c05218c25",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Habilitação",
+    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: O exame toxicológico periódico é exigido para os condutores das categorias C, D e E, devendo apresentar janela de detecção mínima de noventa dias para a constatação do consumo de substâncias psicoativas que comprometam a capacidade de direção.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente a literalidade do art. 148-A do CTB, que impõe aos condutores das categorias C, D e E a obrigação de comprovar resultado negativo em exame toxicológico (para obtenção e renovação da CNH), o qual deve aferir o consumo de substâncias psicoativas com janela de detecção mínima de 90 (noventa) dias. Item correto.",
+    "id": "13629cb1-94f8-4eff-b42d-528fbfb7362c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "No âmbito do transporte rodoviário de cargas, o motorista profissional poderá fracionar o seu intervalo de descanso interjornadas de 11 horas em dois blocos distintos, desde que o primeiro período seja de, no mínimo, 8 horas ininterruptas.",
+    "gabarito": "ERRADO",
+    "comentario": "O item está incorreto porque o Supremo Tribunal Federal, no julgamento da ADI 5.322, declarou a inconstitucionalidade do trecho que permitia o fracionamento do intervalo interjornadas de 11 horas dos motoristas profissionais. Portanto, o descanso mínimo de 11 horas dentro do período de 24 horas não pode ser fracionado.",
+    "id": "fdba8b5c-f9d3-443f-89b4-d0f4379f7ef0",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sinalização de Trânsito",
+    "pergunta": "Caso um agente da Polícia Rodoviária Federal ordene a passagem de veículos em um cruzamento rodoviário sinalizado com semáforo indicando luz vermelha, os condutores deverão obedecer prioritariamente à ordem do agente, que prevalece sobre as indicações semafóricas e demais normas de circulação.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 89, inciso I, do CTB, a sinalização obedece a uma rigorosa ordem de prevalência, na qual as ordens do agente de trânsito sobrepõem-se às normas de circulação e a quaisquer outros sinais, incluindo os semáforos e placas.",
+    "id": "8f011458-fadb-4ac6-b952-d65737331e3c",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "O ciclista que transita pela via pública montado em sua bicicleta, ao decidir atravessar a pista de rolamento empurrando o veículo ao lado do corpo, passa a equiparar-se legalmente ao pedestre, gozando dos mesmos direitos e deveres conferidos a este.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz a literalidade do art. 68, § 1º, do CTB, o qual estabelece expressamente que o ciclista desmontado e empurrando a bicicleta equipara-se ao pedestre em direitos e deveres.",
+    "id": "3ffec843-6666-4a80-bef9-75b82b250047",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Habilitação",
+    "pergunta": "Um motorista profissional habilitado na categoria D, com 45 anos de idade, deverá submeter-se à renovação de sua Carteira Nacional de Habilitação a cada 10 anos, período que também contempla a exigência de comprovação de resultado negativo em exame toxicológico com janela de detecção mínima de 90 dias.",
+    "gabarito": "CERTO",
+    "comentario": "O item está correto em duas frentes legais: primeiro, nos termos do art. 147, § 2º, inciso I, do CTB, a CNH de condutores com idade inferior a 50 anos tem validade de 10 anos; segundo, o art. 148-A do CTB impõe aos condutores das categorias C, D e E a obrigação de realizar o exame toxicológico com janela de detecção mínima de 90 dias tanto para obtenção quanto para renovação da habilitação.",
+    "id": "ad219d18-f178-4fc3-94e7-89d321cdc36b",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)",
+    "pergunta": "Todo cidadão ou entidade civil possui o direito público subjetivo de solicitar, de forma verbal ou escrita, aos órgãos e entidades do Sistema Nacional de Trânsito, a implantação de sinalização, fiscalização ou equipamentos de segurança em vias terrestres.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da questão reside na exigência da forma de comunicação. Nos termos do art. 72 do CTB, o direito de petição do cidadão ou entidade civil perante os órgãos do Sistema Nacional de Trânsito deve ser exercido obrigatoriamente por escrito, e não de forma verbal.",
+    "id": "6c621370-e73c-4a4d-bdf8-2cdce53bc5f6",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PENAL",
+    "topico_edital": "DIREITO PENAL - Crimes contra a incolumidade e fé pública",
+    "pergunta": "Conforme o entendimento consolidado do Supremo Tribunal Federal, o tipo penal que tipifica a fuga do condutor do veículo do local do sinistro para furtar-se à responsabilidade penal ou civil é formalmente constitucional, não havendo incompatibilidade com o princípio da garantia contra a autoincriminação (nemo tenetur se detegere).",
+    "gabarito": "CERTO",
+    "comentario": "O STF, no julgamento do RE 971,959 (Tema 907 da Repercussão Geral) e na ADC 35, firmou tese de que o art. 305 do CTB é constitucional. A exigência de permanência no local do acidente visa garantir a apuração de responsabilidades e socorro às vítimas, assegurando-se ao condutor o direito ao silêncio, mas não o direito de evadir-se impunemente para frustrar a aplicação da lei.",
+    "id": "5c25336b-8f07-4c10-a8f7-970d0702dd8e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PENAL",
+    "topico_edital": "DIREITO PENAL - Crimes contra a incolumidade e fé pública",
+    "pergunta": "A constatação do crime de embriaguez ao volante restringe-se exclusivamente à medição por meio de etilômetro com índice igual ou superior a 0,3 miligramas de álcool por litro de ar alveolar ou exame de sangue, sendo vedada a comprovação do estado de alteração psicomotora por meio de provas testemunhais ou exames clínicos em âmbito penal.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 306, §§ 1º e 2º, do CTB e a jurisprudência pacificada do STJ, a alteração da capacidade psicomotora pode ser demonstrada por testes de alcoolemia, exames clínicos, perícia, vídeos, prova testemunhal ou outros meios de prova em direito admitidos, desde que respeitado o direito à contraprova.",
+    "id": "8fc3a24c-d9a7-4b9e-a9aa-72b3dcfc4cd5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PENAL",
+    "topico_edital": "DIREITO PENAL - Crimes contra a incolumidade e fé pública",
+    "pergunta": "Durante patrulhamento rodoviário, uma equipe da PRF constatou que um motorista conduzia veículo automotor com a Carteira Nacional de Habilitação vencida há 45 dias. Nessa situação hipotética, além de autuar o condutor por infração administrativa gravíssima, os policiais deverão encaminhá-lo à delegacia por prática do crime de direção sem habilitação previsto no art. 309 do CTB.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme a jurisprudência do STJ, o crime de direção sem habilitação (Art. 309 do CTB) exige que o condutor jamais tenha obtido permissão ou habilitação, ou tenha o direito cassado. O motorista com CNH vencida (há mais de 30 dias) comete infração administrativa gravíssima (Art. 162, V, do CTB), mas não comete o crime tipificado no art. 309.",
+    "id": "54f81d53-3719-41ea-8ae7-64ad5b14e03d",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO ADMINISTRATIVO",
+    "topico_edital": "DIREITO ADMINISTRATIVO - Ato administrativo",
+    "pergunta": "Nos termos do Manual Brasileiro de Fiscalização de Trânsito (MBFT), aprovado pelo CONTRAN, a autuação de trânsito constitui ato administrativo vinculado, o que significa que, diante da constatação inequívoca de uma infração pelo agente da autoridade de trânsito, este tem o dever legal de lavrar o Auto de Infração de Trânsito (AIT), não possuindo margem para juízo de conveniência ou oportunidade.",
+    "gabarito": "CERTO",
+    "comentario": "A autuação de trânsito é ato administrativo estritamente vinculado. O agente de trânsito atua em estrito cumprimento do dever legal ao constatar a infração, devendo lavrar o AIT obrigatoriamente, sem margem de discricionariedade quanto à conveniência ou oportunidade de punir o infrator.",
+    "id": "9302752e-6020-41da-9eab-5b981652c4ad",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "DIREITO PENAL",
+    "topico_edital": "DIREITO PENAL - Crimes contra a pessoa",
+    "pergunta": "A condução de veículo automotor sob a influência de álcool da qual resulte homicídio culposo atrai obrigatoriamente a imputação de homicídio doloso qualificado por dolo eventual, visto que a ingestão voluntária de bebida alcoólica combinada com a direção veicular suprime a modalidade culposa no ordenamento brasileiro.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme a jurisprudência pacífica do STJ e do STF, a embriaguez ao volante associada ao homicídio culposo no trânsito não induz, por si só, à presunção automática de dolo eventual. A configuração do dolo eventual exige a demonstração de elementos fáticos concretos e excepcionais no caso concreto (como racha, alta velocidade extrema em local movimentado ou direção na contramão em rodovia à noite), competindo ao Tribunal do Júri a análise da ocorrência de dolo eventual ou culpa consciente.",
+    "id": "9182fa08-a7ca-4e3b-9cf6-a5e71145ed5e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+    "pergunta": "Determinada autoridade de trânsito, ao analisar imagens gravadas pelo sistema de videomonitoramento de uma via urbana no dia anterior, constatou que um veículo realizou conversão proibida. Diante da comprovação inequívoca na gravação, o agente lavrou o respectivo auto de infração de trânsito, indicando no campo de observações o meio tecnológico utilizado. Conforme a regulamentação vigente, o procedimento adotado está em perfeita conformidade com a legalidade administrativa.",
+    "gabarito": "ERRADO",
+    "comentario": "A Resolução CONTRAN n. 909/2022 estabelece expressamente que a fiscalização de trânsito por videomonitoramento exige que a infração seja detectada em tempo real (online). A análise posterior de imagens gravadas não atende aos requisitos normativos para a lavratura da autuação remota por videomonitoramento, tornando o procedimento irregular.",
+    "id": "8d451b53-e655-425b-88a5-542e3aa29e75",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+    "pergunta": "No âmbito do Sistema Nacional de Trânsito, o cronotacógrafo instalado em veículos de transporte rodoviário de cargas deve registrar de forma instantânea, inalterável e contínua as informações operacionais das últimas vinte e quatro horas, devendo tais dados ser mantidos disponíveis para fiscalização por um prazo mínimo de noventa dias, o qual será ampliado para um ano em caso de envolvimento do veículo em acidente.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente as exigências técnicas da Resolução CONTRAN n. 938/2022. O cronotacógrafo deve preservar os dados das últimas 24 horas, observando o prazo padrão de disponibilização e guarda de 90 dias, o qual se estende obrigatoriamente para 1 ano nos casos em que o veículo se envolva em sinistro de trânsito (acidente).",
+    "id": "8b274495-f81c-4720-88f3-08d61f0affff",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Nos termos da regulamentação que disciplina o Sistema de Placas de Identificação Veicular (PIV), o credenciamento das empresas fabricantes das placas semiacabadas é de competência exclusiva do órgão executivo de trânsito dos Estados e do Distrito Federal (DETRAN), cabendo à União o credenciamento e a fiscalização direta das empresas estampadoras.",
+    "gabarito": "ERRADO",
+    "comentario": "A questão apresenta uma clássica inversão de competências explorada pela banca. Conforme a Resolução CONTRAN n. 969/2022, o credenciamento de fabricantes de PIV é atribuição do órgão máximo executivo de trânsito da União, enquanto o credenciamento e a fiscalização dos estampadores locais competem aos órgãos executivos de trânsito dos Estados e do Distrito Federal (DETRAN).",
+    "id": "49c7c56d-4eb1-44e7-aad8-295bb38afd31",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "Para garantir a estabilidade e a segurança no transporte rodoviário de cargas, a legislação técnica veda o uso de cordas como dispositivo de amarração principal de volumes, admitindo-se o seu emprego exclusivamente para a fixação da lona de cobertura, quando esta for exigida para a proteção da carga.",
+    "gabarito": "CERTO",
+    "comentario": "A afirmação está correta e reflete a literalidade da Resolução CONTRAN n. 945/2022. As cordas perderam a função de contenção e amarração de cargas devido à sua baixa resistência a esforços dinâmicos, sendo restrito o seu uso unicamente ao \"encapsulamento\" e fixação da lona de cobertura protetora.",
+    "id": "63d03481-45e8-47b8-9d23-507a16871327",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "A substituição de Placas de Identificação Veicular (PIV) decorrente de furto, roubo ou extravio obriga o proprietário a retornar à Unidade da Federação de origem onde o veículo encontra-se originalmente registrado, sendo vedada a emissão de nova placa em outra jurisdição estadual.",
+    "gabarito": "ERRADO",
+    "comentario": "A Resolução CONTRAN n. 969/2022 consagra a interoperabilidade do sistema nacional de identificação, permitindo expressamente que, em caso de furto, roubo ou extravio da PIV, a substituição da placa possa ser solicitada e realizada em qualquer Unidade da Federação, independentemente de onde o veículo esteja registrado ou circulando no momento.",
+    "id": "e93f8f0a-0c28-415d-85f0-bd6899dc98dc",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Nos termos da Resolução CONTRAN n. 810/2020, o conceito de veículo sinistrado restringe-se exclusivamente aos automóveis e veículos de carga envolvidos em colisões mútuas em vias terrestres abertas à circulação pública.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme a Resolução CONTRAN n. 810/2020, veículo sinistrado é qualquer veículo que tenha sofrido dano decorrente de acidente de trânsito ou de outro evento gerador de avaria, não se limitando a colisões mútuas e abrangendo qualquer evento adverso que danifique o bem.",
+    "id": "cfa2290f-1730-42a8-898e-031b0c0dc50e",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "O proprietário de um automóvel envolvido em sinistro que deseje pleitear a reclassificação de monta do veículo disporá do prazo decadencial de noventa dias, contados da data de emissão do Boletim de Acidente de Trânsito (BAT), sendo obrigatória a apresentação de laudo técnico acompanhado de Anotação de Responsabilidade Técnica (ART).",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente os ditames da Resolução CONTRAN n. 810/2020. O termo inicial para o recurso de reclassificação é o BAT, e a apresentação do laudo subscrito por engenheiro com a respectiva ART válida constitui requisito de admissibilidade indispensável.",
+    "id": "7f9cb5b3-132e-49db-b403-f1b368047263",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões",
+    "pergunta": "De acordo com os requisitos de segurança viária estabelecidos para o transporte de cargas, é admitido o uso de cordas de alta resistência como dispositivo complementar de amarração principal de cargas fracionadas em rodovias federais.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos da Resolução CONTRAN n. 945/2022, o uso de cordas é expressamente proibido para a amarração e contenção da carga. As cordas possuem emprego restrito e exclusivo para a fixação da lona de cobertura, quando esta for exigida.",
+    "id": "2d7a9c7e-d5f5-462b-aeea-783c86f2a572",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Um veículo de carga classificado com dano de média monta (DMM) em decorrência de abalroamento poderá transitar excepcionalmente até o estabelecimento credenciado para reparos, desde que portando autorização provisória emitida pelo proprietário.",
+    "gabarito": "ERRADO",
+    "comentario": "A Resolução CONTRAN n. 810/2020 impõe restrição administrativa severa aos veículos classificados em média monta, sendo vedada a sua circulação em vias públicas antes da devida regularização técnica e emissão de Certificado de Segurança Veicular (CSV), não existindo autorização provisória por parte do proprietário.",
+    "id": "8cccce60-cb15-4219-87e5-af066a42b0ff",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta",
+    "pergunta": "No âmbito da fiscalização do exercício profissional de condutores de veículos de transporte rodoviário de cargas, constitui infração administrativa o descumprimento do limite máximo de direção ininterrupta fixado em cinco horas e meia.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme as diretrizes operacionais regulamentadas pela Resolução CONTRAN n. 525/2015 em consonância com a legislação de regência da profissão, o motorista profissional de cargas não pode dirigir por mais de 5 horas e meia ininterruptas sem o gozo do intervalo mínimo de descanso regulamentar.",
+    "id": "a8c39abf-c17e-414f-81d5-4df1f9060adc",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "A Resolução CONTRAN nº 810/2020 define veículo sinistrado como aquele que sofreu dano exclusivamente em decorrência de colisão direta entre dois ou mais veículos automotores em via pública.",
+    "gabarito": "ERRADO",
+    "comentario": "O conceito de veículo sinistrado abrange qualquer veículo que tenha sofrido dano decorrente de acidente de trânsito ou de outro evento que gere avaria, não se restringindo de forma alguma a colisões entre veículos (podendo envolver capotamentos, abalroamentos com objetos fixos, incêndios, alagamentos, entre outros).",
+    "id": "645a6c41-cb77-40e9-8501-6d341b6b4946",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Nos termos da regulamentação de trânsito vigente, o veículo classificado com dano de média monta (DMM) possui restrição administrativa no cadastro, sendo vedada a sua circulação nas vias públicas até a devida regularização técnica amparada por Certificado de Segurança Veicular (CSV).",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente os efeitos administrativos do dano de média monta (DMM). Os veículos enquadrados nessa categoria sofrem restrição no sistema e ficam impedidos de circular até que passem por processo de recuperação e obtenham o CSV emitido por ITL acreditada pelo INMETRO, viabilizando o desbloqueio administrativo.",
+    "id": "b6d7dce4-efda-4533-b487-391550064ed5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "O prazo decadencial para o proprietário interpor recurso de reclassificação de dano perante o órgão executivo de trânsito é de 90 dias, contados a partir da data em que o proprietário tomou ciência inequívoca da autuação e da classificação inicial.",
+    "gabarito": "ERRADO",
+    "comentario": "A pegadinha clássica do CEBRASPE reside no termo inicial do prazo. Conforme a norma de regência, o prazo de 90 dias para a interposição do recurso de reclassificação conta a partir da data de emissão do Boletim de Acidente de Trânsito (BAT), e não da ciência do proprietário.",
+    "id": "d55f6b13-4bd8-4792-86f6-d4f0bfe42ed5",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Durante a elaboração do relatório de avarias, caso um determinado componente estrutural do veículo não possa ser avaliado por limitações técnicas momentâneas, tal item deverá ser classificado como \"NA\", sendo computado no sistema como elemento neutro para fins de apuração da monta.",
+    "gabarito": "ERRADO",
+    "comentario": "O item marcado como \"NA\" (Não Avaliado) não é considerado neutro. Por força do princípio da segurança viária, na dúvida ou na impossibilidade de avaliação, o componente é computado como danificado, o que eleva a pontuação de avarias e impacta diretamente na classificação do dano para uma categoria mais gravosa.",
+    "id": "a0ff24f0-5db0-4e35-aa0a-240c6b57bd59",
+    "prova": "inédita"
+  },
+  {
+    "disciplina": "LEGISLAÇÃO DE TRÂNSITO",
+    "topico_edital": "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+    "pergunta": "Caso o órgão executivo de trânsito estadual permaneça inerte por prazo superior a 60 dias após a protocolização de um recurso de reclassificação de danos devidamente instruído, operar-se-á a aprovação tácita do pleito formulado pelo proprietário.",
+    "gabarito": "CERTO",
+    "comentario": "A norma estabelece expressamente que o silêncio da administração pública (órgão de trânsito) pelo prazo de 60 dias sem a prolação de decisão no recurso de reclassificação gera o efeito de aprovação tácita do pedido de reenquadramento apresentado pelo administrado.",
+    "id": "ec85b642-bcf6-417d-b236-70ed39047631",
+    "prova": "inédita"
   }
 ]
