@@ -21,7 +21,14 @@ import {
 } from 'lucide-react';
 import { useAuth, isAdminUser } from '../contexts/AuthContext.jsx';
 import { fetchUserProgress } from '../services/progressService.js';
-import { formatTopicName } from '../components/Flashcard.jsx';
+import questionsData from '../data/questoes_prf.json';
+import {
+  normalizeQuestionsDataset,
+  getQuestionDisciplinas,
+  getQuestionTopicos,
+  formatTopicDisplay,
+  topicBelongsToDiscipline,
+} from '../utils/questaoUtils';
 
 export default function Progress() {
   const { user } = useAuth();
@@ -76,34 +83,51 @@ export default function Progress() {
     });
   }, [progressItems, timeFilter]);
 
+  const questionsMap = useMemo(() => {
+    const list = normalizeQuestionsDataset(questionsData);
+    const map = new Map();
+    list.forEach((q) => {
+      if (q.id) map.set(q.id, q);
+    });
+    return map;
+  }, []);
+
+  const isItemBranco = (item) => item.resultado === 'branco' || item.rating === 'Branco';
+  const isItemErro = (item) => !isItemBranco(item) && (item.resultado === 'erro' || item.rating === 'Errei');
+  const isItemAcerto = (item) => !isItemBranco(item) && !isItemErro(item);
+
   // Cálculos gerais para o filtro atual
   const stats = useMemo(() => {
     const total = filteredItems.length;
     let acertos = 0;
     let erros = 0;
-    const ratingBreakdown = { Errei: 0, Difícil: 0, Ok: 0, Fácil: 0 };
+    let brancos = 0;
+    const ratingBreakdown = { Errei: 0, Difícil: 0, Ok: 0, Fácil: 0, Branco: 0 };
 
     filteredItems.forEach((item) => {
-      // Difícil, Ok e Fácil são ACERTOS. Apenas 'Errei' ou resultado === 'erro' é erro.
-      const isErro = item.resultado === 'erro' || item.rating === 'Errei';
-      if (isErro) {
+      if (isItemBranco(item)) {
+        brancos++;
+      } else if (isItemErro(item)) {
         erros++;
       } else {
         acertos++;
       }
 
       const r = item.rating === 'Bom' ? 'Ok' : item.rating;
-      if (ratingBreakdown[r] !== undefined) {
+      if (r && ratingBreakdown[r] !== undefined) {
         ratingBreakdown[r]++;
       }
     });
 
-    const percentAcerto = total > 0 ? Math.round((acertos / total) * 100) : 0;
+    const answered = acertos + erros;
+    const percentAcerto = answered > 0 ? Math.round((acertos / answered) * 100) : 0;
 
     return {
       total,
       acertos,
       erros,
+      brancos,
+      answered,
       percentAcerto,
       ratingBreakdown
     };
@@ -111,15 +135,16 @@ export default function Progress() {
 
   // Estatísticas comparativas (Geral vs 7 dias)
   const comparisonStats = useMemo(() => {
-    const isItemAcerto = (i) => i.resultado === 'acerto' || (i.rating && i.rating !== 'Errei');
-
-    const totalAll = progressItems.length;
-    const acertosAll = progressItems.filter(isItemAcerto).length;
+    const answeredAll = progressItems.filter((i) => !isItemBranco(i));
+    const totalAll = answeredAll.length;
+    const acertosAll = answeredAll.filter(isItemAcerto).length;
     const percentAll = totalAll > 0 ? Math.round((acertosAll / totalAll) * 100) : 0;
 
     const sevenDaysAgo = new Date();
     sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
-    const recentItems = progressItems.filter(i => (i.date || new Date(i.timestamp)) >= sevenDaysAgo);
+    const recentItems = progressItems.filter(
+      (i) => !isItemBranco(i) && (i.date || new Date(i.timestamp)) >= sevenDaysAgo
+    );
     const totalRecent = recentItems.length;
     const acertosRecent = recentItems.filter(isItemAcerto).length;
     const percentRecent = totalRecent > 0 ? Math.round((acertosRecent / totalRecent) * 100) : 0;
@@ -158,69 +183,112 @@ export default function Progress() {
     setExpandedDisciplinas(new Set());
   };
 
-  // Detalhamento agrupado por Disciplina e por Tópico
+  // Detalhamento agrupado por Disciplina e por Tópico (suporta múltiplas disciplinas e tópicos)
   const disciplinaStats = useMemo(() => {
     const map = new Map();
 
     filteredItems.forEach((item) => {
-      const disc = item.disciplina || 'Outros';
-      if (!map.has(disc)) {
-        map.set(disc, { total: 0, acertos: 0, erros: 0, topicsMap: new Map() });
-      }
-      const entry = map.get(disc);
-      entry.total++;
-      const isAcerto = item.resultado === 'acerto' || (item.rating && item.rating !== 'Errei');
-      if (isAcerto) {
-        entry.acertos++;
-      } else {
-        entry.erros++;
-      }
+      const qDetails = item.questionId ? questionsMap.get(item.questionId) : null;
+      const itemDiscs = qDetails
+        ? getQuestionDisciplinas(qDetails)
+        : Array.isArray(item.disciplinas) && item.disciplinas.length > 0
+          ? item.disciplinas
+          : [item.disciplina || 'Outros'];
+      const discs = itemDiscs.length > 0 ? itemDiscs : ['Outros'];
 
-      // Normaliza o nome do tópico para exibição limpa
-      const rawTopic = item.topico || item.topico_edital || 'Tópico Geral';
-      const cleanTopic = formatTopicName(rawTopic, disc) || rawTopic;
+      const rawTopics = qDetails
+        ? getQuestionTopicos(qDetails)
+        : Array.isArray(item.topicos) && item.topicos.length > 0
+          ? item.topicos
+          : [item.topico || item.topico_edital || 'Tópico Geral'];
 
-      if (!entry.topicsMap.has(cleanTopic)) {
-        entry.topicsMap.set(cleanTopic, {
-          nome: cleanTopic,
-          total: 0,
-          acertos: 0,
-          erros: 0
+      const isBranco = isItemBranco(item);
+      const isAcerto = isItemAcerto(item);
+
+      discs.forEach((disc, discIdx) => {
+        if (!map.has(disc)) {
+          map.set(disc, { total: 0, acertos: 0, erros: 0, brancos: 0, topicsMap: new Map() });
+        }
+        const entry = map.get(disc);
+        entry.total++;
+        if (isBranco) {
+          entry.brancos++;
+        } else if (isAcerto) {
+          entry.acertos++;
+        } else {
+          entry.erros++;
+        }
+
+        const matchedRawTopics = rawTopics.filter((rt) =>
+          topicBelongsToDiscipline(rt, disc, discs)
+        );
+        const topicsForDisc =
+          matchedRawTopics.length > 0
+            ? matchedRawTopics
+            : discIdx === 0
+              ? rawTopics
+              : [];
+
+        topicsForDisc.forEach((rawTopic) => {
+          const cleanTopic = formatTopicDisplay(rawTopic, discs) || rawTopic || 'Tópico Geral';
+
+          if (!entry.topicsMap.has(cleanTopic)) {
+            entry.topicsMap.set(cleanTopic, {
+              nome: cleanTopic,
+              total: 0,
+              acertos: 0,
+              erros: 0,
+              brancos: 0
+            });
+          }
+
+          const topicEntry = entry.topicsMap.get(cleanTopic);
+          topicEntry.total++;
+          if (isBranco) {
+            topicEntry.brancos++;
+          } else if (isAcerto) {
+            topicEntry.acertos++;
+          } else {
+            topicEntry.erros++;
+          }
         });
-      }
-
-      const topicEntry = entry.topicsMap.get(cleanTopic);
-      topicEntry.total++;
-      if (isAcerto) {
-        topicEntry.acertos++;
-      } else {
-        topicEntry.erros++;
-      }
+      });
     });
 
     const list = Array.from(map.entries()).map(([disciplina, data]) => {
-      const percent = data.total > 0 ? Math.round((data.acertos / data.total) * 100) : 0;
-      
+      const answered = data.acertos + data.erros;
+      const percent = answered > 0 ? Math.round((data.acertos / answered) * 100) : 0;
+      const errorPercent = answered > 0 ? 100 - percent : 0;
+
       const topicosList = Array.from(data.topicsMap.values())
-        .map(t => ({
-          ...t,
-          percent: t.total > 0 ? Math.round((t.acertos / t.total) * 100) : 0
-        }))
+        .map((t) => {
+          const tAnswered = t.acertos + t.erros;
+          const tPercent = tAnswered > 0 ? Math.round((t.acertos / tAnswered) * 100) : 0;
+          return {
+            ...t,
+            answered: tAnswered,
+            percent: tPercent,
+            errorPercent: tAnswered > 0 ? 100 - tPercent : 0
+          };
+        })
         .sort((a, b) => b.total - a.total);
 
       return {
         disciplina,
         total: data.total,
+        answered,
         acertos: data.acertos,
         erros: data.erros,
+        brancos: data.brancos,
         percent,
+        errorPercent,
         topicos: topicosList
       };
     });
 
     // Ordena pelo maior volume de questões respondidas
     return list.sort((a, b) => b.total - a.total);
-  }, [filteredItems]);
+  }, [filteredItems, questionsMap]);
 
   return (
     <div className="min-h-screen bg-gray-900 text-gray-100 py-8 px-4 sm:px-6 lg:px-8">
@@ -383,7 +451,7 @@ export default function Progress() {
                   </span>
                 </div>
                 <p className="text-[11px] text-gray-500">
-                  {stats.erros} erradas computadas
+                  {stats.erros} erradas{stats.brancos > 0 ? ` · ${stats.brancos} em branco` : ' computadas'}
                 </p>
               </div>
 
@@ -407,13 +475,16 @@ export default function Progress() {
               {/* Classificação Anki */}
               <div className="bg-gray-800/90 border border-gray-700/80 rounded-2xl p-6 space-y-2 shadow-lg">
                 <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider block">
-                  Distribuição Anki
+                  Distribuição SM-2
                 </span>
                 <div className="grid grid-cols-2 gap-1 text-xs pt-1">
                   <span className="text-red-400">Erros: {stats.ratingBreakdown.Errei}</span>
                   <span className="text-amber-400">Difícil: {stats.ratingBreakdown.Difícil}</span>
                   <span className="text-blue-400">Ok: {stats.ratingBreakdown.Ok}</span>
                   <span className="text-emerald-400">Fácil: {stats.ratingBreakdown.Fácil}</span>
+                  {stats.ratingBreakdown.Branco > 0 && (
+                    <span className="text-slate-400 col-span-2">Em Branco: {stats.ratingBreakdown.Branco}</span>
+                  )}
                 </div>
                 <p className="text-[11px] text-gray-500 pt-1">
                   Baseado nas autoavaliações
@@ -496,6 +567,12 @@ export default function Progress() {
                             <span className="text-emerald-400 font-semibold">{item.acertos} acertos</span>
                             <span>·</span>
                             <span className="text-red-400 font-semibold">{item.erros} erros</span>
+                            {item.brancos > 0 && (
+                              <>
+                                <span>·</span>
+                                <span className="text-slate-400 font-semibold">{item.brancos} branco</span>
+                              </>
+                            )}
                             <span>·</span>
                             <span className="text-yellow-400 font-bold tabular-nums text-sm">
                               {item.percent}% de acerto
@@ -513,9 +590,9 @@ export default function Progress() {
                           />
                           {/* Segmento de Erros */}
                           <div
-                            style={{ width: `${100 - item.percent}%` }}
+                            style={{ width: `${item.errorPercent}%` }}
                             className="bg-red-500/80 h-full transition-all duration-300"
-                            title={`${item.erros} erros (${100 - item.percent}%)`}
+                            title={`${item.erros} erros (${item.errorPercent}%)`}
                           />
                         </div>
                       </button>
@@ -554,6 +631,12 @@ export default function Progress() {
                                       <span className="text-emerald-400 font-medium">{topico.acertos} acertos</span>
                                       <span>·</span>
                                       <span className="text-red-400 font-medium">{topico.erros} erros</span>
+                                      {topico.brancos > 0 && (
+                                        <>
+                                          <span>·</span>
+                                          <span className="text-slate-400 font-medium">{topico.brancos} branco</span>
+                                        </>
+                                      )}
                                       <span>·</span>
                                       <span className="text-yellow-400 font-bold tabular-nums">
                                         {topico.percent}%
@@ -569,9 +652,9 @@ export default function Progress() {
                                       title={`${topico.acertos} acertos (${topico.percent}%)`}
                                     />
                                     <div
-                                      style={{ width: `${100 - topico.percent}%` }}
+                                      style={{ width: `${topico.errorPercent}%` }}
                                       className="bg-red-500/80 h-full transition-all duration-300"
-                                      title={`${topico.erros} erros (${100 - topico.percent}%)`}
+                                      title={`${topico.erros} erros (${topico.errorPercent}%)`}
                                     />
                                   </div>
                                 </div>

@@ -26,8 +26,10 @@ service cloud.firestore {
           && data.questionId is string && data.questionId.size() <= 200
           && data.disciplina is string && data.disciplina.size() <= 100
           && data.topico is string && data.topico.size() <= 200
-          && data.resultado in ['acerto', 'erro']
-          && (data.rating in ['Errei', 'Difícil', 'Ok', 'Fácil'] || data.rating == null)
+          && data.resultado in ['acerto', 'erro', 'branco']
+          && (data.rating in ['Errei', 'Difícil', 'Ok', 'Fácil', 'Branco'] || data.rating == null)
+          && (!('disciplinas' in data) || (data.disciplinas is list && data.disciplinas.size() <= 10))
+          && (!('topicos' in data) || (data.topicos is list && data.topicos.size() <= 20))
           && (data.timestamp is string && data.timestamp.size() <= 50);
       }
 

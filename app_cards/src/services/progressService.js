@@ -14,10 +14,12 @@ const COLLECTION_NAME = 'user_progress';
  * Salva o resultado de um flashcard no Firestore ou localmente:
  * - userId: ID do usuário (Firebase uid ou guest local)
  * - questionId: ID da questão
- * - disciplina: Disciplina da questão
- * - topico: Tópico limpo do edital
- * - resultado: 'acerto' | 'erro'
- * - rating: 'Errei' | 'Difícil' | 'Ok' | 'Fácil'
+ * - disciplina: Disciplina predominante da questão
+ * - topico: Tópico principal limpo do edital
+ * - disciplinas: Lista completa de disciplinas vinculadas (opcional)
+ * - topicos: Lista completa de tópicos vinculados (opcional)
+ * - resultado: 'acerto' | 'erro' | 'branco'
+ * - rating: 'Errei' | 'Difícil' | 'Ok' | 'Fácil' | 'Branco'
  * - timestamp: ISO string e serverTimestamp
  */
 export async function recordCardProgress({
@@ -27,6 +29,8 @@ export async function recordCardProgress({
   questionId,
   disciplina,
   topico,
+  disciplinas,
+  topicos,
   resultado,
   rating
 }) {
@@ -35,15 +39,29 @@ export async function recordCardProgress({
     return null;
   }
 
+  const resolvedResultado =
+    resultado || (rating === 'Errei' ? 'erro' : rating === 'Branco' ? 'branco' : 'acerto');
+  const resolvedRating =
+    rating || (resolvedResultado === 'erro' ? 'Errei' : resolvedResultado === 'branco' ? 'Branco' : 'Ok');
+
+  const cleanDisciplinas = Array.isArray(disciplinas)
+    ? disciplinas.filter((d) => typeof d === 'string' && d.trim()).slice(0, 10)
+    : [];
+  const cleanTopicos = Array.isArray(topicos)
+    ? topicos.filter((t) => typeof t === 'string' && t.trim()).slice(0, 20)
+    : [];
+
   const docData = {
     userId,
     ...(userName ? { userName } : {}),
     ...(userEmail ? { userEmail } : {}),
-    questionId: questionId || '',
-    disciplina: disciplina || 'Geral',
-    topico: topico || 'Geral',
-    resultado: resultado || (rating === 'Errei' ? 'erro' : 'acerto'),
-    rating: rating || (resultado === 'erro' ? 'Errei' : 'Ok'),
+    questionId: String(questionId || '').slice(0, 200),
+    disciplina: String(disciplina || cleanDisciplinas[0] || 'Geral').slice(0, 100),
+    topico: String(topico || cleanTopicos[0] || 'Geral').slice(0, 200),
+    ...(cleanDisciplinas.length > 0 ? { disciplinas: cleanDisciplinas } : {}),
+    ...(cleanTopicos.length > 0 ? { topicos: cleanTopicos } : {}),
+    resultado: resolvedResultado,
+    rating: resolvedRating,
     timestamp: new Date().toISOString()
   };
 

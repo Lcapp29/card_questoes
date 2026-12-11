@@ -19,7 +19,13 @@ import {
 import { useAuth, isAdminUser } from '../contexts/AuthContext.jsx';
 import { fetchAllUsersProgress } from '../services/progressService.js';
 import questionsData from '../data/questoes_prf.json';
-import { formatTopicName } from '../components/Flashcard.jsx';
+import {
+  normalizeQuestionsDataset,
+  getQuestionDisciplinas,
+  getQuestionTopicos,
+  formatTopicDisplay,
+  topicBelongsToDiscipline,
+} from '../utils/questaoUtils';
 
 const RECOMMENDED_FIRESTORE_RULES = `rules_version = '2';
 service cloud.firestore {
@@ -43,8 +49,10 @@ service cloud.firestore {
           && data.questionId is string && data.questionId.size() <= 200
           && data.disciplina is string && data.disciplina.size() <= 100
           && data.topico is string && data.topico.size() <= 200
-          && data.resultado in ['acerto', 'erro']
-          && (data.rating in ['Errei', 'Difícil', 'Ok', 'Fácil'] || data.rating == null)
+          && data.resultado in ['acerto', 'erro', 'branco']
+          && (data.rating in ['Errei', 'Difícil', 'Ok', 'Fácil', 'Branco'] || data.rating == null)
+          && (!('disciplinas' in data) || (data.disciplinas is list && data.disciplinas.size() <= 10))
+          && (!('topicos' in data) || (data.topicos is list && data.topicos.size() <= 20))
           && (data.timestamp is string && data.timestamp.size() <= 50);
       }
 
@@ -82,11 +90,11 @@ export default function AdminDashboard() {
 
   const isAuthorizedAdmin = Boolean(user && isAdminUser(user));
 
-  // Mapeamento de questões do JSON para busca rápida
+  // Mapeamento de questões do JSON normalizado para busca rápida
   const questionsMap = useMemo(() => {
-    const list = Array.isArray(questionsData) ? questionsData : (questionsData?.questoes || []);
+    const list = normalizeQuestionsDataset(questionsData);
     const map = new Map();
-    list.forEach(q => {
+    list.forEach((q) => {
       if (q.id) {
         map.set(q.id, q);
       }
@@ -123,6 +131,9 @@ export default function AdminDashboard() {
     }
   }, [user?.uid, authLoading, isAuthorizedAdmin]);
 
+  const isItemBranco = (item) => item.resultado === 'branco' || item.rating === 'Branco';
+  const isItemErro = (item) => !isItemBranco(item) && (item.resultado === 'erro' || item.rating === 'Errei');
+
   // Cálculos de Usuários e Ranking
   const usersRanking = useMemo(() => {
     const userMap = new Map();
@@ -144,6 +155,7 @@ export default function AdminDashboard() {
           total: 0,
           acertos: 0,
           erros: 0,
+          brancos: 0,
           lastActive: item.date || new Date()
         });
       }
@@ -153,8 +165,8 @@ export default function AdminDashboard() {
         u.name = item.userName;
       }
       u.total++;
-      const isErro = item.resultado === 'erro' || item.rating === 'Errei';
-      if (isErro) u.erros++;
+      if (isItemBranco(item)) u.brancos++;
+      else if (isItemErro(item)) u.erros++;
       else u.acertos++;
 
       const itemDate = item.date || new Date(item.timestamp);
@@ -164,10 +176,13 @@ export default function AdminDashboard() {
     });
 
     return Array.from(userMap.values())
-      .map(u => ({
-        ...u,
-        percent: u.total > 0 ? Math.round((u.acertos / u.total) * 100) : 0
-      }))
+      .map((u) => {
+        const answered = u.acertos + u.erros;
+        return {
+          ...u,
+          percent: answered > 0 ? Math.round((u.acertos / answered) * 100) : 0
+        };
+      })
       .sort((a, b) => b.total - a.total);
   }, [globalProgress, user]);
 
@@ -176,18 +191,29 @@ export default function AdminDashboard() {
     const mistakeMap = new Map();
 
     globalProgress.forEach((item) => {
-      const isErro = item.resultado === 'erro' || item.rating === 'Errei';
-      if (!isErro) return;
+      if (!isItemErro(item)) return;
 
       const qId = item.questionId || 'desconhecido';
       if (!mistakeMap.has(qId)) {
-        const qDetails = questionsMap.get(qId) || {};
+        const qDetails = questionsMap.get(qId) || null;
+        const discs = qDetails
+          ? getQuestionDisciplinas(qDetails)
+          : Array.isArray(item.disciplinas) && item.disciplinas.length > 0
+            ? item.disciplinas
+            : [item.disciplina || 'Geral'];
+        const rawTopics = qDetails
+          ? getQuestionTopicos(qDetails)
+          : Array.isArray(item.topicos) && item.topicos.length > 0
+            ? item.topicos
+            : [item.topico || 'Tópico Geral'];
+        const cleanTopics = rawTopics.map((t) => formatTopicDisplay(t, discs) || t).filter(Boolean);
+
         mistakeMap.set(qId, {
           questionId: qId,
           errosCount: 0,
-          pergunta: qDetails.pergunta || 'Enunciado não encontrado no JSON',
-          disciplina: qDetails.disciplina || item.disciplina || 'Geral',
-          topico: formatTopicName(qDetails.topico_edital || item.topico, qDetails.disciplina || item.disciplina) || 'Tópico Geral'
+          pergunta: qDetails?.pergunta || 'Enunciado não encontrado no JSON',
+          disciplina: discs.join(' · ') || 'Geral',
+          topico: cleanTopics.join(' · ') || 'Tópico Geral'
         });
       }
       mistakeMap.get(qId).errosCount++;
@@ -203,54 +229,79 @@ export default function AdminDashboard() {
     const topicMap = new Map();
 
     globalProgress.forEach((item) => {
-      const isErro = item.resultado === 'erro' || item.rating === 'Errei';
-      const disc = item.disciplina || 'Geral';
-      const rawTopic = item.topico || item.topico_edital || 'Tópico Geral';
-      const cleanTopic = formatTopicName(rawTopic, disc) || rawTopic;
-      const key = `${disc}___${cleanTopic}`;
+      if (isItemBranco(item)) return;
 
-      if (!topicMap.has(key)) {
-        topicMap.set(key, {
-          disciplina: disc,
-          topico: cleanTopic,
-          erros: 0,
-          total: 0
+      const isErro = isItemErro(item);
+      const qDetails = item.questionId ? questionsMap.get(item.questionId) : null;
+      const itemDiscs = qDetails
+        ? getQuestionDisciplinas(qDetails)
+        : Array.isArray(item.disciplinas) && item.disciplinas.length > 0
+          ? item.disciplinas
+          : [item.disciplina || 'Geral'];
+      const discs = itemDiscs.length > 0 ? itemDiscs : ['Geral'];
+
+      const rawTopics = qDetails
+        ? getQuestionTopicos(qDetails)
+        : Array.isArray(item.topicos) && item.topicos.length > 0
+          ? item.topicos
+          : [item.topico || item.topico_edital || 'Tópico Geral'];
+
+      discs.forEach((disc, discIdx) => {
+        const matched = rawTopics.filter((rt) => topicBelongsToDiscipline(rt, disc, discs));
+        const topicsForDisc = matched.length > 0 ? matched : discIdx === 0 ? rawTopics : [];
+
+        topicsForDisc.forEach((rawTopic) => {
+          const cleanTopic = formatTopicDisplay(rawTopic, discs) || rawTopic || 'Tópico Geral';
+          const key = `${disc}___${cleanTopic}`;
+
+          if (!topicMap.has(key)) {
+            topicMap.set(key, {
+              disciplina: disc,
+              topico: cleanTopic,
+              erros: 0,
+              total: 0
+            });
+          }
+
+          const t = topicMap.get(key);
+          t.total++;
+          if (isErro) t.erros++;
         });
-      }
-
-      const t = topicMap.get(key);
-      t.total++;
-      if (isErro) t.erros++;
+      });
     });
 
     return Array.from(topicMap.values())
-      .filter(t => t.erros > 0)
-      .map(t => ({
+      .filter((t) => t.erros > 0)
+      .map((t) => ({
         ...t,
         errorRate: t.total > 0 ? Math.round((t.erros / t.total) * 100) : 0
       }))
       .sort((a, b) => b.erros - a.erros)
       .slice(0, 10);
-  }, [globalProgress]);
+  }, [globalProgress, questionsMap]);
 
   // Métricas Globais Resumidas
   const globalStats = useMemo(() => {
     const totalAnswers = globalProgress.length;
     let acertos = 0;
     let erros = 0;
+    let brancos = 0;
 
-    globalProgress.forEach(i => {
-      if (i.resultado === 'erro' || i.rating === 'Errei') erros++;
+    globalProgress.forEach((i) => {
+      if (isItemBranco(i)) brancos++;
+      else if (isItemErro(i)) erros++;
       else acertos++;
     });
 
-    const percent = totalAnswers > 0 ? Math.round((acertos / totalAnswers) * 100) : 0;
+    const answered = acertos + erros;
+    const percent = answered > 0 ? Math.round((acertos / answered) * 100) : 0;
     const activeUsers = usersRanking.length;
 
     return {
       totalAnswers,
       acertos,
       erros,
+      brancos,
       percent,
       activeUsers
     };
@@ -427,7 +478,9 @@ export default function AdminDashboard() {
                     {globalStats.acertos} certas
                   </span>
                 </div>
-                <p className="text-[11px] text-gray-500">{globalStats.erros} erros gerais</p>
+                <p className="text-[11px] text-gray-500">
+                  {globalStats.erros} erros{globalStats.brancos > 0 ? ` · ${globalStats.brancos} em branco` : ' gerais'}
+                </p>
               </div>
 
               <div className="bg-gray-900/90 border border-gray-800 rounded-2xl p-6 space-y-2 shadow-lg">
@@ -469,6 +522,7 @@ export default function AdminDashboard() {
                         <th className="py-3 px-4 text-center">Questões Respondidas</th>
                         <th className="py-3 px-4 text-center">Acertos</th>
                         <th className="py-3 px-4 text-center">Erros</th>
+                        <th className="py-3 px-4 text-center">Em Branco</th>
                         <th className="py-3 px-4 text-right rounded-r-xl">Taxa de Acerto</th>
                       </tr>
                     </thead>
@@ -497,6 +551,9 @@ export default function AdminDashboard() {
                           </td>
                           <td className="py-3.5 px-4 text-center text-red-400 font-medium tabular-nums">
                             {u.erros}
+                          </td>
+                          <td className="py-3.5 px-4 text-center text-slate-400 font-medium tabular-nums">
+                            {u.brancos}
                           </td>
                           <td className="py-3.5 px-4 text-right font-extrabold text-yellow-400 tabular-nums">
                             {u.percent}%
