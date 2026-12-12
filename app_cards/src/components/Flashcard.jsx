@@ -18,6 +18,7 @@ import {
   getQuestionDisciplinas,
   getQuestionTopicos,
 } from '../utils/questaoUtils';
+import FormattedText from './FormattedText';
 
 /**
  * Utilitário retrocompatível para limpar o tópico do edital removendo o prefixo da disciplina
@@ -236,7 +237,7 @@ export default function Flashcard({
           </div>
 
           <p className="text-gray-100 text-lg md:text-xl leading-relaxed font-normal whitespace-pre-line select-text">
-            {pergunta}
+            <FormattedText text={pergunta} />
           </p>
         </div>
 
@@ -359,7 +360,10 @@ export default function Flashcard({
                   <span>Comentário & Fundamentação</span>
                 </div>
                 <div className="text-gray-200 whitespace-pre-line">
-                  {displayComment || resposta}
+                  <FormattedText
+                    text={displayComment || resposta}
+                    underlineClassName="underline decoration-yellow-400/80 decoration-1 underline-offset-4"
+                  />
                 </div>
               </div>
             </div>

@@ -8956,7 +8956,7 @@
     "topicos_edital": [
       "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
     ],
-    "pergunta": "Julgue o item a seguir sobre orações subordinadas substantivas: No período \"É fundamental que a equipe policial atue com rigor\", a oração sublinhada exerce a função sintática de objeto direto da oração principal.",
+    "pergunta": "Julgue o item a seguir sobre orações subordinadas substantivas: No período \"É fundamental <u>que a equipe policial atue com rigor</u>\", a oração sublinhada exerce a função sintática de objeto direto da oração principal.",
     "gabarito": "ERRADO",
     "comentario": "Aplicando-se o teste de substituição, tem-se: \"É fundamental ISSO\" ou \"ISSO é fundamental\". O pronome \"ISSO\" atua como sujeito da oração principal. Logo, a oração subordinada é substantiva subjetiva (sujeito oracional), e não objeto direto.",
     "id": "980a6512-35a4-4efc-8fc6-5199d051a4cd",
@@ -8996,7 +8996,7 @@
     "topicos_edital": [
       "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
     ],
-    "pergunta": "Julgue o item a seguir referente à classificação de orações subordinadas adverbiais: A oração destacada em \"À medida que o patrulhamento se intensificava, a criminalidade diminuía\" classifica-se como subordinada adverbial proporcional.",
+    "pergunta": "Julgue o item a seguir referente à classificação de orações subordinadas adverbiais: A oração destacada em \"<u>À medida que o patrulhamento se intensificava</u>, a criminalidade diminuía\" classifica-se como subordinada adverbial proporcional.",
     "gabarito": "CERTO",
     "comentario": "A locução conjuntiva \"à medida que\" introduz uma circunstância de proporção ou simultaneidade proporcional entre os fatos expressos nas duas orações, configurando corretamente uma oração subordinada adverbial proporcional.",
     "id": "00cb5e4a-7bde-408b-b877-e9fcd5f78c3f",
@@ -9049,7 +9049,7 @@
       "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
     ],
     "pergunta": "No trecho \"Devem existir normas rígidas para coibir o excesso de velocidade nas rodovias federais\", a substituição da locução verbal \"Devem existir\" por \"Deve haver\" preservaria a correção gramatical e a flexão de plural do termo \"normas\".",
-    "gabarito": "ERRADO",
+    "gabarito": "CERTO",
     "comentario": "O verbo existir é pessoal e concorda com o seu sujeito (\"normas rígidas\"), exigindo o plural na locução (\"Devem existir\"). Por sua vez, o verbo haver, no sentido de existência, é impessoal e fixa-se sempre na 3ª pessoa do singular. A substituição correta exigiria a forma singular: \"Deve haver normas rígidas...\".",
     "id": "e5c80ca6-3eff-4dec-9260-6781183af942",
     "prova": "inédita"
@@ -9100,7 +9100,7 @@
     "topicos_edital": [
       "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
     ],
-    "pergunta": "Em \"Anexos ao relatório de patrulhamento, seguem as fotos comprobatórias da infração\", a concordância nominal da palavra destacada foi feita de forma inadequada, devendo permanecer no singular (Anexo) por estar antecipada ao substantivo.",
+    "pergunta": "Em \"<u>Anexos</u> ao relatório de patrulhamento, seguem as fotos comprobatórias da infração\", a concordância nominal da palavra destacada foi feita de forma inadequada, devendo permanecer no singular (Anexo) por estar antecipada ao substantivo.",
     "gabarito": "ERRADO",
     "comentario": "Os termos anexo, incluso e apenso funcionam como adjetivos e devem concordar em gênero e número com o substantivo a que se referem (\"as fotos comprobatórias\"), independentemente de estarem antecipados ou pospostos. Como \"fotos\" está no feminino plural, a flexão correta é \"Anexas\".",
     "id": "d0eb69a5-c4fd-4a93-bfa0-494b1df813d5",

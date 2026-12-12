@@ -26,6 +26,7 @@ import {
   formatTopicDisplay,
   topicBelongsToDiscipline,
 } from '../utils/questaoUtils';
+import FormattedText from '../components/FormattedText';
 
 const RECOMMENDED_FIRESTORE_RULES = `rules_version = '2';
 service cloud.firestore {
@@ -593,7 +594,10 @@ export default function AdminDashboard() {
                           </span>
                         </div>
                         <p className="text-xs text-gray-300 line-clamp-2">
-                          {q.pergunta}
+                          <FormattedText
+                            text={q.pergunta}
+                            underlineClassName="underline decoration-yellow-400/80 underline-offset-2"
+                          />
                         </p>
                         <p className="text-[11px] text-gray-500 truncate">
                           <span className="text-gray-400 font-medium">Tópico:</span> {q.topico}
