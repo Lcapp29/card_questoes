@@ -2,6 +2,7 @@
 # 1. Backend e Ambientes Sensíveis (Bloqueados)
 # ==========================================
 agente_extrator/
+auditoria_questoes/
 venv/
 .venv/
 env/

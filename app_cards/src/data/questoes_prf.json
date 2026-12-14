@@ -906,8 +906,8 @@
       "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)"
     ],
     "pergunta": "Das decisões proferidas pela Junta Administrativa de Recursos de Infrações (JARI) que negarem provimento ao recurso de um infrator, cabe recurso de segunda e última instância ao Conselho Estadual de Trânsito (CETRAN) ou ao CONTRANDIFE.",
-    "gabarito": "CERTO",
-    "comentario": "A JARI julga o recurso em 1ª instância. Se ela indeferir o recurso, a 2ª e última instância na esfera administrativa é o CETRAN (nos Estados) ou o CONTRANDIFE (no DF), nos termos do Art. 14, V, \"a\", do CTB. O CONTRAN não julga recursos individuais de motoristas.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos do art. 289, incisos I e II, e parágrafo único do CTB (com redação das Leis nº 14.071/2020 e nº 14.229/2021), a competência recursal em segunda instância depende do órgão autuador: tratando-se de penalidade imposta por órgão ou entidade de trânsito estadual, municipal ou do Distrito Federal, o recurso contra decisão da JARI é julgado pelo CETRAN ou pelo CONTRANDIFE, respectivamente (art. 14, V, 'a', e art. 289, II). Contudo, tratando-se de penalidade imposta por órgão ou entidade da União (como a PRF), o recurso é julgado por colegiado especial integrado pelo Coordenador-Geral da JARI, pelo Presidente da Junta que apreciou o recurso e por mais um Presidente de Junta (ou pelos membros da própria JARI, quando houver apenas uma).",
     "id": "88a5730b-4b41-4f8c-9e72-dc428dbd9916",
     "prova": "inédita"
   },
@@ -959,7 +959,7 @@
     ],
     "pergunta": "A presença de extintor de incêndio do tipo ABC é equipamento de uso facultativo em automóveis de passeio e utilitários particulares, mas constitui exigência obrigatória para caminhões, caminhões-tratores e veículos de transporte coletivo de passageiros.",
     "gabarito": "CERTO",
-    "comentario": "A partir da Resolução nº 912/2022 (e diretrizes anteriores do CONTRAN), o extintor tornou-se opcional para automóveis, utilitários, camionetas e caminhonetes. Porém, manteve-se obrigatório para caminhões, caminhões-tratores, ônibus, micro-ônibus e veículos de produtos perigosos e escolares.",
+    "comentario": "Nos termos da Resolução CONTRAN nº 919/2022 (arts. 2º, caput e § 1º, e 3º, §§ 1º e 2º) e da Resolução CONTRAN nº 993/2023 (que revogou a Resolução nº 912/2022 e consolida a lista de equipamentos obrigatórios), a instalação do extintor de incêndio com carga de pó ABC é facultativa para automóveis, utilitários, camionetas, caminhonetes e triciclos de cabine fechada, sendo obrigatória para caminhões, caminhões-tratores, micro-ônibus, ônibus e todo veículo utilizado no transporte coletivo de passageiros (observada ainda a legislação específica da ANTT no transporte de produtos perigosos, conforme art. 6º, III, da Resolução nº 919/2022).",
     "id": "919b9338-5e24-47c1-a68f-18d31167d552",
     "prova": "inédita"
   },
@@ -2882,7 +2882,7 @@
     ],
     "pergunta": "Para que autoridade ou agente policial possa autorizar a remoção de veículos envolvidos em acidente de trânsito ocorrido em leito de via pública que tenha causado lesão em pessoas e dano aos veículos envolvidos, é necessário que antes tenha sido prestado socorro às vítimas e realizada a perícia no local.",
     "gabarito": "ERRADO",
-    "comentario": "Em acidentes com vítima, prestado o socorro urgente, a autoridade policial pode determinar a imediata remoção dos veículos caso impeçam o trânsito, independentemente de perícia prévia no local, bastando registrar o estado das coisas (Lei n.º 5.970/1973 e art. 176, parágrafo único, do CTB).",
+    "comentario": "Nos termos do art. 1º, caput e parágrafo único, da Lei nº 5.970/1973, em caso de acidente de trânsito com vítima, a autoridade ou o agente policial que primeiro tomar conhecimento do fato poderá autorizar, independentemente de exame pericial do local, a imediata remoção das pessoas que tenham sofrido lesão, bem como dos veículos nele envolvidos, se estiverem no leito da via pública e prejudicarem o tráfego, devendo lavrar boletim de ocorrência e registrar as circunstâncias necessárias à elucidação da verdade. Além disso, o art. 176, IV, do CTB tipifica como infração deixar o condutor de adotar providências para remover o veículo quando determinadas por policial ou agente da autoridade de trânsito.",
     "id": "856057de-4135-42fd-86a1-a34927a1bbc6",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -2908,7 +2908,7 @@
     ],
     "pergunta": "A fiscalização de trânsito por videomonitoramento independe de sinalização na via e, em caso de infração, a autoridade ou o agente de trânsito responsável pela lavratura de auto de infração deve indicar, no campo observação, informações relativas ao modo de constatação da referida infração.",
     "gabarito": "ERRADO",
-    "comentario": "A fiscalização por câmeras de videomonitoramento exige obrigatoriamente a presença de prévia sinalização vertical de regulamentação/advertência informando sobre a fiscalização na via (Resolução CONTRAN n.º 909/2022).",
+    "comentario": "Nos termos do art. 3º da Resolução CONTRAN nº 909/2022 (que consolidou as revogadas Resoluções nº 471/2013 e nº 532/2015), a fiscalização de trânsito mediante sistema de videomonitoramento somente poderá ser realizada nas vias que estejam devidamente sinalizadas para esse fim (por meio de sinalização informativa/educativa específica). Além disso, o art. 2º, parágrafo único, da mesma Resolução exige que o responsável pela lavratura do auto de infração informe, no campo 'observação', a forma como foi constatado o cometimento da infração.",
     "id": "2f5e7ffa-f7c5-4545-b91b-b299ba961e3d",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -2999,7 +2999,7 @@
     ],
     "pergunta": "O registrador instantâneo e inalterável de velocidade e tempo (cronotacógrafo) deve apresentar o tempo de movimentação do veículo, bem como suas interrupções.",
     "gabarito": "CERTO",
-    "comentario": "Conforme regulamentado pelo CONTRAN (Resolução n.º 928/2022), o cronotacógrafo tem por finalidade técnica registrar graficamente a velocidade, a distância percorrida, o tempo contínuo de direção e todos os períodos de parada/interrupção do veículo.",
+    "comentario": "Nos termos do art. 3º, inciso III, da Resolução CONTRAN nº 938/2022 (que revogou e substituiu a Resolução CONTRAN nº 92/1999), o cronotacógrafo deverá apresentar e disponibilizar a qualquer momento, das últimas 24 horas de operação do veículo, dentre outras informações, o tempo de movimentação do veículo e suas interrupções.",
     "id": "d1fb94da-6577-474f-9fdd-66c7b7c628f7",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3129,7 +3129,7 @@
     ],
     "pergunta": "Para a amarração da carga, devem ser utilizadas cintas têxteis, correntes ou cabos de aço, com resistência total à ruptura por tração de, no mínimo, 1,50 vez o peso da carga.",
     "gabarito": "ERRADO",
-    "comentario": "Os dispositivos de amarração de cargas devem oferecer resistência mecânica total de ruptura por tração correspondente a, no mínimo, 2 vezes o peso da carga a ser transportada (e não 1,50 vez).",
+    "comentario": "À época da prova (2021), vigia a Resolução CONTRAN nº 552/2015, que exigia resistência total à ruptura por tração de, no mínimo, 2 vezes o peso da carga. Atualmente, a matéria é regida pela Resolução CONTRAN nº 945/2022 (que revogou a Resolução nº 552/2015), cujo art. 4º determina que devem ser utilizados dispositivos de amarração (cintas têxteis, correntes ou cabos de aço) cuja capacidade máxima de trabalho nominal do conjunto, no sentido longitudinal, respeite o fator de segurança de, no mínimo, 2 vezes o peso da carga — mantendo-se incorreto o patamar de 1,50 vez indicado no enunciado.",
     "id": "c5e131d3-9fab-4f11-b387-46b80936a008",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -4189,7 +4189,7 @@
     ],
     "pergunta": "A emissão da Autorização Especial de Trânsito (AET) para o deslocamento de cargas superdimensionadas em rodovias federais é de competência privativa do Departamento de Trânsito do Estado (DETRAN) no qual o veículo tracionador se encontra registrado.",
     "gabarito": "ERRADO",
-    "comentario": "A AET é emitida única e exclusivamente pelo Órgão ou Entidade Executivo Rodoviário (OEER) com circunscrição sobre a via (no caso das rodovias federais, o DNIT ou concessionária delegada), e não pelos DETRANs.",
+    "comentario": "Nos termos do art. 21, inciso XIV, do CTB e do art. 3º, inciso IX, da Resolução CONTRAN nº 882/2021, a Autorização Especial de Trânsito (AET) é emitida pelos órgãos ou entidades executivos rodoviários (OEER) com circunscrição sobre a via — no caso das rodovias federais (inclusive as concedidas), a competência é do DNIT, e não dos DETRANs estaduais.",
     "id": "cad100c0-6919-4ba9-a9f0-25ae34b37f10",
     "prova": "inédita"
   },
@@ -4213,9 +4213,9 @@
     "topicos_edital": [
       "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Pesos e Dimensões"
     ],
-    "pergunta": "Um caminhão pesado na balança da PRF apresentou excesso de peso por eixo superior à tolerância legal, embora seu Peso Bruto Total estivesse regular. Nessa situação hipotética, por ter sido constatado excesso exclusivamente no eixo, o agente aplicará a autuação correspondente, mas não poderá exigir o remanejamento ou transbordo da carga para a liberação do veículo.",
+    "pergunta": "Uma combinação de veículos de carga com PBTC regulamentar superior a 50 toneladas pesada na balança da PRF apresentou excesso de peso por eixo superior à tolerância legal, embora seu Peso Bruto Total Combinado estivesse regular. Nessa situação hipotética, por ter sido constatado excesso exclusivamente no eixo, o agente aplicará a autuação correspondente, mas não poderá exigir o remanejamento ou transbordo da carga para a liberação do veículo.",
     "gabarito": "ERRADO",
-    "comentario": "Havendo excesso de peso por eixo acima da tolerância de 12,5%, é obrigatória a aplicação da medida administrativa de remanejamento ou transbordo da carga para eliminar o excesso antes do prosseguimento do veículo.",
+    "comentario": "Nos termos dos arts. 50, 52, 54 e 55 da Resolução CONTRAN nº 882/2021, enquanto os veículos com PBT ou PBTC regulamentar de até 50 t são fiscalizados apenas pelo peso total (só havendo conferência por eixo se ultrapassada a tolerância do total), nas combinações com PBTC superior a 50 t a fiscalização por eixo incide independentemente da regularidade do PBTC. Constatado excesso de peso por eixo igual ou superior à margem de tolerância de 12,5%, além da autuação cabível sobre a parcela excedente, é obrigatório o remanejamento ou transbordo da carga para sanar a irregularidade antes do prosseguimento da viagem (ressalvadas as hipóteses de dispensa previstas no art. 54, § 1º).",
     "id": "655859ff-2d06-4b88-9876-da294ea8d301",
     "prova": "inédita"
   },
@@ -4331,8 +4331,8 @@
       "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos"
     ],
     "pergunta": "Os veículos de carga do tipo caçamba basculante estão dispensados da exigência de para-choque traseiro, haja vista que a presença do dispositivo inviabilizaria a operação de descarga do veículo.",
-    "gabarito": "CERTO",
-    "comentario": "Conforme as normas técnicas aplicáveis aos veículos de carga, os veículos com mecanismo de descarga traseira basculante são isentos do para-choque traseiro em razão da incompatibilidade operacional.",
+    "gabarito": "ERRADO",
+    "comentario": "Os veículos de carga com carroceria do tipo caçamba basculante (basculamento traseiro) não estão incluídos nas hipóteses de isenção do art. 5º e do Anexo II da Resolução CONTRAN nº 952/2022 (em conjunto com a Resolução CONTRAN nº 993/2023). Ao contrário, o art. 8º da Resolução nº 952/2022 prevê expressamente que, nos veículos com basculamento traseiro, o para-choque traseiro é exigido, admitindo-se apenas que esteja posicionado até o limite de 400 mm da extremidade máxima traseira do veículo, cumpridos os demais requisitos regulamentares.",
     "id": "cc2f110e-25ff-425b-8454-273fb4a039f4",
     "prova": "inédita"
   },
@@ -4384,7 +4384,7 @@
     ],
     "pergunta": "Um guincho particular destinado à remoção de veículos acionou sua lanterna rotativa especial de cor amarelo-âmbar ao estacionar na pista para efetuar o resgate de um automóvel acidentado. Nessa situação, o simples fato de o veículo ser destinado à prestação de serviços de utilidade pública autoriza o acionamento do dispositivo luminoso, independentemente de prévia autorização administrativa no prontuário do veículo.",
     "gabarito": "ERRADO",
-    "comentario": "Segundo o Art. 6º, § 1º, da Resolução CONTRAN nº 970/2022, a instalação e o uso de lanterna especial amarelo-âmbar em veículos de utilidade pública exigem obrigatoriamente prévia autorização do órgão executivo de trânsito estadual (DETRAN).",
+    "comentario": "Nos termos do art. 6º, § 1º, inciso III, e § 2º da Resolução CONTRAN nº 970/2022, embora os guinchos destinados à remoção de veículos sejam considerados prestadores de serviço de utilidade pública, a instalação da lanterna especial de cor amarelo-âmbar depende obrigatoriamente de prévia autorização do órgão executivo de trânsito do Estado ou do Distrito Federal onde o veículo estiver registrado (art. 98 do CTB).",
     "id": "f5ed2778-f968-49e2-a909-6531eff28151",
     "prova": "inédita"
   },
@@ -4448,8 +4448,8 @@
       "LEGISLAÇÃO DE TRÂNSITO - Habilitação"
     ],
     "pergunta": "O resultado positivo no exame toxicológico exigido para obtenção ou renovação da CNH nas categorias C, D e E acarreta ao condutor a penalidade de suspensão do direito de dirigir pelo período de três meses.",
-    "gabarito": "CERTO",
-    "comentario": "Conforme o Art. 148-A, § 5º, II, do CTB, o resultado positivo no exame toxicológico acarreta a suspensão do direito de dirigir pelo período de 3 meses, ficando a liberação condicionada a novo exame negativo.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos do art. 148-A, § 5º, inciso II, do CTB e do art. 16 da Resolução CONTRAN nº 923/2022 (com redação dada pela Resolução CONTRAN nº 1.009/2024), a penalidade de suspensão do direito de dirigir pelo período de 3 meses incide sobre o resultado positivo no exame toxicológico periódico previsto no § 2º do art. 148-A do CTB (art. 10-A da Resolução nº 923/2022). No exame exigido para obtenção ou renovação da CNH (art. 148-A, caput), o resultado positivo impede a obtenção ou renovação do documento de habilitação, e conduzir veículo nessa condição configura a infração do art. 165-C do CTB (incluído pela Lei nº 14.599/2023), punida com multa (5x), ocorrendo a suspensão do direito de dirigir apenas em caso de reincidência no período de até 12 meses.",
     "id": "3c77d9bf-054b-466d-bb1c-e21479542728",
     "prova": "inédita"
   },
@@ -4540,7 +4540,7 @@
     ],
     "pergunta": "A fiscalização da PRF em um caminhão de carga constatou que a plaqueta de identificação de pesos e capacidades encontrava-se totalmente raspada e ilegível. Nessa situação, a conduta caracteriza infração de trânsito por transitar em desacordo com as especificações regulamentares de identificação de peso.",
     "gabarito": "CERTO",
-    "comentario": "O Art. 117 do CTB torna obrigatória a inscrição legível de tara, lotação, PBT/PBTC e CMT em local visível. A iliberação ou rasura da inscrição constitui infração administrativa sujeita a autuação e retenção do veículo para regularização.",
+    "comentario": "O art. 117 do CTB e a Resolução CONTRAN nº 882/2021 (art. 47) tornam obrigatória a inscrição legível da tara, da lotação, do PBT/PBTC e da CMT em local visível do veículo de carga. A ilegibilidade ou falta da inscrição configura a infração grave prevista no art. 237 do CTB, sujeita a multa e retenção do veículo para regularização.",
     "id": "b28ec3fb-ecb7-4643-865d-9b9258b792e2",
     "prova": "inédita"
   },
@@ -11385,7 +11385,7 @@
     ],
     "pergunta": "Durante uma fiscalização de rotina em rodovia federal, um policial rodoviário federal aborda um condutor que apresenta odor etílico e dificuldade na fala. O condutor recusa-se a soprar o etilômetro. Diante da ausência de resultado numérico do bafômetro, o agente fica impedido de lavrar o auto de infração de natureza administrativa por alcoolemia.",
     "gabarito": "ERRADO",
-    "comentario": "A recusa do condutor em se submeter ao teste de etilômetro configura infração administrativa autônoma prevista no art. 165-A do CTB (referenciada pela Resolução CONTRAN n. 432/2013), independentemente da ausência de quantificação por aparelho técnico ou da presença de sinais visíveis de embriaguez.",
+    "comentario": "O agente não fica impedido de autuar administrativamente. Nos termos do art. 277, §§ 2º e 3º, do CTB e da Resolução CONTRAN nº 1.031/2026 (que revogou a Resolução nº 432/2013), a alcoolemia pode ser constatada mediante conjunto de sinais de alteração da capacidade psicomotora (como odor etílico e dificuldade na fala — ao menos dois sinais), ensejando a autuação pelo art. 165 do CTB mesmo sem teste de etilômetro; ademais, não havendo tais sinais em número mínimo, a própria recusa ao procedimento regularmente oferecido configura a infração autônoma do art. 165-A do CTB (vedada a dupla autuação simultânea pelos arts. 165 e 165-A na mesma abordagem).",
     "id": "efb7bef2-6d31-440a-93e2-86a880d03beb",
     "prova": "inédita"
   },
@@ -11398,7 +11398,7 @@
     ],
     "pergunta": "Para fins de autuação administrativa decorrente do teste de etilômetro na fiscalização de trânsito, o agente da autoridade de trânsito deve utilizar o valor bruto aferido no visor do aparelho (medição bruta), visto que os descontos técnicos são aplicados exclusivamente na esfera judicial.",
     "gabarito": "ERRADO",
-    "comentario": "Conforme a Resolução CONTRAN n. 432/2013, antes da autuação, deve ser descontado do resultado da medição o Erro Máximo Admissível previsto no Anexo I da norma, utilizando-se o Valor Considerado (VC). Jamais se autua com base na medição bruta.",
+    "comentario": "Nos termos do art. 5º, § 1º, e do art. 8º, inciso I e § 2º, da Resolução CONTRAN nº 1.031/2026 (que revogou a Resolução nº 432/2013), do resultado da medição realizada pelo etilômetro deve ser descontada a margem de tolerância correspondente ao Erro Máximo Admissível, conforme a Tabela de Valores Referenciais para Etilômetro constante no Anexo I da norma, utilizando-se para fins de autuação administrativa o Valor Considerado (VC), e nunca a medição bruta.",
     "id": "5bb19710-189f-4f92-a3c2-296d164b1981",
     "prova": "inédita"
   },
@@ -11461,9 +11461,9 @@
     "topicos_edital": [
       "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas"
     ],
-    "pergunta": "Para o condutor que exerce atividade remunerada (EAR) em seu veículo, a penalidade de suspensão do direito de dirigir por acúmulo de pontos será imposta sempre que ele atingir o limite de trinta pontos no período de doze meses, independentemente da gravidade das infrações cometidas.",
+    "pergunta": "Para o condutor que exerce atividade remunerada (EAR) em seu veículo, a penalidade de suspensão do direito de dirigir por acúmulo de pontos será imposta sempre que ele atingir o limite de quarenta pontos no período de doze meses, independentemente da gravidade das infrações cometidas.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva reproduz exatamente a regra do art. 261, § 5º, do CTB. O motorista que exerce atividade remunerada possui tratamento diferenciado: o limite para suspensão por pontos é fixado em 30 pontos, independentemente de ter cometido infrações gravíssimas, graves, médias ou leves.",
+    "comentario": "Assertiva correta. Conforme o art. 261, § 5º, combinado com o art. 261, inciso I, alínea 'c', do CTB (redação dada pela Lei nº 14.071/2020), para o condutor que exerce atividade remunerada ao veículo (EAR), a penalidade de suspensão do direito de dirigir por acúmulo de pontos será imposta quando ele atingir o limite de 40 (quarenta) pontos no período de 12 meses, independentemente da natureza ou gravidade das infrações cometidas. Ressalte-se que o patamar de 30 (trinta) pontos em 12 meses constitui apenas o limite a partir do qual lhe é facultado participar de curso preventivo de reciclagem.",
     "id": "5cdac677-3063-41ec-a319-0e73b154d4f9",
     "prova": "inédita"
   },
@@ -11489,7 +11489,7 @@
     ],
     "pergunta": "A imposição da penalidade de suspensão do direito de dirigir acarreta a manutenção dos pontos acumulados no prontuário do condutor para fins de contagem nos ciclos subsequentes, garantindo a continuidade do histórico do infrator.",
     "gabarito": "ERRADO",
-    "comentario": "A assertiva erra ao afirmar que os pontos são mantidos. Conforme expressamente estabelece o art. 261, § 10, do CTB, a imposição da penalidade de suspensão do direito de dirigir elimina a quantidade de pontos computados para fins de contagem subsequente, zerando o prontuário do condutor para aquele ciclo.",
+    "comentario": "A assertiva erra ao afirmar que os pontos são mantidos para contagem subsequente. Conforme estabelece expressamente o art. 261, § 3º, do CTB (redação dada pela Lei nº 14.071/2020), a imposição da penalidade de suspensão do direito de dirigir elimina a quantidade de pontos computados, prevista no inciso I do caput ou no § 5º do mesmo artigo, para fins de contagem subsequente.",
     "id": "7ad09fb1-2bd0-434a-a2b6-4c6ae1c92589",
     "prova": "inédita"
   },
@@ -11591,9 +11591,9 @@
     "topicos_edital": [
       "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas"
     ],
-    "pergunta": "Para o condutor que exerce atividade remunerada (EAR) em seu veículo, a penalidade de suspensão do direito de dirigir por acumulação de pontos será imposta sempre que o motorista atingir o limite de 30 pontos no período de 12 meses, independentemente da gravidade das infrações cometidas.",
+    "pergunta": "Para o condutor que exerce atividade remunerada (EAR) em seu veículo, a penalidade de suspensão do direito de dirigir por acumulação de pontos será imposta sempre que o motorista atingir o limite de 40 pontos no período de 12 meses, independentemente da gravidade das infrações cometidas.",
     "gabarito": "CERTO",
-    "comentario": "Conforme a regra específica do art. 261, § 5º, do CTB, o condutor que exerce atividade remunerada e possui tal informação registrada em sua CNH desfruta da prerrogativa de ter o teto de pontos unificado em 30 pontos, independentemente de ter cometido infrações médias, graves ou gravíssimas, afastando a regra escalonada geral de 20 ou 40 pontos.",
+    "comentario": "Assertiva correta. Nos termos do art. 261, § 5º, combinado com o art. 261, inciso I, alínea 'c', do CTB (redação dada pela Lei nº 14.071/2020), o condutor que exerce atividade remunerada ao veículo (EAR) terá o direito de dirigir suspenso por pontos ao atingir o limite de 40 pontos no período de 12 meses, independentemente da natureza das infrações cometidas (leves, médias, graves ou gravíssimas). Ao atingir 30 pontos em 12 meses, é apenas facultada a participação em curso preventivo de reciclagem.",
     "id": "1d6c6763-59f1-48fb-9772-923ddd51fbe2",
     "prova": "inédita"
   },
@@ -11606,7 +11606,7 @@
     ],
     "pergunta": "Caso o órgão executivo de trânsito competente deixe de expedir a notificação da autuação no prazo máximo de sessenta dias contados da data da infração, o auto de infração será julgado insubsistente e arquivado.",
     "gabarito": "ERRADO",
-    "comentario": "O erro da assertiva está no prazo. De acordo com o art. 281, parágrafo único, inciso II, do CTB, o prazo limite para a expedição da notificação da autuação é de 30 (trinta) dias, e não sessenta dias. Esgotado esse prazo sem a devida expedição, o auto de infração é arquivado.",
+    "comentario": "O erro da assertiva está no prazo. De acordo com o art. 281, § 1º, inciso II, do CTB (renumerado do antigo parágrafo único pela Lei nº 14.304/2022), o prazo máximo para expedição da notificação da autuação é de 30 (trinta) dias contados da data da infração, e não sessenta dias. Não expedida a notificação nesse prazo, o auto de infração será arquivado e seu registro julgado insubsistente.",
     "id": "1310fa2c-d106-4681-85f3-9688776eefd8",
     "prova": "inédita"
   },
@@ -11697,7 +11697,7 @@
     ],
     "pergunta": "O motorista profissional de veículo destinado ao transporte rodoviário de cargas com PBT superior a 4.536 kg pode conduzir o veículo ininterruptamente por até seis horas antes de realizar o intervalo obrigatório de trinta minutos de descanso.",
     "gabarito": "ERRADO",
-    "comentario": "De acordo com os limites objetivos fixados pela Resolução CONTRAN n. 525/2015, é vedado ao motorista profissional de transporte de cargas dirigir por mais de 5 horas e meia ininterruptas, devendo ser observado o intervalo de descanso de no mínimo 30 minutos a cada período máximo de 6 horas de condução acumulada. O limite máximo de direção ininterrupta para cargas é de 5 horas e meia, tornando o enunciado incorreto ao estipular seis horas contínuas.",
+    "comentario": "Nos termos do art. 67-C, caput e § 1º, do CTB e dos arts. 1º e 3º, incisos I e II, da Resolução CONTRAN nº 926/2022, é vedado ao motorista profissional dirigir por mais de 5 horas e meia ininterruptas veículo de transporte rodoviário de cargas (fiscalizado, nos termos da referida resolução, para PBT superior a 4.536 kg), devendo ser observados 30 minutos para descanso dentro de cada 6 horas na condução, facultado o fracionamento do descanso e do tempo de direção desde que não ultrapassadas 5 horas e meia contínuas ao volante.",
     "id": "e7c5b50c-2b59-46c5-8b21-b17e65f8dc92",
     "prova": "inédita"
   },
@@ -11710,7 +11710,7 @@
     ],
     "pergunta": "A aplicação subsidiária da Lei nº 9.099/1995 aos crimes de trânsito de menor potencial ofensivo afasta-se de forma expressa caso o condutor esteja sob a influência de álcool ou substância psicoativa que determine dependência, ainda que o resultado seja apenas uma lesão corporal culposa simples.",
     "gabarito": "ERRADO",
-    "comentario": "Conforme o art. 291, § 1º, inciso I, do CTB, a vedação à aplicação dos institutos da Lei nº 9.099/1995 (como transação penal e composição civil) nas lesões corporais culposas incide especificamente quando o agente estiver sob a influência de álcool ou substância psicoativa, em concurso com a infração de lesão corporal qualificada ou nas hipóteses legais. A assertiva torna-se incorreta ao generalizar a exclusão desconsiderando a tipificação exata do parágrafo, embora a embriaguez qualifique o delito. (Nota técnica: o § 1º do art. 291 veda a aplicação dos arts. 74, 76 e 88 da Lei 9.099/95 à lesão corporal culposa se o agente estiver sob influência de álcool).",
+    "comentario": "A assertiva é incorreta por dois motivos. Primeiro, o art. 291, § 1º, inciso I, do CTB restringe-se à vedação específica dos arts. 74, 76 e 88 da Lei nº 9.099/1995 nos crimes de lesão corporal culposa, não afastando genericamente a Lei nº 9.099/1995 de todos os demais crimes de trânsito de menor potencial ofensivo (como os arts. 309, 310 ou 311) pelo simples fato da influência alcoólica. Segundo, com a inclusão do § 2º no art. 303 do CTB pela Lei nº 13.546/2017, a lesão corporal culposa na direção de veículo automotor praticada sob influência de álcool ou outra substância psicoativa que determine dependência passou a constituir modalidade qualificada (pena de reclusão de 2 a 5 anos), deixando de ser 'lesão corporal culposa simples' e não configurando infração de menor potencial ofensivo.",
     "id": "f5fad2a3-9c8d-488f-93f4-ae805d10dfc7",
     "prova": "inédita"
   },
@@ -11864,9 +11864,9 @@
     "topicos_edital": [
       "LEGISLAÇÃO DE TRÂNSITO - Crimes de Trânsito"
     ],
-    "pergunta": "O condutor devidamente habilitado que is flagrado conduzindo veículo automotor com a Carteira Nacional de Habilitação vencida há mais de trinta dias comete o crime de direção sem habilitação tipificado no art. 309 do Código de Trânsito Brasileiro.",
+    "pergunta": "O condutor devidamente habilitado que é flagrado conduzindo veículo automotor com a Carteira Nacional de Habilitação vencida há mais de trinta dias comete o crime de direção sem habilitação tipificado no art. 309 do Código de Trânsito Brasileiro.",
     "gabarito": "ERRADO",
-    "comentario": "O STJ possui entendimento consolidado de que o condutor que possui CNH mas está com o documento vencido não pratica o crime do art. 309 do CTB. A situação configura infração administrativa de trânsito, pois o tipo penal exige que o agente sequer possua habilitação ou permissão (ou esteja com o direito cassado).",
+    "comentario": "O STJ possui entendimento consolidado no sentido de que o condutor devidamente habilitado que dirige com a CNH vencida há mais de trinta dias não pratica o crime do art. 309 do CTB, mas sim a infração administrativa gravíssima prevista no art. 162, inciso V, do CTB. O tipo penal do art. 309 exige que o agente dirija sem possuir Permissão para Dirigir ou CNH, ou com o direito de dirigir cassado, gerando efetivo perigo de dano.",
     "id": "fe15451f-2175-4e38-b928-595bc3a6555d",
     "prova": "inédita"
   },
@@ -11970,7 +11970,7 @@
     ],
     "pergunta": "A circulação de veículo novo nacional antes do registro e do licenciamento é autorizada de forma excepcional, sendo admitido o prazo de até trinta dias consecutivos para tal finalidade, independentemente da região da Federação em que o veículo circule.",
     "gabarito": "ERRADO",
-    "comentario": "O prazo ordinário de circulação para veículos novos antes do registro é de 15 dias consecutivos, contados da data de saída do documento fiscal. A extensão para até 30 dias consecutivos é uma prerrogativa restrita aos veículos emplacados ou em trânsito nos estados integrantes da Região Norte, conforme disciplina expressa da Resolução CONTRAN n. 911/2022.",
+    "comentario": "Nos termos do art. 4º, § 1º, da Resolução CONTRAN nº 911/2022, o trânsito de veículo novo antes do registro e do licenciamento é autorizado somente da origem ao órgão de trânsito do município de destino onde será registrado, pelo prazo de 15 dias consecutivos, estendendo-se para 30 dias consecutivos apenas no caso dos Estados da Região Norte do País.",
     "id": "b26979fe-2a3f-4e2e-a465-437f43cabadb",
     "prova": "inédita"
   },
@@ -12035,7 +12035,7 @@
     ],
     "pergunta": "Julgue o item a seguir, no estilo CEBRASPE (Certo ou Errado): Durante uma fiscalização de trânsito em rodovia federal, a equipe da PRF aborda um condutor que apresenta odor etílico e forte rubor facial. Convidado a realizar o teste do etilômetro, o motorista recusa-se expressamente a soprar o aparelho. Diante da ausência do resultado numérico do etilômetro e da recusa, o agente de trânsito fica legalmente impedido de lavrar o Auto de Infração de Trânsito por embriaguez ao volante, devendo apenas liberar o condutor.",
     "gabarito": "ERRADO",
-    "comentario": "A recusa do condutor em se submeter ao teste de etilômetro não impede a autuação administrativa. Conforme o arcabouço normativo regulamentador da fiscalização de alcoolemia, a recusa aos testes gera diretamente a infração administrativa correspondente ao art. 165-A do CTB, de forma autônoma, sem prejuízo da tipificação penal caso sejam constatados sinais visíveis de alteração da capacidade psicomotora.",
+    "comentario": "A recusa do condutor em se submeter ao teste do etilômetro não impede a autuação administrativa. Nos termos do art. 277, §§ 2º e 3º, do CTB e da Resolução CONTRAN nº 1.031/2026 (arts. 7º e 8º), havendo conjunto de sinais que indiquem alteração da capacidade psicomotora (ao menos dois sinais, como odor etílico e rubor facial constatados em termo próprio), o agente deverá autuar o condutor pelo art. 165 do CTB; caso não se configure esse conjunto mínimo de sinais, a própria recusa ao procedimento regularmente ofertado enseja a autuação autônoma pelo art. 165-A do CTB — sem prejuízo da tipificação penal do art. 306 do CTB se comprovada a alteração da capacidade psicomotora.",
     "id": "e3d3e3b9-f081-4411-9a2b-6384deeab758",
     "prova": "inédita"
   },
@@ -12229,8 +12229,8 @@
       "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas"
     ],
     "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: O condutor que exerce atividade remunerada com o veículo (EAR) terá o direito de dirigir suspenso sempre que atingir, no período de 12 meses, o limite de trinta pontos, independentemente da natureza das infrações cometidas.",
-    "gabarito": "CERTO",
-    "comentario": "Conforme o art. 261, § 5º, do CTB, no caso do condutor que exerce atividade remunerada (EAR) com o veículo, a penalidade de suspensão do direito de dirigir será imposta quando o infrator atingir o limite de 30 pontos, independentemente da natureza das infrações cometidas (se leves, médias, graves ou gravíssimas), sendo-lhe facultado participar de curso preventivo de reciclagem ao atingir tal patamar. Item correto.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 261, § 5º, combinado com o art. 261, inciso I, alínea 'c', do CTB (redação dada pela Lei nº 14.071/2020), no caso do condutor que exerce atividade remunerada ao veículo (EAR), a penalidade de suspensão do direito de dirigir será imposta quando o infrator atingir o limite de 40 pontos no período de 12 meses, independentemente da natureza das infrações cometidas. O atingimento de 30 pontos no período de 12 meses apenas faculta ao condutor a realização de curso preventivo de reciclagem.",
     "id": "6d2adbaa-696c-4a7e-87fc-f8887aee9a7e",
     "prova": "inédita"
   },
@@ -12243,7 +12243,7 @@
     ],
     "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: Os veículos licenciados no exterior poderão sair do território nacional independentemente da quitação de multas de trânsito cometidas durante a circulação no país, ficando a cobrança restrita aos órgãos judiciais competentes em fase de execução fiscal.",
     "gabarito": "ERRADO",
-    "comentario": "De acordo com o art. 118 do CTB, os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou depósito, judicial ou administrativo, dos valores correspondentes às infrações de trânsito cometidas e ao ressarcimento de danos causados ao patrimônio público ou de particulares. Item errado.",
+    "comentario": "De acordo com o art. 119, § 1º, do CTB, os veículos licenciados no exterior não poderão sair do território nacional sem o prévio pagamento ou o depósito, judicial ou administrativo, dos valores correspondentes às infrações de trânsito cometidas e ao ressarcimento de danos que tiverem causado ao patrimônio público ou de particulares, independentemente da fase do processo administrativo ou judicial envolvendo a questão. Item errado.",
     "id": "c8211df0-77e4-4711-b289-6f57692418f5",
     "prova": "inédita"
   },
@@ -12280,9 +12280,9 @@
     "topicos_edital": [
       "LEGISLAÇÃO DE TRÂNSITO - Habilitação"
     ],
-    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: O exame toxicológico periódico é exigido para os condutores das categorias C, D e E, devendo apresentar janela de detecção mínima de noventa dias para a constatação do consumo de substâncias psicoativas que comprometam a capacidade de direção.",
+    "pergunta": "Julgue o item a seguir, com base no Código de Trânsito Brasileiro: O exame toxicológico periódico é exigido para os condutores das categorias C, D e E com idade inferior a setenta anos, devendo apresentar janela de detecção mínima de noventa dias para a constatação do consumo de substâncias psicoativas que comprometam a capacidade de direção.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva reproduz fielmente a literalidade do art. 148-A do CTB, que impõe aos condutores das categorias C, D e E a obrigação de comprovar resultado negativo em exame toxicológico (para obtenção e renovação da CNH), o qual deve aferir o consumo de substâncias psicoativas com janela de detecção mínima de 90 (noventa) dias. Item correto.",
+    "comentario": "Nos termos do art. 148-A, §§ 1º e 2º, do CTB e dos arts. 10-A e 10-B da Resolução CONTRAN nº 923/2022 (alterada pela Resolução CONTRAN nº 1.009/2024), os condutores das categorias C, D e E com idade inferior a 70 anos devem submeter-se ao exame toxicológico periódico a cada período de 2 anos e 6 meses, contado da obtenção ou renovação da CNH, com janela de detecção mínima de 90 dias para aferição do consumo de substâncias psicoativas que comprometam a capacidade de direção.",
     "id": "13629cb1-94f8-4eff-b42d-528fbfb7362c",
     "prova": "inédita"
   },
