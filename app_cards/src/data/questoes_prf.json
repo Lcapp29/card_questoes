@@ -71,9 +71,9 @@
     "topicos_edital": [
       "DIREITO PENAL - Princípios e Aplicação da lei penal (tempo e espaço)"
     ],
-    "pergunta": "De acordo com a jurisprudência sumulada do Superior Tribunal de Justiça, o princípio da insignificância é inaplicável aos crimes e contravenções penais praticados no âmbito de violência doméstica e familiar contra a mulher.",
+    "pergunta": "De acordo com a jurisprudência sumulada do Superior Tribunal de Justiça, o princípio da insignificância é inaplicável aos crimes e contravenções penais praticados contra a mulher no âmbito das relações domésticas.",
     "gabarito": "CERTO",
-    "comentario": "A Súmula 589 do STJ dispõe expressamente que 'É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados com violência ou grave ameaça contra a mulher no âmbito das relações domésticas e familiares'.",
+    "comentario": "A Súmula 589 do STJ dispõe expressamente que 'É inaplicável o princípio da insignificância nos crimes ou contravenções penais praticados contra a mulher no âmbito das relações domésticas'. Diferentemente da Súmula 588 do STJ (que trata da vedação à substituição de pena nos delitos com violência ou grave ameaça), a Súmula 589 alcança infrações penais contra a mulher no âmbito doméstico independentemente do emprego de violência ou grave ameaça.",
     "id": "ba70290d-f15c-4f7d-9f7c-91595856fe8d",
     "prova": "inédita"
   },
@@ -97,9 +97,9 @@
     "topicos_edital": [
       "DIREITO PENAL - Princípios e Aplicação da lei penal (tempo e espaço)"
     ],
-    "pergunta": "Considere que um indivíduo tenha praticado o crime de descaminho, eludindo o pagamento de tributo federal no valor total de R$ 15.000,00. Nessa situação, segundo o entendimento consolidado dos Tribunais Superiores, é cabível a aplicação do princípio da insignificância para afastar a tipicidade material da conduta.",
+    "pergunta": "Considere que um indivíduo primário e sem histórico de reiteração delitiva tenha praticado o crime de descaminho, iludindo o pagamento de tributo federal no valor total de R$ 15.000,00. Nessa situação, segundo o entendimento consolidado dos Tribunais Superiores, é cabível a aplicação do princípio da insignificância para afastar a tipicidade material da conduta.",
     "gabarito": "CERTO",
-    "comentario": "O STF e o STJ admitem a aplicação do princípio da insignificância ao crime de descaminho (Art. 334 do CP) quando o montante do tributo iludido não ultrapassar o patamar de R$ 20.000,00, limite estabelecido para as execuções fiscais federais.",
+    "comentario": "Embora a Súmula 599 do STJ estabeleça que o princípio da insignificância é inaplicável aos crimes contra a Administração Pública, o STF e o STJ (Tema 157) excepcionam o crime de descaminho (Art. 334 do CP) quando o montante dos tributos iludidos não ultrapassar o limite de R$ 20.000,00, ressalvada a reiteração ou habitualidade delitiva, que impede o benefício independentemente do valor (Tema 1218 do STJ).",
     "id": "6e8f5e1c-a885-4ef7-93f9-c0821351cdaa",
     "prova": "inédita"
   },
@@ -5645,9 +5645,9 @@
     "topicos_edital": [
       "DIREITO PENAL - Crimes contra o patrimônio"
     ],
-    "pergunta": "Um filho que subtrai sem violência ou grave ameaça a quantia de R$ 5.000,00 da carteira de seu pai, de 52 anos de idade, estará isento de pena em razão do reconhecimento de escusa absolutória legalmente prevista no Código Penal.",
-    "gabarito": "CERTO",
-    "comentario": "Incide a Escusa Absolutória / Imunidade Absoluta do Art. 181, II, do Código Penal (crime patrimonial não violento praticado em prejuízo de ascendente). Como o furto foi praticado sem violência/grave ameaça e o pai possui menos de 60 anos, afasta-se a vedação do Art. 183 e o filho fica isento de pena.",
+    "pergunta": "Um filho que subtrai, na data atual, sem violência ou grave ameaça, a quantia de R$ 5.000,00 da carteira de seu pai, de 52 anos de idade, estará isento de pena em razão de escusa absolutória prevista no Código Penal.",
+    "gabarito": "ERRADO",
+    "comentario": "No julgamento das ADPFs 1.185 e 1.241 (Plenário, 18/11/2026, Informativo STF nº 1239), o Supremo Tribunal Federal declarou, por unanimidade, não recepcionados pela Constituição Federal de 1988 os arts. 181 e 182 do Código Penal, independentemente do gênero da vítima, com efeitos prospectivos (ex nunc) a partir de 18/11/2026. Assim, não mais subsiste isenção de pena nem exigência de representação para crimes patrimoniais praticados contra ascendente, descendente, cônjuge ou demais parentes.",
     "id": "9bb0f1a1-c35d-43fa-a82c-3f42895fa265",
     "prova": "inédita"
   },
@@ -5751,9 +5751,9 @@
     "topicos_edital": [
       "DIREITO PENAL - Crimes contra a incolumidade e fé pública"
     ],
-    "pergunta": "Durante uma fiscalização na BR-101, policiais rodoviários federais abordaram um ônibus intermunicipal e apreenderam uma grande quantidade de comprimidos de origem estrangeira sem registro na ANVISA, de reduzida nocividade à saúde. Nessa situação, conforme entendimento do STF (Tema 1161), a pena de 10 a 15 anos de reclusão prevista no Art. 273 do Código Penal é inconstitucional por violar o princípio da proporcionalidade.",
+    "pergunta": "Durante uma fiscalização na BR-101, policiais rodoviários federais abordaram um ônibus intermunicipal e apreenderam medicamentos de origem estrangeira sem registro no órgão de vigilância sanitária competente (ANVISA). Nessa situação, conforme entendimento do STF no Tema 1003 da Repercussão Geral, a pena de 10 a 15 anos de reclusão prevista no Art. 273, § 1º-B, I, do Código Penal é inconstitucional por violar o princípio da proporcionalidade.",
     "gabarito": "CERTO",
-    "comentario": "No julgamento do RE 688.006 (Tema 1161 da Repercussão Geral), o STF declarou a inconstitucionalidade do preceito secundário do Art. 273, § 1º-B, I, do CP (pena de 10 a 15 anos) nos casos de importação/venda de medicamentos não registrados de baixa nocividade, haja vista a manifesta desproporcionalidade da sanção.",
+    "comentario": "No julgamento do RE 979.962/RS (Tema 1003 da Repercussão Geral), o STF declarou a inconstitucionalidade do preceito secundário do Art. 273, § 1º-B, I, do CP (pena de reclusão de 10 a 15 anos, e multa, inserida pela Lei nº 9.677/1998) para as condutas relativas a produto sem registro no órgão de vigilância sanitária competente, por violação ao princípio da proporcionalidade, repristinando a pena originária do Código Penal de reclusão, de 1 a 3 anos, e multa.",
     "id": "085c5ea0-9a4e-4ff4-b316-91e5d046698e",
     "prova": "inédita"
   },
@@ -5920,9 +5920,9 @@
     "topicos_edital": [
       "DIREITO PENAL - Crimes contra a Administração Pública"
     ],
-    "pergunta": "Um caminhoneiro que for interceptado pela PRF na rodovia transportando grande quantidade de eletrônicos importados sem o recolhimento dos tributos devidos, cujo valor iludido seja de R$ 15.000,00, poderá ter reconhecida a atipicidade material de sua conduta perante o crime de descaminho por aplicação do princípio da insignificância.",
+    "pergunta": "Um caminhoneiro primário e sem histórico de reiteração delitiva que for interceptado pela PRF na rodovia transportando mercadorias estrangeiras lícitas sem o recolhimento dos tributos devidos, cujo valor iludido seja de R$ 15.000,00, poderá ter reconhecida a atipicidade material de sua conduta perante o crime de descaminho por aplicação do princípio da insignificância.",
     "gabarito": "CERTO",
-    "comentario": "No crime de Descaminho (Art. 334 do CP), o STF e o STJ aplicam o princípio da insignificância se o montante dos tributos elididos não ultrapassar o valor de R$ 20.000,00. Como o montante foi de R$ 15.000,00, a conduta é materialmente atípica.",
+    "comentario": "O crime de descaminho (Art. 334 do CP) constitui exceção à Súmula 599 do STJ: o STF e o STJ (Tema 157) aplicam o princípio da insignificância quando o valor dos tributos iludidos não ultrapassa R$ 20.000,00. Ressalta-se que, nos termos do Tema 1218 do STJ, a reiteração ou habitualidade delitiva impede o reconhecimento da insignificância independentemente do valor do tributo, óbice ausente na hipótese narrada.",
     "id": "062629cd-92c7-4560-84ee-b8e83dd6498b",
     "prova": "inédita"
   },
@@ -6892,7 +6892,7 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Controle e Responsabilidade civil do Estado"
     ],
-    "pergunta": "Caso um policial rodoviário, em seu dia de folga e fora do desempenho de suas atribuições funcionais, utilize a arma pertencente à corporação para atingir desafeto pessoal, restará configurada a responsabilidade civil objetiva do Estado pelo mero emprego de armamento oficial.",
+    "pergunta": "Caso um policial rodoviário, em seu dia de folga e fora do desempenho de suas atribuições funcionais, utilize a arma pertencente à corporação para atingir desafeto pessoal, estará configurada a responsabilidade civil objetiva do Estado pelo mero emprego de armamento oficial.",
     "gabarito": "ERRADO",
     "comentario": "Conforme decidiu o STF no RE 363.423/SP, não há responsabilidade objetiva do Estado quando o agente público pratica crime fora do desempenho de seu cargo, função ou emprego, motivado por razões pessoais — ainda que utilize arma da corporação em período de folga.",
     "id": "bfdae459-5517-4086-ac5e-7559a8124c23",
