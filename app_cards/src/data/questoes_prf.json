@@ -1412,9 +1412,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Organização administrativa"
     ],
-    "pergunta": "As entidades integrantes da administração indireta, por estarem sujeitas ao poder hierárquico, subordinam-se estritamente às ordens e diretrizes emanadas pelo ministério supervisora em cuja área de atuação estiverem enquadradas.",
+    "pergunta": "As entidades integrantes da administração indireta, por estarem sujeitas ao poder hierárquico, subordinam-se estritamente às ordens e diretrizes emanadas pelo ministério supervisor em cuja área de atuação estiverem enquadradas.",
     "gabarito": "ERRADO",
-    "comentario": "Entre a Administração Direta e as entidades da Administração Indireta NÃO existe poder hierárquico nem subordinação. Existe apenas vinculação, supervisão ministerial ou tutela administrativa para controle finalístico.",
+    "comentario": "Entre a Administração Direta e as entidades da Administração Indireta não existe poder hierárquico nem subordinação (que ocorrem apenas dentro da mesma pessoa jurídica). Entre elas existe apenas vinculação, supervisão ministerial ou tutela administrativa para controle finalístico (arts. 19 e 26 do Decreto-Lei nº 200/1967).",
     "id": "64be4c1d-dbd1-4b02-bb93-ec20f07db9a0",
     "prova": "inédita"
   },
@@ -1453,7 +1453,7 @@
     ],
     "pergunta": "Cabe à lei complementar autorizar a instituição das fundações públicas, bem como criar diretamente as autarquias e empresas públicas federais.",
     "gabarito": "ERRADO",
-    "comentario": "Incorreto por dois motivos: 1) A instituição de fundação é autorizada por lei ordinária específica (a lei complementar apenas define sua área de atuação); 2) As empresas públicas não são criadas por lei, mas sim autorizadas por lei.",
+    "comentario": "Incorreto nos termos do art. 37, XIX, da CF/88 e da ADI 2.794/STF: (1) a lei complementar destina-se exclusivamente a definir as áreas de atuação das fundações públicas; quanto à criação, as fundações públicas de direito público (fundações autárquicas) são criadas diretamente por lei ordinária específica, enquanto as fundações públicas de direito privado têm sua instituição autorizada por lei ordinária específica; (2) apenas as autarquias são criadas diretamente por lei específica, ao passo que as empresas públicas e sociedades de economia mista têm sua criação autorizada por lei específica.",
     "id": "ed413788-c719-4f40-ab88-40a5c224c84a",
     "prova": "inédita"
   },
@@ -1635,7 +1635,7 @@
     ],
     "pergunta": "O único atributo do ato administrativo que se encontra presente na totalidade dos atos praticados pela Administração Pública é a presunção de legitimidade.",
     "gabarito": "CERTO",
-    "comentario": "O material eletrônico destaca expressamente que, entre todos os atributos do ato administrativo, apenas a presunção de legitimidade está presente em todos os atos. Os demais (autoexecutoriedade, imperatividade e tipicidade) podem ou não se fazer presentes a depender da espécie de ato praticado.",
+    "comentario": "Segundo a doutrina administrativa majoritária, entre os atributos do ato administrativo (presunção de legitimidade/veracidade, autoexecutoriedade, imperatividade e tipicidade), apenas a presunção de legitimidade (relativa — juris tantum) encontra-se presente em 100% dos atos administrativos. A imperatividade está ausente nos atos enunciativos e negociais, a autoexecutoriedade depende de previsão legal ou urgência (não alcançando, por exemplo, a cobrança pecuniária de multas) e a tipicidade restringe-se aos atos unilaterais.",
     "id": "109954f9-5369-4a78-beaf-0f5fe0edecd2",
     "prova": "inédita"
   },
@@ -1704,7 +1704,7 @@
     ],
     "pergunta": "A tipicidade, atributo dos atos administrativos defendido pela doutrina, constitui garantia individual do cidadão que veda à Administração a prática de atos unilaterais dotados de coercibilidade sem prévia e estrita previsão em lei.",
     "gabarito": "CERTO",
-    "comentario": "De acordo com a doutrina de Maria Sylvia Zanella Di Pietro presente no material, a tipicidade exige que o ato corresponda a uma figura previamente delineada em lei, impedindo a prática de atos coercitivos inominados ou puramente arbitrários.",
+    "comentario": "Correto. De acordo com a doutrina de Maria Sylvia Zanella Di Pietro, a tipicidade é corolário do princípio da legalidade (art. 37, caput, CF/88) e exige que o ato administrativo unilateral corresponda a uma das figuras abstratas previamente delineadas em lei, funcionando como garantia do cidadão contra a prática de atos coercitivos inominados ou arbitrários.",
     "id": "c0a22605-bc59-4c33-bd0f-be765d763dbc",
     "prova": "inédita"
   },
@@ -3140,9 +3140,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Controle e Responsabilidade civil do Estado"
     ],
-    "pergunta": "Determinado órgão público firmou contrato administrativo com uma empresa de reconhecida especialização no mercado, para a prestação de serviços de treinamento de pessoal de natureza singular aos seus servidores. Durante a execução do contrato, a empresa descumpriu uma das cláusulas contratuais. A administração pública, então, aplicou multa por inexecução parcial do acordado. Insatisfeita, a empresa impetrou mandado de segurança no Poder Judiciário em face do ato administrativo que aplicara a penalidade sem prévia oitiva. Nessa situação hipotética: A impetração de mandado de segurança configura controle judicial de mérito administrativo.",
+    "pergunta": "Determinado órgão público firmou contrato administrativo com empresa de notória especialização para a prestação de serviços técnicos especializados de treinamento e aperfeiçoamento de pessoal aos seus servidores. Durante a execução do contrato, a empresa descumpriu cláusula contratual e a administração pública aplicou multa por inexecução parcial sem prévia oitiva, razão pela qual a contratada impetrou mandado de segurança. Nesse contexto, a impetração de mandado de segurança configura controle judicial de mérito administrativo.",
     "gabarito": "ERRADO",
-    "comentario": "O mandado de segurança é via de controle jurisdicional da legalidade e legitimidade de atos de autoridade (art. 5º, LXIX, CF). É vedado ao Judiciário invadir o mérito administrativo (juízo de conveniência e oportunidade da Administração).",
+    "comentario": "O mandado de segurança é via de controle jurisdicional da legalidade e legitimidade de atos de autoridade diante de violação a direito líquido e certo (art. 5º, LXIX, CF/88 e Lei nº 12.016/2009), como ocorre na verificação da observância do contraditório e da ampla defesa na aplicação de sanção contratual (art. 157 da Lei nº 14.133/2021). É vedado ao Poder Judiciário invadir o mérito administrativo (juízo de conveniência e oportunidade).",
     "id": "0613d483-d31d-4d4c-9f37-cc27b0a11258",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3153,9 +3153,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Organização administrativa"
     ],
-    "pergunta": "Determinado órgão público firmou contrato administrativo com uma empresa de reconhecida especialização no mercado, para a prestação de serviços de treinamento de pessoal de natureza singular aos seus servidores. Durante a execução do contrato, a empresa descumpriu uma das cláusulas contratuais. A administração pública, então, aplicou multa por inexecução parcial do acordado. Insatisfeita, a empresa impetrou mandado de segurança no Poder Judiciário em face do ato administrativo que aplicara a penalidade sem prévia oitiva. Nessa situação hipotética: Órgão público é ente descentralizado da administração indireta que possui personalidade jurídica de direito público.",
+    "pergunta": "Órgão público é ente descentralizado da administração indireta que possui personalidade jurídica de direito público.",
     "gabarito": "ERRADO",
-    "comentario": "Órgão público resulta do processo de desconcentração interna de uma pessoa política ou administrativa; não possui personalidade jurídica própria nem integra a administração indireta de forma autônoma.",
+    "comentario": "Órgão público é centro de competências despersonalizado (sem personalidade jurídica própria), resultante da técnica de desconcentração administrativa interna de uma pessoa jurídica de direito público ou privado (Teoria do Órgão — art. 1º, § 2º, I, da Lei nº 9.784/1999). Não se confunde com entidade descentralizada da Administração Indireta (autarquias, fundações públicas, empresas públicas e sociedades de economia mista).",
     "id": "b9b0d3bf-8529-4ea7-adeb-4b83d8a93e2f",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3166,9 +3166,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Licitações e Contratos (Lei nº 14.133/2021)"
     ],
-    "pergunta": "Determinado órgão público firmou contrato administrativo com uma empresa de reconhecida especialização no mercado, para a prestação de serviços de treinamento de pessoal de natureza singular aos seus servidores. Durante a execução do contrato, a empresa descumpriu uma das cláusulas contratuais. A administração pública, então, aplicou multa por inexecução parcial do acordado. Insatisfeita, a empresa impetrou mandado de segurança no Poder Judiciário em face do ato administrativo que aplicara a penalidade sem prévia oitiva. Nessa situação hipotética: Essa situação caracteriza contratação direta por dispensa de licitação.",
+    "pergunta": "Determinado órgão público firmou contrato administrativo com empresa de notória especialização para a prestação de serviços técnicos especializados de treinamento e aperfeiçoamento de pessoal aos seus servidores. Nessa situação, a contratação direta caracteriza hipótese de dispensa de licitação.",
     "gabarito": "ERRADO",
-    "comentario": "A contratação de serviços técnicos especializados de natureza predominantemente intelectual com empresa de notória especialização configura caso de inexigibilidade de licitação (inviabilidade jurídica de competição), e não de dispensa.",
+    "comentario": "A contratação de serviços técnicos especializados de natureza predominantemente intelectual com profissionais ou empresas de notória especialização — incluindo treinamento e aperfeiçoamento de pessoal — configura hipótese de inexigibilidade de licitação (inviabilidade de competição), nos termos do art. 74, inciso III, alínea 'f', da Lei nº 14.133/2021, e não de dispensa de licitação. Ressalte-se que a Lei nº 14.133/2021 deixou de exigir expressamente o requisito da 'singularidade' previsto na revogada Lei nº 8.666/1993.",
     "id": "cde9e615-c81e-4176-b836-a001126b59ec",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3179,9 +3179,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Controle e Responsabilidade civil do Estado"
     ],
-    "pergunta": "Determinado órgão público firmou contrato administrativo com uma empresa de reconhecida especialização no mercado, para a prestação de serviços de treinamento de pessoal de natureza singular aos seus servidores. Durante a execução do contrato, a empresa descumpriu uma das cláusulas contratuais. A administração pública, então, aplicou multa por inexecução parcial do acordado. Insatisfeita, a empresa impetrou mandado de segurança no Poder Judiciário em face do ato administrativo que aplicara a penalidade sem prévia oitiva. Nessa situação hipotética: O ajuizamento da ação judicial para conter eventuais abusos praticados pela administração pública caracteriza a aplicação do princípio da sindicabilidade.",
+    "pergunta": "Determinado órgão público firmou contrato administrativo com empresa de notória especialização para a prestação de serviços técnicos especializados de treinamento de pessoal aos seus servidores. Durante a execução do contrato, a empresa descumpriu cláusula contratual e a administração pública aplicou multa por inexecução parcial sem prévia oitiva, razão pela qual a contratada impetrou mandado de segurança. Nesse contexto, o ajuizamento da ação judicial para conter eventuais abusos praticados pela administração pública caracteriza a aplicação do princípio da sindicabilidade.",
     "gabarito": "CERTO",
-    "comentario": "O princípio da sindicabilidade consagra a possibilidade de todo ato administrativo sujeitar-se a controle e escrutínio, permitindo ao administrado submeter condutas estatais abusivas à apreciação do Poder Judiciário.",
+    "comentario": "O princípio da sindicabilidade consagra a possibilidade de todo ato administrativo sujeitar-se a controle interno ou externo, em consonância com o princípio da inafastabilidade da jurisdição (art. 5º, XXXV, CF/88), permitindo ao administrado submeter condutas ou sanções estatais abusivas à apreciação do Poder Judiciário.",
     "id": "5f2b31d5-1fe0-40b2-b464-3742ed12c834",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3194,7 +3194,7 @@
     ],
     "pergunta": "A promoção do policial rodoviário federal para a segunda classe depende de participação em cursos de capacitação cujo conteúdo seja compatível com as atribuições do cargo e que tenha duração de, no mínimo, 150 horas.",
     "gabarito": "ERRADO",
-    "comentario": "Conforme o Decreto n.º 8.282/2014 (art. 5º), a promoção da terceira classe para a segunda classe na carreira da PRF exige curso de capacitação com carga horária mínima de 80 horas (a exigência de 120 horas aplica-se à promoção para a classe especial).",
+    "comentario": "Conforme o art. 4º, II, 'c', e o Anexo do Decreto nº 8.282/2014, a promoção da Terceira Classe para a Segunda Classe exige participação em eventos de capacitação com duração total igual ou superior a 120 horas (além da homologação do estágio probatório). A carga horária mínima de 150 horas aplica-se à promoção da Segunda Classe para a Primeira Classe, e a de 360 horas à promoção da Primeira Classe para a Classe Especial.",
     "id": "e5eea8bc-0810-4bb1-8d3c-8bea6b1fca11",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3207,7 +3207,7 @@
     ],
     "pergunta": "As atribuições do policial rodoviário federal de terceira classe, cuja jornada de trabalho é de quarenta horas semanais, incluem realizar patrulhamento e policiamento ostensivo.",
     "gabarito": "CERTO",
-    "comentario": "De acordo com a Lei n.º 9.654/1998 e o Decreto n.º 8.282/2014, a jornada padrão da carreira é de 40 horas semanais, cabendo a todas as classes do cargo exercer as atividades finalísticas de patrulhamento e policiamento ostensivo.",
+    "comentario": "De acordo com a Lei nº 9.654/1998 (arts. 2º-A, § 1º, I, e 11), a jornada ordinária de trabalho dos integrantes da carreira de Policial Rodoviário Federal é de 40 horas semanais, cabendo aos ocupantes da Terceira Classe exercer atividades operacionais de fiscalização, patrulhamento e policiamento ostensivo, atendimento e socorro às vítimas de acidentes.",
     "id": "76918383-d495-4b91-af12-205619db08ad",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3940,9 +3940,9 @@
       "DIREITO ADMINISTRATIVO - Poderes administrativos",
       "DIREITO ADMINISTRATIVO - Organização administrativa"
     ],
-    "pergunta": "Entre o Ministério da Justiça e Segurança Pública e as autarquias federais a ele vinculadas existe relação de hierarquia e subordinação, razão pela qual o Ministro pode reformar ex officio qualquer ato praticado pelo Presidente da autarquia.",
+    "pergunta": "Entre o Ministério da Segurança Pública e as autarquias federais a ele vinculadas existe relação de hierarquia e subordinação, razão pela qual o Ministro pode reformar ex officio qualquer ato praticado pelo Presidente da autarquia.",
     "gabarito": "ERRADO",
-    "comentario": "NÃO existe relação de hierarquia nem subordinação entre entidades de pessoas jurídicas distintas (Administração Direta x Indireta/Autarquias). O que existe é vinculação ou tutela administrativa.",
+    "comentario": "Não existe relação de hierarquia nem subordinação entre entidades de pessoas jurídicas distintas (Administração Direta, integrada pelos Ministérios, como o Ministério da Segurança Pública criado pela MP nº 1.405/2026, e entidades da Administração Indireta, como as autarquias). Entre elas existe apenas vinculação, supervisão ministerial ou tutela administrativa para controle finalístico.",
     "id": "0326176c-5a16-4e98-889b-2cb7f1c88036",
     "prova": "inédita"
   },
@@ -4109,9 +4109,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Licitações e Contratos (Lei nº 14.133/2021)"
     ],
-    "pergunta": "Na hipótese de rescisão contratual promovida pela Administração Pública, é facultado ao Poder Público convocar os licitantes remanescentes da licitação originária para contratar o remanescente da obra por dispensa de licitação, desde que atendida a ordem de classificação e mantidas as mesmas condições ofertadas pelo vencedor.",
+    "pergunta": "Na hipótese de rescisão contratual, é facultado à Administração Pública convocar os demais licitantes classificados da licitação originária para contratar o remanescente da obra, observada a ordem de classificação e os critérios legais, sem necessidade de realizar novo procedimento licitatório.",
     "gabarito": "CERTO",
-    "comentario": "Perfeito. Trata-se de hipótese expressa de dispensa de licitação (art. 75, VII), permitindo convocar os licitantes remanescentes na ordem classificatória respeitando o preço do contrato rescindido.",
+    "comentario": "Conforme o art. 90, § 7º, da Lei nº 14.133/2021, é facultada à Administração a convocação dos demais licitantes classificados para a contratação de remanescente de obra, serviço ou fornecimento em consequência de rescisão contratual, observados os critérios dos §§ 2º e 4º do mesmo artigo. Diferentemente da revogada Lei nº 8.666/1993, a NLLC não arrola essa hipótese no rol de dispensa do art. 75 (cujo inciso VII trata exclusivamente de guerra, estado de defesa, estado de sítio, intervenção federal ou grave perturbação da ordem).",
     "id": "83de8e73-30bd-4c16-ad1e-3534f1999ba3",
     "prova": "inédita"
   },
@@ -6881,7 +6881,7 @@
     ],
     "pergunta": "De acordo com a jurisprudência consolidada do Supremo Tribunal Federal, o particular lesado por conduta culposa de agente policial no exercício da função pode optar por ajuizar a ação de indenização diretamente contra o servidor, contra o ente público ou contra ambos em litisconsórcio passivo.",
     "gabarito": "ERRADO",
-    "comentario": "Pelo entendimento do STF (RE 327.904 e RE 344.133 — Teoria da Dupla Garantia), a ação indenizatória deve ser proposta exclusivamente contra a pessoa jurídica, sendo o agente público parte ilegítima para figurar no polo passivo, vedado o litisconsórcio passivo ou a denunciação à lide.",
+    "comentario": "Pelo entendimento vinculante do STF (Tema 940 de Repercussão Geral — RE 1.027.633, consolidando os RE 327.904 e RE 344.133 e a Teoria da Dupla Garantia), a ação por danos causados por agente público deve ser ajuizada exclusivamente contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, sendo parte ilegítima para a ação o autor do ato, vedados o litisconsórcio passivo e a denunciação à lide.",
     "id": "90929476-bf12-478e-9a66-8eefd0a7aa5f",
     "prova": "inédita"
   },
@@ -6933,7 +6933,7 @@
     ],
     "pergunta": "Na hipótese de morte por suicídio de preso recolhido em estabelecimento prisional mantido pelo Estado, a responsabilidade civil estatal é objetiva em razão do dever específico de custódia e garantia da integridade física dos detentos.",
     "gabarito": "CERTO",
-    "comentario": "Reflete o entendimento do STJ (REsp 1.305.259-SC) e a lógica da omissão específica, na qual o Estado atua como garante da integridade física das pessoas sob sua custódia, respondendo de forma objetiva pelo suicídio de detento em estabelecimento prisional.",
+    "comentario": "Reflete a tese vinculante do STF no Tema 592 de Repercussão Geral (RE 841.526), segundo a qual, em caso de inobservância do seu dever específico de proteção previsto no art. 5º, inciso XLIX, da Constituição Federal, o Estado é objetivamente responsável pela morte de detento, bem como a jurisprudência consolidada do STJ (REsp 1.305.259-SC) relativa ao suicídio de preso sob custódia estatal (omissão específica — Estado garante).",
     "id": "928df132-9271-4af5-b85e-91b42f808539",
     "prova": "inédita"
   },
@@ -6983,9 +6983,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Controle e Responsabilidade civil do Estado"
     ],
-    "pergunta": "Após indenizar terceiro prejudicado por conduta de seu servidor, o Estado somente poderá exercer o direito de regresso contra o agente se comprovar que este atuou com dolo ou culpa, sendo a respectiva pretensão de ressarcimento imprescritível caso decorra de ato doloso de improbidade administrativa ou envolva matéria criminal.",
+    "pergunta": "Após indenizar terceiro prejudicado por conduta de seu servidor, o Estado somente poderá exercer o direito de regresso contra o agente se comprovar que este atuou com dolo ou culpa, sendo imprescritível a pretensão de ressarcimento ao erário fundada na prática de ato doloso tipificado na Lei de Improbidade Administrativa.",
     "gabarito": "CERTO",
-    "comentario": "A ação regressiva contra o agente tem natureza subjetiva, exigindo prova de dolo ou culpa (art. 37, § 6º, CF). Quanto à prescrição do ressarcimento ao erário, o STF decidiu que é imprescritível nos casos de ato doloso de improbidade administrativa (RE 852.475) e quando envolver matéria criminal, sendo prescritível nos demais ilícitos civis (RE 669.069/MG).",
+    "comentario": "A ação regressiva contra o agente tem natureza subjetiva, exigindo comprovação de dolo ou culpa (art. 37, § 6º, CF). Quanto à prescrição do ressarcimento ao erário, o STF fixou em repercussão geral que: (i) são imprescritíveis as ações de ressarcimento ao erário fundadas na prática de ato doloso tipificado na Lei de Improbidade Administrativa (Tema 897 — RE 852.475); (ii) é prescritível a ação de reparação de danos decorrente de ilícito civil (Tema 666 — RE 669.069, no qual a Corte apenas ressalvou que matéria penal não integrava o objeto daquela tese); e (iii) é prescritível em 5 anos a pretensão de ressarcimento fundada em decisão de Tribunal de Contas (Tema 899 — RE 636.886).",
     "id": "8acb2224-c819-4b40-a6e0-e466e577bd29",
     "prova": "inédita"
   },
@@ -7104,7 +7104,7 @@
     ],
     "pergunta": "Como decorrência direta do princípio da continuidade dos serviços públicos, serviços essenciais à segurança da coletividade, a exemplo do policiamento e do corpo de bombeiros, sofrem impedimento quanto ao exercício do direito de greve.",
     "gabarito": "CERTO",
-    "comentario": "O PDF aponta expressamente, como um dos principais reflexos do princípio da continuidade dos serviços públicos, o impedimento de que setores essenciais à coletividade — como o policiamento e o corpo de Bombeiros — exerçam o direito de greve.",
+    "comentario": "Correto. Em consonância com o princípio da continuidade dos serviços públicos e com o art. 142, § 3º, IV, c/c art. 42, § 1º, da CF/88, o Supremo Tribunal Federal firmou tese vinculante no Tema 541 de Repercussão Geral (ARE 654.432) no sentido de que o exercício do direito de greve, sob qualquer forma ou modalidade, é vedado aos policiais civis e a todos os servidores públicos que atuem diretamente na área de segurança pública.",
     "id": "c7453f30-829b-49d9-9400-1e7b67145835",
     "prova": "inédita"
   },
@@ -11121,9 +11121,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)"
     ],
-    "pergunta": "O policiamento rodoviário federal ostensivo, executado com vistas à preservação da ordem pública e da incolumidade das pessoas nas rodovias federais, constitui atividade institucional permanente da PRF.",
+    "pergunta": "O policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas, constitui destinação constitucional da Polícia Rodoviária Federal como órgão permanente.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva reproduz a essência do art. 144, § 2º, da Constituição Federal e o disposto no Decreto n. 1.655/1995, que qualificam a PRF como órgão permanente destinado ao patrulhamento ostensivo e policiamento das rodovias federais.",
+    "comentario": "Conforme o art. 144, § 2º, da Constituição Federal, com redação dada pela Emenda Constitucional nº 142/2026, a Polícia Rodoviária Federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas.",
     "id": "2e1909f6-5a51-4ee2-84c4-28b09673d299",
     "prova": "inédita"
   },
@@ -11136,7 +11136,7 @@
     ],
     "pergunta": "Compete à Polícia Rodoviária Federal a execução de serviços de prevenção de acidentes, atendimento às vítimas e salvamento nas rodovias e estradas federais.",
     "gabarito": "CERTO",
-    "comentario": "Conforme o art. 1º, inciso IV, do Decreto n. 1.655/1995 e o art. 47, inciso IV, do Decreto n. 9.662/2019, constitui competência direta da PRF executar serviços de prevenção, atendimento de acidentes e salvamento de vítimas nas rodovias federais.",
+    "comentario": "Conforme o art. 1º, inciso IV, do Decreto nº 1.655/1995 e o art. 58, inciso IV, do Anexo I do Decreto nº 11.348/2023 (que sucedeu o revogado Decreto nº 9.662/2019), constitui competência direta da PRF planejar, coordenar e executar os serviços de prevenção de acidentes, atendimento e salvamento de vítimas nas rodovias e estradas federais.",
     "id": "bdd755f6-ee8e-4cee-8bd8-730ae74352e9",
     "prova": "inédita"
   },
@@ -11186,9 +11186,9 @@
     "topicos_edital": [
       "DIREITO ADMINISTRATIVO - Agentes públicos: Carreira de PRF (Lei nº 9.654/1998)"
     ],
-    "pergunta": "O Decreto n. 9.662/2019 incluiu expressamente no rol de autoridades passíveis de escolta de segurança e planejamento por parte da PRF o Vice-Presidente da República.",
+    "pergunta": "A Estrutura Regimental vigente da Polícia Rodoviária Federal, prevista no Decreto nº 11.348/2023, inclui expressamente o Vice-Presidente da República entre as autoridades contempladas com medidas de segurança e escolta nos deslocamentos pelas rodovias e estradas federais.",
     "gabarito": "CERTO",
-    "comentario": "O art. 47, inciso XI, do Decreto n. 9.662/2019 atualizou o rol de autoridades contempladas com medidas de segurança e escolta nas rodovias federais, inserindo expressamente o Vice-Presidente da República, o que diferencia o texto atual em relação à redação original do Decreto n. 1.655/1995.",
+    "comentario": "O art. 58, inciso XI, do Anexo I do Decreto nº 11.348/2023 (que substituiu o revogado Decreto nº 9.662/2019) prevê expressamente a competência da PRF para planejar e executar medidas de segurança para a escolta dos deslocamentos do Presidente da República, do Vice-Presidente da República, dos Ministros de Estado, dos Chefes de Estado, dos diplomatas estrangeiros e de outras autoridades, nas rodovias e nas estradas federais, e em outras áreas, quando solicitado pela autoridade competente.",
     "id": "b2ac4389-72dc-45f8-a6e8-5efb5d5b017a",
     "prova": "inédita"
   },
@@ -11201,7 +11201,7 @@
     ],
     "pergunta": "Constitui atribuição legal da Polícia Rodoviária Federal a lavratura do Termo Circunstanciado de Ocorrência (TCO) relativo a infrações de menor potencial ofensivo constatadas no exercício de suas funções.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva está correta em virtude da inclusão promovida pelo Decreto n. 10.073/2019 no art. 47, inciso XII, do Decreto n. 9.662/2019, que passou a prever expressamente a competência da PRF para lavrar o termo circunstanciado de que trata o art. 69 da Lei n. 9.099/1995.",
+    "comentario": "A assertiva está correta. O art. 58, inciso XII, do Anexo I do Decreto nº 11.348/2023 (que sucedeu os revogados Decretos nº 9.662/2019 e nº 10.073/2019) prevê expressamente a competência da PRF para lavrar o termo circunstanciado de que trata o art. 69 da Lei nº 9.099/1995, entendimento validado pelo STF quanto à atuação de órgãos policiais não judiciários.",
     "id": "fee216dc-fb78-4ec1-99ed-2d49b8b65fbc",
     "prova": "inédita"
   },
@@ -11214,7 +11214,7 @@
     ],
     "pergunta": "A atuação da PRF restringe-se estritamente ao patrulhamento ostensivo de trânsito, sendo vedado ao órgão o exercício de poderes de autoridade de trânsito ou a aplicação de penalidades como multas e advertências.",
     "gabarito": "ERRADO",
-    "comentario": "Errado. A PRF exerce plenamente os poderes de autoridade de trânsito nas rodovias e estradas federais, cumprindo e fazendo cumprir a legislação pertinente, aplicando multas, advertências e demais penalidades cabíveis dentro de sua esfera de competência (Art. 1º, II e III, do Decreto n. 1.655/1995 e Art. 47, II, do Decreto n. 9.662/2019).",
+    "comentario": "Errado. A PRF exerce plenamente os poderes de autoridade de trânsito nas rodovias e estradas federais, aplicando multas, advertências e demais penalidades e medidas administrativas cabíveis dentro de sua esfera de competência (art. 20, III, do Código de Trânsito Brasileiro; art. 1º, II e III, do Decreto nº 1.655/1995; e art. 58, II, do Anexo I do Decreto nº 11.348/2023).",
     "id": "03be7521-8060-4f89-8390-b469c9fe9084",
     "prova": "inédita"
   },
@@ -11240,7 +11240,7 @@
     ],
     "pergunta": "Ingressa no campo das competências institucionais da PRF planejar, coordenar e executar o policiamento, a prevenção e a repressão de crimes não apenas nas rodovias federais, mas também nas demais áreas de interesse da União.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva reflete a literalidade do art. 47, inciso I, do Decreto n. 9.662/2019, que ampliou e consolidou a atuação da PRF na prevenção e repressão de crimes tanto nas rodovias federais quanto nas demais áreas de interesse da União.",
+    "comentario": "A assertiva reflete a literalidade do art. 58, inciso I, do Anexo I do Decreto nº 11.348/2023 (que sucedeu o revogado Decreto nº 9.662/2019), prevendo a atuação da PRF no policiamento, prevenção e repressão de crimes nas rodovias e estradas federais e nas áreas de interesse da União, em consonância com a ampliação constitucional promovida pela EC nº 142/2026 (art. 144, § 2º-A, CF/88).",
     "id": "d316c24b-f341-4d46-974f-8eea552896d2",
     "prova": "inédita"
   },
