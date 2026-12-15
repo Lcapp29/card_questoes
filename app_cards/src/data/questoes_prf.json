@@ -1910,9 +1910,9 @@
     "topicos_edital": [
       "DIREITO CONSTITUCIONAL - Direitos e deveres fundamentais (Art. 5º)"
     ],
-    "pergunta": "Policiais rodoviários federais, durante fiscalização noturna em rodovia, interceptaram veículo e efetuaram a prisão em flagrante de um indivíduo por transporte de drogas. Nessa situação, os agentes públicos podem acessar imediatamente e sem prévia autorização judicial o histórico de mensagens armazenadas no aplicativo WhatsApp do celular apreendido com o flagranteado, a fim de identificar a origem do entorpecente.",
+    "pergunta": "Policiais rodoviários federais, durante fiscalização noturna em rodovia, interceptaram veículo e efetuaram a prisão em flagrante de um indivíduo por transporte de drogas. Nessa situação, sem prévia autorização judicial e sem o consentimento expresso e livre do titular, os agentes públicos podem acessar imediatamente o histórico de mensagens armazenadas no aplicativo WhatsApp do celular apreendido com o flagranteado, a fim de identificar a origem do entorpecente.",
     "gabarito": "ERRADO",
-    "comentario": "O acesso aos dados, mensagens de texto e conversas telemáticas (como o WhatsApp) contidas em aparelho celular apreendido em flagrante exige autorização judicial prévia ou o consentimento expresso do titular, sob pena de violação ao sigilo das comunicações de dados (art. 5º, XII da CF) e ilicitude da prova obtida.",
+    "comentario": "Conforme tese firmada pelo STF no Tema 977 da Repercussão Geral (ARE 1.042.075), a mera apreensão de celular em flagrante delito dispensa ordem judicial, mas o acesso aos dados nele armazenados (como conversas no WhatsApp) exige prévia decisão judicial fundamentada ou consentimento expresso e livre do titular dos dados, sob pena de violação à intimidade, à vida privada, ao sigilo de dados e à proteção de dados pessoais (art. 5º, X, XII e LXXIX, da CF/88). A dispensa de autorização judicial ou consentimento restringe-se à hipótese de encontro fortuito do aparelho (ex.: celular esquecido ou perdido na cena do crime), exclusivamente para esclarecer a autoria delitiva ou identificar o proprietário, com justificação posterior.",
     "id": "dbb1ba54-515a-46c5-aaf5-f514cfa878a1",
     "prova": "inédita"
   },
@@ -2424,7 +2424,7 @@
     ],
     "pergunta": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância foi internalizada pelo rito qualificado previsto no art. 5º, § 3º, da Constituição Federal, integrando o direito positivo brasileiro com equivalência de emenda constitucional.",
     "gabarito": "CERTO",
-    "comentario": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância foi regularmente ratificada e aprovada sob o rito do § 3º do art. 5º da CF/88, integrando o rol taxativo de tratados que possuem equivalência de emenda constitucional no direito brasileiro, ao lado da Convenção sobre os Direitos das Pessoas com Deficiência (e seu protocolo facultativo) e do Tratado de Marraqueche.",
+    "comentario": "A Convenção Interamericana contra o Racismo, a Discriminação Racial e Formas Correlatas de Intolerância foi regularmente ratificada e aprovada sob o rito do art. 5º, § 3º, da CF/88 (Decreto nº 10.932/2022), somando-se aos demais tratados atualmente internalizados no ordenamento brasileiro com equivalência de emenda constitucional: a Convenção sobre os Direitos das Pessoas com Deficiência, seu Protocolo Facultativo e o Tratado de Marraqueche.",
     "id": "7a379f42-fd25-461c-a9f2-57f9edcee158",
     "prova": "inédita"
   },
@@ -3499,7 +3499,7 @@
     ],
     "pergunta": "A mera intuição de que esteja havendo tráfico de drogas em uma casa não configura justa causa para autorizar o ingresso sem mandado judicial ou sem o consentimento do morador, exceto em caso de flagrante delito.",
     "gabarito": "CERTO",
-    "comentario": "A jurisprudência vinculante do STF (Tema 285 da Repercussão Geral) assenta que a entrada forçada em domicílio sem ordem judicial depende da presença antecedente de fundadas razões e justa causa, não se sustentando em mera intuição ou suspeita empírica dos policiais.",
+    "comentario": "A jurisprudência vinculante do STF no Tema 280 da Repercussão Geral (RE 603.616/RO) assenta que a entrada forçada em domicílio sem mandado judicial em hipótese de flagrante delito (mesmo em período noturno) só é lícita quando amparada em fundadas razões (justa causa), devidamente justificadas a posteriori, que indiquem que dentro da casa ocorre situação de flagrante, não se sustentando em mera intuição ou suspeita empírica dos policiais.",
     "id": "2867ba84-20f6-4021-9a9f-c72a956a2922",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -5099,9 +5099,9 @@
     "topicos_edital": [
       "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)"
     ],
-    "pergunta": "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio pelos órgãos expressamente previstos no artigo 144 da Constituição Federal de 1988.",
+    "pergunta": "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida, em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada dos órgãos previstos no artigo 144 da Constituição Federal de 1988.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva transcreve com exatidão a regra do caput do artigo 144 da Constituição Federal de 1988: 'A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio' por meio dos órgãos policiais previstos no texto constitucional.",
+    "comentario": "A assertiva reproduz com exatidão a redação vigente do caput do art. 144 da CF/88, conferida pela EC nº 142/2026, que passou a prever expressamente o regime de cooperação federativa e a atuação integrada e descentralizada dos órgãos de segurança pública (Polícia Federal, Polícia Rodoviária Federal, Polícias Civis, Polícias Militares e Corpos de Bombeiros Militares, Polícias Penais e Polícias Municipais, além das Guardas Municipais no § 8º e dos órgãos do sistema socioeducativo no § 5º-B).",
     "id": "bd54a650-5ebb-4531-8b2f-4a625e01c019",
     "prova": "inédita"
   },
@@ -5112,9 +5112,9 @@
     "topicos_edital": [
       "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)"
     ],
-    "pergunta": "A Polícia Rodoviária Federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao patrulhamento ostensivo e ao exercício das funções de polícia judiciária nas rodovias federais.",
+    "pergunta": "A Polícia Rodoviária Federal, órgão permanente, organizado e mantido pela União e estruturado em carreira, destina-se, na forma da lei, ao policiamento ostensivo e ao exercício das funções de polícia judiciária nas rodovias, ferrovias e hidrovias federais.",
     "gabarito": "ERRADO",
-    "comentario": "Nos termos do artigo 144, § 2º, da CF/88, a Polícia Rodoviária Federal destina-se exclusivamente ao patrulhamento ostensivo das rodovias federais. A PRF não exerce funções de polícia judiciária, as quais são atribuídas com exclusividade no âmbito federal à Polícia Federal (art. 144, § 1º, IV).",
+    "comentario": "Nos termos do art. 144, § 2º, da CF/88 (redação da EC nº 142/2026), a Polícia Rodoviária Federal destina-se, na forma da lei, a exercer o policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (além das hipóteses de emprego pela União previstas no § 2º-A e da competência comum de encaminhamento eletrônico de TCO do § 15, I). A PRF não exerce funções de polícia judiciária da União, atribuídas com exclusividade à Polícia Federal (art. 144, § 1º, IV).",
     "id": "6cd2383f-e6c7-42df-83e1-43405ad29edb",
     "prova": "inédita"
   },
@@ -5164,22 +5164,9 @@
     "topicos_edital": [
       "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)"
     ],
-    "pergunta": "A Polícia Ferroviária Federal e a Polícia Rodoviária Federal constituem órgãos de segurança pública da União incumbidos, respectivamente, do patrulhamento ostensivo das ferrovias e das rodovias federais.",
-    "gabarito": "CERTO",
-    "comentario": "A questão reproduz a exata divisão constitucional fixada nos parágrafos 2º e 3º do artigo 144 da CF/88: à Polícia Rodoviária Federal cabe o patrulhamento ostensivo das rodovias federais, enquanto à Polícia Ferroviária Federal incumbe o patrulhamento ostensivo das ferrovias federais.",
-    "id": "5f908e34-ae4e-4e5c-bc39-5b59a843d414",
-    "prova": "inédita"
-  },
-  {
-    "disciplinas": [
-      "DIREITO CONSTITUCIONAL"
-    ],
-    "topicos_edital": [
-      "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)"
-    ],
     "pergunta": "As Polícias Penais federal, estaduais e distrital, vinculadas ao órgão administrador do sistema penal da respectiva unidade federativa, possuem como atribuição constitucional a segurança dos estabelecimentos penais e o policiamento ostensivo preventivo das vias urbanas circundantes.",
     "gabarito": "ERRADO",
-    "comentario": "Conforme o artigo 144, § 5º-A, da CF/88 (incluído pela EC 104/2019), cabe às Polícias Penais tão somente a segurança dos estabelecimentos penais. O policiamento ostensivo e a preservação da ordem pública são atribuições constitucionais das Polícias Militares (art. 144, § 5º).",
+    "comentario": "Conforme o art. 144, § 5º-A, da CF/88 (com redação dada pela EC nº 142/2026), às polícias penais — órgãos de natureza civil, estruturados em carreiras e vinculados ao órgão administrador do sistema penal da respectiva unidade federativa — cabem a custódia, a ordem e disciplina e a segurança dos estabelecimentos penais, na forma da lei (além das atribuições no Sistema de Políticas Penais do art. 144-B). O policiamento ostensivo e a preservação da ordem pública incumbem às Polícias Militares (art. 144, § 5º) e, no âmbito comunitário municipal, às Guardas e Polícias Municipais (art. 144, §§ 8º e 8º-A).",
     "id": "56059f17-6d38-493c-909b-52c0047fc4fc",
     "prova": "inédita"
   },
@@ -5203,9 +5190,9 @@
     "topicos_edital": [
       "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)"
     ],
-    "pergunta": "Conforme recente entendimento do Supremo Tribunal Federal na ADPF 995, as Guardas Municipais integram o Sistema Único de Segurança Pública (SUSP), sendo-lhes legítimo o exercício de ações de segurança urbana e policiamento ostensivo comunitário, respeitadas as atribuições dos demais órgãos e vedada a atividade de polícia judiciária.",
+    "pergunta": "Conforme entendimento consolidado do Supremo Tribunal Federal na ADPF 995 e no Tema 656 da Repercussão Geral, as Guardas Municipais integram o Sistema Único de Segurança Pública (SUSP), sendo-lhes legítimo o exercício de ações de segurança urbana e policiamento ostensivo comunitário, respeitadas as atribuições dos demais órgãos, vedada a atividade de polícia judiciária e sujeitas ao controle externo do Ministério Público.",
     "gabarito": "CERTO",
-    "comentario": "Na ADPF 995 (Informativo 1105), o Plenário do STF reconheceu que as Guardas Municipais integram o Sistema Único de Segurança Pública (SUSP) e podem exercer ações de segurança urbana e policiamento ostensivo comunitário, sendo-lhes vedada apenas a atividade investigativa de polícia judiciária.",
+    "comentario": "Na ADPF 995 e no Tema 656 da Repercussão Geral (RE 608.588, j. 20/02/2025), o Plenário do STF firmou tese vinculante reconhecendo que as Guardas Municipais integram o Sistema Único de Segurança Pública (SUSP) e podem exercer ações de segurança urbana e policiamento ostensivo comunitário, desde que respeitadas as atribuições dos demais órgãos de segurança pública, vedada qualquer atividade de polícia judiciária e observada a submissão ao controle externo do Ministério Público — controle externo expressamente positivado no art. 144, § 8º-B, da CF/88 pela EC nº 142/2026.",
     "id": "cd0abaa9-fd43-44e9-9628-eaa0014e2308",
     "prova": "inédita"
   },
@@ -5231,7 +5218,7 @@
     ],
     "pergunta": "Segundo o texto constitucional, a ordem social tem como base o bem-estar e a justiça sociais, e como objetivo fundamental o primado do trabalho.",
     "gabarito": "ERRADO",
-    "comentario": "A questão inverteu os conceitos do artigo 193 da Constituição Federal. A ordem social has como base o primado do trabalho e como objetivo o bem-estar e a justiça sociais.",
+    "comentario": "A questão inverteu os conceitos do artigo 193 da Constituição Federal. A ordem social tem como base o primado do trabalho e como objetivo o bem-estar e a justiça sociais.",
     "id": "9ade3503-7e84-45f5-b0dd-3a2b04b72677",
     "prova": "inédita"
   },
@@ -5296,7 +5283,7 @@
     ],
     "pergunta": "As ações e serviços públicos de saúde integram uma rede regionalizada e hierarquizada e constituem um sistema único organizado com base na descentralização com direção única em cada esfera de governo, no atendimento integral com prioridade para as atividades preventivas e na participação da comunidade.",
     "gabarito": "CERTO",
-    "comentario": "A assertiva está em consonância integral com as três diretrizes constitucionais do SUS previstas nos incisos I, II e III do artigo 198 da CF/88: descentralização com direção única, atendimento integral com prioridade para atividades preventivas e participação da comunidade.",
+    "comentario": "A assertiva está em consonância com as diretrizes constitucionais do SUS previstas nos incisos I, II e III do artigo 198 da CF/88 (descentralização com direção única em cada esfera de governo, atendimento integral com prioridade para as atividades preventivas e participação da comunidade). Ressalte-se que a EC nº 140/2026 acrescentou ainda uma quarta diretriz no inciso IV do art. 198: a atuação obrigatória e permanente de agentes comunitários de saúde e de agentes de combate às endemias, atividade essencial ao SUS e exclusiva de Estado.",
     "id": "1767d1b2-2438-41cd-b839-a2db41cbba66",
     "prova": "inédita"
   },
@@ -6318,9 +6305,9 @@
       "DIREITO CONSTITUCIONAL - Direitos e deveres fundamentais (Art. 5º)",
       "DIREITO PROCESSUAL PENAL - Meios de Prova (Busca e apreensão e captação ambiental)"
     ],
-    "pergunta": "Durante a lavratura de auto de prisão em flagrante decorrente de busca veicular regular na rodovia, é lícito aos policiais acessarem imediatamente e sem autorização judicial o conteúdo de mensagens trocadas via aplicativo WhatsApp no celular apreendido do condutor.",
+    "pergunta": "Durante a lavratura de auto de prisão em flagrante decorrente de busca veicular regular na rodovia, é lícito aos policiais acessarem imediatamente, sem autorização judicial e sem consentimento do titular, o conteúdo de mensagens trocadas via aplicativo WhatsApp no celular apreendido do condutor.",
     "gabarito": "ERRADO",
-    "comentario": "STJ (HC 372.762/MG): é ilícita a prova obtida mediante acesso direto a dados de celular (mensagens e WhatsApp) no flagrante sem prévia ordem judicial.",
+    "comentario": "Conforme o Tema 977/STF (ARE 1.042.075) e a jurisprudência do STJ (HC 372.762/MG), embora a apreensão do aparelho celular em flagrante delito independa de ordem judicial, é ilícita a prova obtida mediante acesso direto aos dados armazenados (como mensagens de WhatsApp) sem prévia autorização judicial fundamentada ou consentimento expresso e livre do titular, por violação ao art. 5º, X, XII e LXXIX, da CF/88. A exceção admitida pelo STF refere-se apenas ao encontro fortuito de aparelho celular (ex.: esquecido na cena do crime), para fins exclusivos de identificação de autoria ou propriedade, com justificação posterior.",
     "id": "a7f67289-1dd4-48df-9285-130e2d9bc8a5",
     "prova": "inédita"
   },
@@ -7520,7 +7507,7 @@
     ],
     "pergunta": "A Polícia Rodoviária Federal, por integrar a estrutura de segurança pública mantida pela União, tem como função constitucional precípua o exercício exclusivo das funções de polícia judiciária e de investigação nos crimes transnacionais ocorridos em rodovias federais.",
     "gabarito": "ERRADO",
-    "comentario": "A PRF destina-se ao patrulhamento ostensivo das rodovias federais (Art. 144, § 2º). A função de polícia judiciária e investigação da União cabe, com exclusividade, à Polícia Federal (Art. 144, § 1º, IV).",
+    "comentario": "Nos termos do art. 144, § 2º, da CF/88 (redação da EC nº 142/2026), a Polícia Rodoviária Federal destina-se ao policiamento ostensivo das rodovias, ferrovias e hidrovias federais, ressalvadas as competências das Forças Armadas (além das hipóteses de emprego pela União previstas no § 2º-A). A função de polícia judiciária da União cabe, com exclusividade entre os órgãos policiais federais, à Polícia Federal (art. 144, § 1º, IV).",
     "id": "cfd96075-30de-4d94-a43e-f7ea2202bdfc",
     "prova": "inédita"
   },
