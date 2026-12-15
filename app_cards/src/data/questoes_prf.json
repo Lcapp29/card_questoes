@@ -448,9 +448,9 @@
     "topicos_edital": [
       "DIREITO PROCESSUAL PENAL - Ação penal e Juiz das Garantias"
     ],
-    "pergunta": "Em crime de ameaça praticado no âmbito de violência doméstica contra a mulher, a retratação da representação apresentada pela ofendida pode ser formalizada diretamente perante a autoridade policial na delegacia.",
+    "pergunta": "Em crime de perseguição (stalking) praticado no âmbito de violência doméstica contra a mulher, a retratação da representação apresentada pela ofendida pode ser formalizada diretamente perante a autoridade policial na delegacia.",
     "gabarito": "ERRADO",
-    "comentario": "Na Lei Maria da Penha (Lei 11.340/2006, art. 16), a retratação da representação só é válida se realizada perante o juiz, em audiência especialmente designada antes do recebimento da denúncia.",
+    "comentario": "Nos crimes sob a Lei Maria da Penha que ainda dependem de representação, como a perseguição (art. 147-A, § 3º, do CP), a retratação da representação só é válida se realizada perante o juiz, em audiência especialmente designada antes do recebimento da denúncia, ouvido o Ministério Público (art. 16 da Lei nº 11.340/2006), a qual não pode ser marcada de ofício pelo magistrado (Tema 1.167/STJ e ADI 7.267/STF). Ressalte-se que o crime de ameaça contra a mulher por razões da condição do sexo feminino passou a ser de ação penal pública incondicionada pela Lei nº 14.994/2024 (art. 147, §§ 1º e 2º, do CP).",
     "id": "b1555f18-a78f-47fc-91bc-bbccfd947c21",
     "prova": "inédita"
   },
@@ -656,9 +656,9 @@
     "topicos_edital": [
       "DIREITO PROCESSUAL PENAL - Meios de Prova (Busca e apreensão e captação ambiental)"
     ],
-    "pergunta": "Segundo o entendimento pacífico dos Tribunais Superiores, é ilícita a prova obtida diretamente pela polícia judiciária mediante acesso imediato a conversas de aplicativo WhatsApp em celular apreendido durante prisão em flagrante, sem prévia autorização judicial.",
+    "pergunta": "Segundo a tese de repercussão geral firmada pelo Supremo Tribunal Federal, é ilícita a prova obtida diretamente pela polícia mediante acesso imediato a conversas de aplicativo WhatsApp em celular apreendido em poder do preso durante prisão em flagrante, sem prévia autorização judicial e sem o consentimento expresso e livre do titular.",
     "gabarito": "CERTO",
-    "comentario": "A jurisprudência consolidada do Superior Tribunal de Justiça estabelece ser ilícita a prova obtida diretamente do aparelho celular no momento do flagrante sem prévia autorização judicial.",
+    "comentario": "Conforme tese vinculante fixada pelo STF no Tema 977 da Repercussão Geral (ARE 1.042.075), o acesso a dados de aparelho celular apreendido com pessoa presa em flagrante exige prévia autorização judicial ou consentimento expresso e livre do titular, sob pena de ilicitude probatória (excepcionando-se apenas o celular encontrado fortuitamente ou abandonado na cena do crime, cujo acesso imediato sem mandado é admitido estritamente para esclarecer a autoria ou identificar o proprietário, mediante justificativa posterior).",
     "id": "d914c4f1-12c7-44fb-96fd-a81310ebb2a4",
     "prova": "inédita"
   },
@@ -3378,7 +3378,7 @@
     ],
     "pergunta": "Durante uma abordagem em via pública, tendo suspeitado do comportamento de determinado condutor e constatado rasura na carteira nacional de habilitação (CNH) por ele apresentada, o policial rodoviário, após efetuar busca no veículo e apreender mercadoria proibida, deu-lhe voz de prisão, em razão da prática de crime de ação penal pública. Nessa situação hipotética: A identificação criminal do condutor não poderá ser feita, uma vez que ele foi identificado civilmente pela CNH.",
     "gabarito": "ERRADO",
-    "comentario": "A Lei n.º 12.037/2009 (art. 3º, II) autoriza de forma expressa a identificação criminal da pessoa civilmente identificada sempre que o documento de identidade apresentado contiver rasuras ou suscitar suspeita plausível de inautenticidade.",
+    "comentario": "A Lei nº 12.037/2009 (art. 3º, inciso I) autoriza expressamente a identificação criminal da pessoa civilmente identificada sempre que o documento apresentado contiver rasura ou indício de falsificação (o inciso II refere-se à insuficiência do documento para identificar cabalmente o indiciado).",
     "id": "9e3e929f-40f3-44ca-90b8-e25ce621d427",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -3404,7 +3404,7 @@
     ],
     "pergunta": "Durante uma abordagem em via pública, tendo suspeitado do comportamento de determinado condutor e constatado rasura na carteira nacional de habilitação (CNH) por ele apresentada, o policial rodoviário, após efetuar busca no veículo e apreender mercadoria proibida, deu-lhe voz de prisão, em razão da prática de crime de ação penal pública. Nessa situação hipotética: A prisão do condutor é uma espécie de prisão provisória, dispensa a expedição de mandado e o policial deve exigir o recibo de entrega do preso.",
     "gabarito": "CERTO",
-    "comentario": "A prisão em flagrante é modalidade pré-cautelar de prisão provisória que prescinde de mandado judicial (art. 301 do CPP), tendo o condutor da ocorrência o dever-direito processual de recolher recibo de entrega do capturado (art. 304, § 3º, CPP).",
+    "comentario": "A prisão em flagrante é modalidade cautelar/pré-cautelar de prisão provisória que prescinde de mandado judicial (CF, art. 5º, LXI; CPP, arts. 283 e 301), devendo a autoridade competente entregar ao condutor cópia do termo e recibo de entrega do preso (art. 304, caput, do CPP).",
     "id": "98c1676c-37c9-4cec-b912-4fd7786142f9",
     "prova": "CEBRASPE - PRF - 2021"
   },
@@ -6452,7 +6452,7 @@
     ],
     "pergunta": "De acordo com o entendimento consolidado do Supremo Tribunal Federal, o réu portador de diploma de curso superior mantém o direito de ser recolhido a cela especial enquanto perdurar sua prisão cautelar.",
     "gabarito": "ERRADO",
-    "comentario": "O Plenário do STF (ADPF 672) declarou inconstitucional o art. 295, VII, do CPP. O diploma de curso superior não garante mais o direito a cela/prisão especial.",
+    "comentario": "O Plenário do STF, no julgamento da ADPF 334, declarou a não recepção pela Constituição Federal de 1988 do art. 295, VII, do CPP. Assim, o diploma de curso superior não confere mais direito a prisão especial.",
     "id": "c81e7b33-064e-44a5-84dd-7574949da2c1",
     "prova": "inédita"
   },
@@ -6619,9 +6619,9 @@
     "topicos_edital": [
       "DIREITO PROCESSUAL PENAL - Inquérito Policial e Diligências Investigatórias"
     ],
-    "pergunta": "Caso o indiciado se recuse a assinar o termo de seu depoimento no inquérito policial, o documento deverá ser assinado por duas testemunhas que tenham ouvido a leitura do termo na presença do réu.",
+    "pergunta": "Caso o indiciado se recuse a assinar o termo de seu depoimento no inquérito policial, o documento deverá ser assinado por duas testemunhas que tenham ouvido a leitura do termo na presença do indiciado.",
     "gabarito": "CERTO",
-    "comentario": "Art. 6º, V, do CPP: se o indiciado não souber, não puder ou não quiser assinar, o termo será assinado por 2 testemunhas que tenham ouvido a leitura.",
+    "comentario": "Nos termos do art. 6º, V, c/c art. 195 e art. 304, § 3º, do CPP, se o indiciado não souber, não puder ou se recusar a assinar o termo, este será assinado por duas testemunhas que lhe tenham ouvido a leitura na presença dele.",
     "id": "ed1fb2da-5cb2-4f3d-9dc1-b079e7dab3c2",
     "prova": "inédita"
   },
@@ -6684,9 +6684,9 @@
     "topicos_edital": [
       "DIREITO PROCESSUAL PENAL - Inquérito Policial e Diligências Investigatórias"
     ],
-    "pergunta": "As diligências de investigação requeridas pelo Ministério Público ou pelo Juiz devem ser obrigatoriamente cumpridas pela autoridade policial.",
+    "pergunta": "Conforme a literalidade do art. 13, inciso II, do Código de Processo Penal, incumbe à autoridade policial realizar as diligências requisitadas pelo juiz ou pelo Ministério Público.",
     "gabarito": "CERTO",
-    "comentario": "Art. 13, II, do CPP: incumbe à autoridade policial realizar as diligências requisitadas pelo Juiz ou pelo MP.",
+    "comentario": "Reproduz a literalidade do art. 13, II, do CPP (requisição possui caráter mandamental, salvo manifesta ilegalidade). Ressalte-se, contudo, que sob o modelo acusatório consagrado no art. 3º-A do CPP (ADIs 6.298, 6.299, 6.300 e 6.305/STF), veda-se ao juiz substituir a atuação investigatória da acusação.",
     "id": "7ca259b8-a789-4856-b872-49ae0328f622",
     "prova": "inédita"
   },
@@ -11253,7 +11253,7 @@
     ],
     "pergunta": "Caso o acusado de uma infração de menor potencial ofensivo não seja localizado no endereço fornecido para fins de citação pessoal no Juizado Especial Criminal, admitir-se-á a citação editalícia para garantir a celeridade processual.",
     "gabarito": "ERRADO",
-    "comentario": "Nos termos do parágrafo único do art. 66 da Lei n. 9.099/1995, o JECrim não admite citação por edital. Caso o acusado não seja encontrado para a citação pessoal, o juiz remeterá as peças existentes ao Juízo comum para adoção do procedimento ordinário ou sumário previsto em lei.",
+    "comentario": "Nos termos do art. 66, parágrafo único, da Lei nº 9.099/1995, o JECRIM não admite citação por edital. Não encontrado o acusado para ser citado pessoalmente, o juiz encaminhará as peças existentes ao Juízo Comum para adoção do procedimento sumário previsto em lei (art. 538 do CPP).",
     "id": "4f80000e-3abe-4c48-9b0d-8bb369e24ae5",
     "prova": "inédita"
   },
