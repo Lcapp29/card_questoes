@@ -13568,5 +13568,547 @@
     "comentario": "Primeiro, o texto trata de diretrizes de vigilância (surveillance policies), e não de política partidária (municipal politics). Segundo, dizer que sem transparência a confiança provavelmente será comprometida não significa que com transparência a confiança será inevitavelmente recuperada. Terceiro, o texto nunca afirma que os registros históricos deixarão de ser necessários.",
     "id": "3a4abeb6-b405-49f3-9498-b66f65df5757",
     "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)",
+      "LÍNGUA PORTUGUESA - Crase e Pontuação",
+      "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual"
+    ],
+    "pergunta": "Trecho final do texto:\nTodas as minhas liberdades legais acabam sendo, na prática, tão estreitamente dependentes de propriedade como eram as liberdades dos meus antepassados medievais. Os ricos podem comprar vastas quantidades de liberdade; os pobres precisam se virar sem ela, muito embora, por lei e teoricamente, eles tenham tanto direito à mesma quantidade de liberdade quanto têm os ricos.\n\nDada a relação de contraste estabelecida entre as duas primeiras orações do último período do texto, seria coerente e gramaticalmente correto inserir, entre vírgulas, a expressão <i>não obstante</i> logo após “pobres”.",
+    "gabarito": "CERTO",
+    "comentario": "Entre as duas primeiras orações (“Os ricos podem comprar vastas quantidades de liberdade; os pobres precisam se virar sem ela”), há relação semântica de oposição/contraste. A locução conjuntiva adversativa “não obstante” (equivalente a “todavia”, “contudo”, “entretanto”) preserva o sentido de contraste e, quando deslocada para o interior da oração logo após o sujeito (“os pobres”), deve ser isolada por vírgulas.",
+    "id": "edde6ec5-bafa-4692-9f2b-eecb400885cd",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+      "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)",
+      "LÍNGUA PORTUGUESA - Morfologia (Classes de palavras, verbos e pronomes)"
+    ],
+    "pergunta": "Segundo parágrafo do texto:\nMas vejamos o que acontece se eu tento fazer uso da minha liberdade legal. Não sendo um servo, eu resolvo parar de trabalhar; como resultado, começo a passar fome na próxima segunda-feira. Não sendo ligado à terra, eu opto por viver em Grosvenor Square e Taormina; infelizmente, o aluguel da minha casa em Londres equivale ao quíntuplo da minha renda anual. Não sendo submetido às perseguições de intrometidos eclesiásticos, eu decido que seria agradável levar uma jovem ao hotel Savoy para desfrutarmos de um jantar; mas não tenho roupas adequadas, e acabo gastando mais no entretenimento da minha noite do que consigo ganhar em uma semana.\n\nNo segundo parágrafo, as orações “Não sendo um servo” (segundo período), “Não sendo ligado à terra” (terceiro período) e “Não sendo submetido às perseguições de intrometidos eclesiásticos” (quarto período) expressam circunstância de concessão nos respectivos períodos em que aparecem.",
+    "gabarito": "ERRADO",
+    "comentario": "As três orações reduzidas de gerúndio expressam relação de causa (ou condição), e não de concessão: é por não ser servo, não ser ligado à terra e não ser submetido a perseguições eclesiásticas (“já que não sou...” / “como não sou...”) que o narrador toma as decisões descritas na sequência.",
+    "id": "e984a83e-adb7-4498-9907-40eb29037a81",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+      "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+      "LÍNGUA PORTUGUESA - Morfologia (Classes de palavras, verbos e pronomes)"
+    ],
+    "pergunta": "Início do primeiro parágrafo do texto:\n“A liberdade medieval”, disse o historiador Lord Acton, “difere da moderna nisto: a primeira depende de propriedade”. Mas a diferença é certamente uma diferença apenas em grau, não em espécie.\n\nNo segundo período do primeiro parágrafo, o emprego do vocábulo “certamente” evidencia que o autor do texto concorda com a opinião do historiador Lord Acton reproduzida no primeiro período, considerando-a indubitável.",
+    "gabarito": "ERRADO",
+    "comentario": "A conjunção adversativa “Mas” no início do segundo período introduz uma ressalva/contraposição à tese de Lord Acton (segundo a qual apenas a liberdade medieval dependeria de propriedade). O advérbio “certamente” reforça a própria tese do autor de que a diferença entre as duas liberdades é apenas de grau, e não de natureza (espécie).",
+    "id": "1f3bc62e-3f7d-4447-a8e9-33b3af7c377e",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Morfologia (Classes de palavras, verbos e pronomes)",
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "Trechos do texto:\n(1º parágrafo, 5º período): Fora, é verdade, estou legalmente livre para trabalhar ou não trabalhar, como eu bem escolher, porque não sou um servo.\n(3º parágrafo, 1º período): Todas as minhas liberdades legais acabam sendo, na prática, tão estreitamente dependentes de propriedade como eram as liberdades dos meus antepassados medievais.\n\nO vocábulo “como” apresenta o mesmo valor semântico no trecho “como eu bem escolher” (quinto período do primeiro parágrafo) e no trecho “como eram as liberdades dos meus antepassados medievais” (primeiro período do terceiro parágrafo).",
+    "gabarito": "ERRADO",
+    "comentario": "Em “como eu bem escolher”, o termo “como” tem valor conformativo (conforme/segundo eu bem escolher) ou modal. Já em “tão estreitamente dependentes de propriedade como eram as liberdades...”, forma a estrutura correlativa “tão... como”, assumindo valor comparativo de igualdade.",
+    "id": "ee4641b0-b60a-4961-9156-42e4ab213f9f",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Reescrita de frases e parágrafos do texto",
+      "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
+    ],
+    "pergunta": "Primeiro período do texto:\n“A liberdade medieval”, disse o historiador Lord Acton, “difere da moderna nisto: a primeira depende de propriedade”.\n\nSem prejuízo da correção gramatical e dos sentidos originais do texto, o vocábulo ‘difere’ (primeiro período do texto) poderia ser substituído por <b>diferencia-se</b>.",
+    "gabarito": "CERTO",
+    "comentario": "Os verbos “diferir” (no sentido de ser diferente, distinguir-se) e “diferenciar-se” (pronominal, com o mesmo sentido) são sinônimos no contexto e compartilham a mesma regência com a preposição “de” (“difere da moderna” / “diferencia-se da moderna”), mantendo a correção gramatical e o sentido original.",
+    "id": "51356138-26c3-485e-b1df-f2fdac525417",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Morfologia (Classes de palavras, verbos e pronomes)",
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "Último período do segundo parágrafo do texto:\nNão sendo submetido às perseguições de intrometidos eclesiásticos, eu decido que seria agradável levar uma jovem ao hotel Savoy para desfrutarmos de um jantar; mas não tenho roupas adequadas, e acabo gastando mais no entretenimento da minha noite do que consigo ganhar em uma semana.\n\nAo empregar a primeira pessoa do plural em “desfrutarmos” (último período do segundo parágrafo), o autor se aproxima do leitor do texto, incluindo-o, ainda que de modo indireto, na ação expressa por esse vocábulo.",
+    "gabarito": "ERRADO",
+    "comentario": "A forma verbal flexionada na primeira pessoa do plural “desfrutarmos” refere-se exclusivamente ao narrador-personagem (“eu”) e à “jovem” que ele pretende levar ao hotel Savoy, sem incluir o leitor na ação.",
+    "id": "66e119a0-dcf0-4d30-bdbc-cfc9cfb8ae24",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Correspondência oficial (Manual de Redação)",
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "De: Fulano de Tal\nAssunto: Alteração do horário das reuniões mensais de alinhamento\n\nPrezados colegas,\n\nComunico a todos a alteração do horário de realização de nossas reuniões mensais de alinhamento: a partir deste mês, elas ocorrerão às 14 horas, e não mais às 15 horas.\n\nAbraços,\n\nFulano de Tal\nCoordenador\n(61)XXXX-XXXX\n\nConsiderando que o texto precedente seja um <i>email</i> profissional enviado por um coordenador aos colaboradores hierarquicamente subordinados a ele em determinado órgão público, julgue o próximo item, com base no Manual de Redação da Presidência da República.\n\nO campo “Assunto”, diferentemente do fecho e da assinatura, está em conformidade com o disposto no referido manual acerca do uso de <i>email</i> como comunicação oficial.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o Manual de Redação da Presidência da República (MRPR), o campo “Assunto” deve ser preenchido de forma clara, concisa e específica, resumindo o conteúdo da mensagem (como ocorre no exemplo). Por outro lado, o fecho “Abraços,” é informal e diverge do padrão oficial (“Atenciosamente,” para destinatários de hierarquia igual ou inferior), e a assinatura deve informar também a unidade/órgão e o endereço ou identificação institucional completa.",
+    "id": "cf5f9dbd-07f2-4753-9cc4-dabc17466279",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual",
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "O afrouxamento da severidade penal no decorrer dos últimos séculos, fenômeno bem conhecido dos historiadores do direito, foi visto, durante muito tempo, de forma geral, como se fosse fenômeno quantitativo: menos sofrimento, mais suavidade, mais respeito e “humanidade”. Na verdade, tais modificações se fazem concomitantes ao deslocamento do objeto da ação punitiva. Redução de intensidade? Talvez. Mudança de objetivo, certamente.\nSe não é mais ao corpo que se dirige a punição, em suas formas mais duras, sobre o que, então, se exerce? A resposta dos teóricos é simples, quase evidente. Dir-se-ia inscrita na própria indagação. Pois não é mais o corpo, é a alma. À expiação que tripudia sobre o corpo deve suceder um castigo que atue, profundamente, sobre o coração, o intelecto, a vontade, as disposições.\n\nNas relações coesivas do último período, o termo “castigo” substitui, por sinonímia, o vocábulo “expiação”.",
+    "gabarito": "CERTO",
+    "comentario": "Na progressão textual do último período, “castigo” e “expiação” pertencem ao mesmo campo semântico (ambos designam a sanção/punição imposta ao condenado), evitando a repetição lexical por meio de substituição por sinonímia, diferenciando-se apenas pelos modificadores que especificam o objeto de cada punição (o corpo versus a alma).",
+    "id": "14b775dc-2354-4faa-a77b-45a9f6d8428f",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+      "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual"
+    ],
+    "pergunta": "O afrouxamento da severidade penal no decorrer dos últimos séculos, fenômeno bem conhecido dos historiadores do direito, foi visto, durante muito tempo, de forma geral, como se fosse fenômeno quantitativo: menos sofrimento, mais suavidade, mais respeito e “humanidade”. Na verdade, tais modificações se fazem concomitantes ao deslocamento do objeto da ação punitiva. Redução de intensidade? Talvez. Mudança de objetivo, certamente.\nSe não é mais ao corpo que se dirige a punição, em suas formas mais duras, sobre o que, então, se exerce? A resposta dos teóricos é simples, quase evidente. Dir-se-ia inscrita na própria indagação. Pois não é mais o corpo, é a alma. À expiação que tripudia sobre o corpo deve suceder um castigo que atue, profundamente, sobre o coração, o intelecto, a vontade, as disposições.\n\nPor meio de diferentes recursos linguísticos, o autor do texto expressa dúvida em relação à redução da intensidade da severidade penal no decorrer dos últimos séculos e ao caráter humanitário atribuído ao afrouxamento dessa severidade.",
+    "gabarito": "CERTO",
+    "comentario": "A dúvida sobre a redução da intensidade punitiva manifesta-se na pergunta retórica seguida do advérbio de dúvida (“Redução de intensidade? Talvez.”), enquanto o questionamento ao caráter humanitário é marcado pelo emprego de aspas irônicas/ressalvas em “humanidade” e pela contraposição introduzida por “como se fosse... Na verdade”.",
+    "id": "d5a30a91-b870-4519-9d53-327420d3a759",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Compreensão e interpretação de textos",
+      "LÍNGUA PORTUGUESA - Ortografia oficial e Coesão textual"
+    ],
+    "pergunta": "O afrouxamento da severidade penal no decorrer dos últimos séculos, fenômeno bem conhecido dos historiadores do direito, foi visto, durante muito tempo, de forma geral, como se fosse fenômeno quantitativo: menos sofrimento, mais suavidade, mais respeito e “humanidade”. Na verdade, tais modificações se fazem concomitantes ao deslocamento do objeto da ação punitiva. Redução de intensidade? Talvez. Mudança de objetivo, certamente.\nSe não é mais ao corpo que se dirige a punição, em suas formas mais duras, sobre o que, então, se exerce? A resposta dos teóricos é simples, quase evidente. Dir-se-ia inscrita na própria indagação. Pois não é mais o corpo, é a alma. À expiação que tripudia sobre o corpo deve suceder um castigo que atue, profundamente, sobre o coração, o intelecto, a vontade, as disposições.\n\nO deslocamento mencionado pelo autor no primeiro parágrafo é explicitado no segundo parágrafo, na resposta que, segundo ele, está “inscrita na própria indagação”.",
+    "gabarito": "CERTO",
+    "comentario": "No primeiro parágrafo, o autor menciona o “deslocamento do objeto da ação punitiva”. No segundo parágrafo, questiona sobre o que a punição se exerce se não é mais sobre o corpo, explicando que a resposta está na própria pergunta e a explicita em seguida: “Pois não é mais o corpo, é a alma”.",
+    "id": "a58fa533-3ab4-4bd6-ac96-34c3c831655e",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
+    ],
+    "pergunta": "O afrouxamento da severidade penal no decorrer dos últimos séculos, fenômeno bem conhecido dos historiadores do direito, foi visto, durante muito tempo, de forma geral, como se fosse fenômeno quantitativo: menos sofrimento, mais suavidade, mais respeito e “humanidade”. Na verdade, tais modificações se fazem concomitantes ao deslocamento do objeto da ação punitiva. Redução de intensidade? Talvez. Mudança de objetivo, certamente.\nSe não é mais ao corpo que se dirige a punição, em suas formas mais duras, sobre o que, então, se exerce? A resposta dos teóricos é simples, quase evidente. Dir-se-ia inscrita na própria indagação. Pois não é mais o corpo, é a alma. À expiação que tripudia sobre o corpo deve suceder um castigo que atue, profundamente, sobre o coração, o intelecto, a vontade, as disposições.\n\nNo último período do texto, o termo “castigo” é o núcleo do sujeito da oração expressa pela forma verbal “deve suceder”.",
+    "gabarito": "CERTO",
+    "comentario": "A oração está em ordem indireta. Colocando-a na ordem direta, obtém-se: “Um castigo que atue, profundamente, sobre o coração, o intelecto, a vontade, as disposições deve suceder à expiação que tripudia sobre o corpo”. Portanto, “um castigo...” é o sujeito da locução verbal “deve suceder”, tendo “castigo” como núcleo.",
+    "id": "5ab98d62-d571-4d45-b88f-0053e67d1f25",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA PORTUGUESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA PORTUGUESA - Sintaxe (Análise sintática, concordância e regência)"
+    ],
+    "pergunta": "O afrouxamento da severidade penal no decorrer dos últimos séculos, fenômeno bem conhecido dos historiadores do direito, foi visto, durante muito tempo, de forma geral, como se fosse fenômeno quantitativo: menos sofrimento, mais suavidade, mais respeito e “humanidade”. Na verdade, tais modificações se fazem concomitantes ao deslocamento do objeto da ação punitiva. Redução de intensidade? Talvez. Mudança de objetivo, certamente.\nSe não é mais ao corpo que se dirige a punição, em suas formas mais duras, sobre o que, então, se exerce? A resposta dos teóricos é simples, quase evidente. Dir-se-ia inscrita na própria indagação. Pois não é mais o corpo, é a alma. À expiação que tripudia sobre o corpo deve suceder um castigo que atue, profundamente, sobre o coração, o intelecto, a vontade, as disposições.\n\nNo primeiro período do segundo parágrafo, a flexão da forma verbal “se exerce” na terceira pessoa do singular justifica-se por sua concordância com o termo “corpo”, que é o referente do sujeito elíptico da oração em que a referida forma verbal ocorre.",
+    "gabarito": "ERRADO",
+    "comentario": "Na oração “sobre o que, então, [a punição] se exerce?”, o sujeito elíptico (oculto) da forma verbal “se exerce” é “a punição” (presente na oração anterior: “a que se dirige a punição”), e não o termo “corpo”.",
+    "id": "71348f7b-4fe7-4228-af8e-f42caf6d3ce3",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "RACIOCÍNIO LÓGICO-MATEMÁTICO"
+    ],
+    "topicos_edital": [
+      "RACIOCÍNIO LÓGICO-MATEMÁTICO - Contagem, probabilidade e estatística"
+    ],
+    "pergunta": "Considere que, em sede de juízo de admissibilidade pela autoridade competente, o pedido de livramento condicional somente seja deferido caso o condenado cumpra três requisitos: não ser reincidente em crime doloso, ter bons antecedentes e ter cumprido mais de um terço da pena. Para avaliação da possibilidade de livramento condicional, um levantamento realizado entre os 300 condenados cumprindo pena em certa unidade prisional revelou que:\n• 220 condenados não são reincidentes em crime doloso;\n• 180 têm bons antecedentes;\n• 160 cumpriram mais de um terço da pena;\n• 170 não são reincidentes em crime doloso e têm bons antecedentes;\n• 150 não são reincidentes em crime doloso e cumpriram mais de um terço da pena;\n• 130 têm bons antecedentes e cumpriram mais de um terço da pena.\n\nAs informações fornecidas são suficientes para se concluir que no momento do levantamento todos os condenados cumpriam pelo menos um dos três requisitos mencionados.",
+    "gabarito": "ERRADO",
+    "comentario": "Sejam A (não reincidentes = 220), B (bons antecedentes = 180), C (> 1/3 da pena = 160) e x = |A ∩ B ∩ C|. Pelo princípio da inclusão-exclusão, |A ∪ B ∪ C| = 220 + 180 + 160 - 170 - 150 - 130 + x = 110 + x. Como x ≤ |B ∩ C| = 130 (e x ≥ 120 para que não haja regiões negativas), a união tem no máximo 110 + 130 = 240 condenados. Logo, entre 60 e 70 dos 300 condenados não cumpriam nenhum dos três requisitos.",
+    "id": "5f48fa24-0fba-4d05-ba4c-341b1d053e97",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "RACIOCÍNIO LÓGICO-MATEMÁTICO"
+    ],
+    "topicos_edital": [
+      "RACIOCÍNIO LÓGICO-MATEMÁTICO - Contagem, probabilidade e estatística"
+    ],
+    "pergunta": "Considere que, em sede de juízo de admissibilidade pela autoridade competente, o pedido de livramento condicional somente seja deferido caso o condenado cumpra três requisitos: não ser reincidente em crime doloso, ter bons antecedentes e ter cumprido mais de um terço da pena. Para avaliação da possibilidade de livramento condicional, um levantamento realizado entre os 300 condenados cumprindo pena em certa unidade prisional revelou que:\n• 220 condenados não são reincidentes em crime doloso;\n• 180 têm bons antecedentes;\n• 160 cumpriram mais de um terço da pena;\n• 170 não são reincidentes em crime doloso e têm bons antecedentes;\n• 150 não são reincidentes em crime doloso e cumpriram mais de um terço da pena;\n• 130 têm bons antecedentes e cumpriram mais de um terço da pena.\n\nSelecionando-se ao acaso um dos condenados da unidade prisional, a probabilidade de que ele seja reincidente em crime doloso ou não tenha bons antecedentes é inferior a 40%.",
+    "gabarito": "ERRADO",
+    "comentario": "Dos 300 condenados, 170 não são reincidentes em crime doloso E têm bons antecedentes simultaneamente. O evento complementar (“ser reincidente em crime doloso OU não ter bons antecedentes”) reúne os demais 300 - 170 = 130 condenados. Assim, a probabilidade é de 130/300 = 13/30 ≈ 43,33%, valor superior a 40%.",
+    "id": "e9fb409e-9a12-485a-ab9f-403965d979f4",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "ÉTICA E CIDADANIA"
+    ],
+    "topicos_edital": [
+      "ÉTICA E CIDADANIA - Lei de Acesso à Informação e Conflito de Interesses (Leis nº 12.527/2011 e nº 12.813/2013)"
+    ],
+    "pergunta": "Com base no disposto no Código de Ética Profissional do Serviço Público — Decreto n.º 1.171/1994 — e na Lei de Conflito de Interesses — Lei n.º 12.813/2013 —, julgue o item a seguir.\n\nNão se submetem ao regime da Lei n.º 12.813/2013 os ocupantes de cargo ou emprego público de natureza especial e os que estiverem em período de afastamento.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos do art. 2º, inciso II, da Lei nº 12.813/2013, submetem-se ao regime da lei os ocupantes de cargos ou empregos de natureza especial. Ademais, o parágrafo único do mesmo artigo determina que os agentes públicos listados submetem-se à lei mesmo que estejam em gozo de licença ou em período de afastamento.",
+    "id": "3f015c3d-de91-4a28-bbc9-a37b6fe67365",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "ÉTICA E CIDADANIA"
+    ],
+    "topicos_edital": [
+      "ÉTICA E CIDADANIA - Lei de Acesso à Informação e Conflito de Interesses (Leis nº 12.527/2011 e nº 12.813/2013)"
+    ],
+    "pergunta": "Com base no disposto no Código de Ética Profissional do Serviço Público — Decreto n.º 1.171/1994 — e na Lei de Conflito de Interesses — Lei n.º 12.813/2013 —, julgue o item a seguir.\n\nCompete à Comissão de Ética Pública atuar em situação de conflito de interesses que envolva diretores de autarquias e fundações públicas.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 8º combinado com o art. 2º, incisos I a IV (especialmente o inciso III), da Lei nº 12.813/2013, compete à Comissão de Ética Pública (CEP) atuar nos casos que envolvam presidentes, vice-presidentes e diretores, ou equivalentes, de autarquias, fundações públicas, empresas públicas ou sociedades de economia mista.",
+    "id": "33081fc6-b370-4865-a107-a77b8f0353be",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "ÉTICA E CIDADANIA"
+    ],
+    "topicos_edital": [
+      "ÉTICA E CIDADANIA - Código de Ética do Servidor Público (Decretos nº 1.171/1994 e nº 6.029/2007)",
+      "ÉTICA E CIDADANIA - Ética, moral e função pública"
+    ],
+    "pergunta": "Com base no disposto no Código de Ética Profissional do Serviço Público — Decreto n.º 1.171/1994 — e na Lei de Conflito de Interesses — Lei n.º 12.813/2013 —, julgue o item a seguir.\n\nSuponha que determinado servidor público, no exercício de suas funções, tenha deixado de utilizar recursos disponíveis de inteligência artificial institucionalmente autorizados. Nessa situação, a conduta praticada pelo servidor público pode configurar violação ao Código de Ética Profissional do Serviço Público.",
+    "gabarito": "CERTO",
+    "comentario": "De acordo com o Decreto nº 1.171/1994 (Anexo, Seção III, inciso XV, alínea “e”), é vedado ao servidor público “deixar de utilizar os avanços técnicos e científicos ao seu alcance ou do seu conhecimento para atendimento do seu mister”. Recursos de IA institucionalmente autorizados enquadram-se nesses avanços técnicos e científicos.",
+    "id": "9b524c8b-5398-4dde-850f-ded86ec1f0cd",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "ÉTICA E CIDADANIA"
+    ],
+    "topicos_edital": [
+      "ÉTICA E CIDADANIA - Código de Ética do Servidor Público (Decretos nº 1.171/1994 e nº 6.029/2007)",
+      "ÉTICA E CIDADANIA - Ética, moral e função pública"
+    ],
+    "pergunta": "Com base no disposto no Código de Ética Profissional do Serviço Público — Decreto n.º 1.171/1994 — e na Lei de Conflito de Interesses — Lei n.º 12.813/2013 —, julgue o item a seguir.\n\nA consolidação da moralidade do ato administrativo tem como premissa o equilíbrio entre a legalidade e a finalidade da conduta praticada pelo servidor público.",
+    "gabarito": "CERTO",
+    "comentario": "Reprodução literal do Anexo, Seção I, inciso III, do Decreto nº 1.171/1994: “A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da ideia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo”.",
+    "id": "b12fc226-753c-4cdd-936b-0eb85e211369",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Agentes públicos: Regras Gerais (Lei nº 8.112/1990)"
+    ],
+    "pergunta": "Acerca do regime disciplinar dos servidores públicos federais — Lei n.º 8.112/1990 —, julgue o item que se segue.\n\nA pena de destituição do cargo em comissão é aplicável ao servidor público que praticar, entre outras condutas, insubordinação grave em serviço, circunstância que incompatibiliza o ex-servidor para nova investidura em cargo público federal pelo prazo de 5 anos.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora a insubordinação grave em serviço seja infração sujeita à demissão (art. 132, VI, da Lei nº 8.112/1990) e, portanto, passível de destituição de cargo em comissão (art. 135), a incompatibilização para nova investidura em cargo público federal pelo prazo de 5 anos aplica-se apenas à demissão ou destituição de cargo em comissão por infringência ao art. 117, incisos IX e XI (art. 137, caput), não alcançando a insubordinação grave.",
+    "id": "7c321505-811c-4fa2-8958-9cb5303e6e0f",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Agentes públicos: Regras Gerais (Lei nº 8.112/1990)"
+    ],
+    "pergunta": "Acerca do regime disciplinar dos servidores públicos federais — Lei n.º 8.112/1990 —, julgue o item que se segue.\n\nNo âmbito da Lei n.º 8.112/1990, as ações para a apuração de infrações disciplinares praticadas por servidores públicos federais puníveis com demissão, suspensão ou cassação de aposentadoria prescrevem em 5 anos, iniciando-se a contagem do prazo a partir da data de cometimento do ilícito.",
+    "gabarito": "ERRADO",
+    "comentario": "Há dois erros com base no art. 142 da Lei nº 8.112/1990: (1) a ação disciplinar quanto às infrações puníveis com suspensão prescreve em 2 anos (inciso II), e não em 5 anos (inciso I); (2) o prazo de prescrição começa a correr da data em que o fato se tornou conhecido (§ 1º), e não da data do cometimento do ilícito.",
+    "id": "e51c03b3-0f61-4d7e-9172-360428c07b55",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Sistemas operacionais (Windows)",
+      "INFORMÁTICA - Segurança da informação (malwares, antivírus, firewall, VPN)"
+    ],
+    "pergunta": "Julgue o próximo item, relativo a ambiente Windows, segurança da informação e redes de computadores.\n\nNo <i>backup</i> incremental, somente os dados modificados desde o último <i>backup</i> são copiados; essa estratégia de <i>backup</i> é mais rápida que a do <i>backup</i> diferencial, na qual são copiados somente os dados recém-adicionados e alterados desde o último <i>backup</i> completo.",
+    "gabarito": "CERTO",
+    "comentario": "O <i>backup</i> incremental copia apenas os dados criados ou alterados desde o último <i>backup</i> (seja completo ou incremental) e desmarca o atributo de arquivamento, tornando a cópia mais rápida por envolver menor volume de dados. Já o <i>backup</i> diferencial copia todos os dados modificados ou adicionados desde o último <i>backup</i> completo, acumulando maior volume ao longo do tempo.",
+    "id": "0c75b8df-a893-41be-8cf4-be86af1ca309",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Segurança da informação (malwares, antivírus, firewall, VPN)"
+    ],
+    "pergunta": "Julgue o próximo item, relativo a ambiente Windows, segurança da informação e redes de computadores.\n\nO <i>firewall</i> é mais eficaz que um antivírus para a proteção contra cavalos de troia e <i>ransomware</i>, pois cada pacote de dados que trafega na rede é analisado pelo <i>firewall</i>, de modo a proteger o computador contra <i>softwares</i> maliciosos.",
+    "gabarito": "ERRADO",
+    "comentario": "O <i>firewall</i> atua como barreira de controle de tráfego de rede (filtrando pacotes, portas e conexões conforme regras estabelecidas), mas não realiza varredura nem remoção de códigos maliciosos armazenados ou executados no sistema (como cavalos de troia e <i>ransomware</i>), função típica de soluções antivírus/antimalware.",
+    "id": "836ed3d7-1dd9-40a4-8b97-59be89e43011",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Segurança da informação (malwares, antivírus, firewall, VPN)",
+      "INFORMÁTICA - Internet e Ferramentas de navegação"
+    ],
+    "pergunta": "Julgue o próximo item, relativo a ambiente Windows, segurança da informação e redes de computadores.\n\nNo Google Chrome, a verificação das credenciais do usuário consiste no processo de descriptografia da credencial, que, em seguida, é enviada ao Google para comparação com uma lista armazenada contendo dados que foram violados.",
+    "gabarito": "ERRADO",
+    "comentario": "No recurso de verificação de senhas do Google Chrome, as credenciais nunca são descriptografadas nem enviadas em texto claro ao servidor. O navegador gera um resumo criptográfico (<i>hash</i>) e envia apenas um prefixo truncado/criptografado ao Google, recebendo de volta registros correspondentes para fazer a comparação localmente no dispositivo do usuário.",
+    "id": "25de939b-108b-4ae8-8355-eea26fd824bd",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Sistemas operacionais (Windows)"
+    ],
+    "pergunta": "Considere o conteúdo do diretório Meus Documentos de um computador com Windows 11, consistindo de três pastas [Inquerito A, Investigacao B e Processo C] e dois arquivos [Arquivo01 e Arquivo02].\n\nNesse caso, para excluir os dois arquivos, mantendo-se as três pastas no diretório, é suficiente selecionar Meus Documentos e teclar Del.",
+    "gabarito": "ERRADO",
+    "comentario": "Selecionar a pasta pai (Meus Documentos) e pressionar a tecla Del exclui o diretório inteiro e todo o seu conteúdo (incluindo as três subpastas e os dois arquivos). Para excluir apenas os dois arquivos, é necessário acessar o diretório e selecionar somente Arquivo01 e Arquivo02 antes de pressionar Del.",
+    "id": "a5fc1249-9847-4404-b551-1bbcf74f596e",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Segurança da informação (malwares, antivírus, firewall, VPN)",
+      "INFORMÁTICA - Sistemas operacionais (Windows)"
+    ],
+    "pergunta": "Julgue o próximo item, relativo a ambiente Windows, segurança da informação e redes de computadores.\n\nAinda que aplicativos potencialmente indesejados (PUA) não sejam tecnicamente considerados vírus, o Microsoft Defender Antivirus detecta esses aplicativos e permite que se bloqueie qualquer tentativa de baixá-los, movê-los, executá-los ou instalá-los.",
+    "gabarito": "CERTO",
+    "comentario": "O Microsoft Defender Antivirus possui recurso nativo de proteção contra aplicativos potencialmente indesejados (PUA — <i>Potentially Unwanted Applications</i>), permitindo detectar e bloquear tentativas de download, movimentação, execução ou instalação desses programas no Windows, ainda que não sejam classificados tecnicamente como vírus.",
+    "id": "d8b989d3-c92e-4736-a472-b6e019b42d31",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Sistemas operacionais (Windows)"
+    ],
+    "pergunta": "Julgue o próximo item, relativo a ambiente Windows, segurança da informação e redes de computadores.\n\nA funcionalidade Desfragmentar e Otimizar Unidades do Windows 11 permite configurar a memória virtual do computador para melhorar o seu desempenho, ou seja, permite otimizar o espaço em disco rígido e aumentar a disponibilidade da RAM instalada no computador.",
+    "gabarito": "ERRADO",
+    "comentario": "A ferramenta Desfragmentar e Otimizar Unidades reorganiza dados fragmentados em discos rígidos (HDD) e executa o comando TRIM em unidades SSD para melhorar o desempenho de leitura e gravação. Ela não configura a memória virtual (arquivo de paginação, ajustado nas Configurações Avançadas do Sistema) nem aumenta a capacidade de memória RAM física instalada.",
+    "id": "66a5a12b-bf80-45bd-a66c-3e1514338aa5",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "INFORMÁTICA"
+    ],
+    "topicos_edital": [
+      "INFORMÁTICA - Internet e Ferramentas de navegação",
+      "INFORMÁTICA - Segurança da informação (malwares, antivírus, firewall, VPN)"
+    ],
+    "pergunta": "Julgue o próximo item, relativo a ambiente Windows, segurança da informação e redes de computadores.\n\nO Microsoft Defender SmartScreen permite que, utilizando-se o Microsoft Edge, se navegue em <i>sites</i> na Internet com mais segurança: ele alerta o usuário sobre páginas da <i>web</i> suspeitas e verifica uma lista dinâmica de <i>sites</i> de <i>phishing</i> e <i>software</i> malicioso previamente relatados.",
+    "gabarito": "CERTO",
+    "comentario": "O Microsoft Defender SmartScreen é integrado ao Microsoft Edge e protege o usuário contra ameaças na navegação, analisando páginas visitadas e downloads por meio de listas dinâmicas e reputação para alertar e bloquear <i>sites</i> suspeitos de <i>phishing</i> e distribuição de <i>softwares</i> maliciosos.",
+    "id": "ab151e24-b8a7-4275-bbfc-9169a8b5c872",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Direitos e deveres fundamentais (Art. 5º)",
+      "DIREITO CONSTITUCIONAL - Organização Político-Administrativa da União"
+    ],
+    "pergunta": "Julgue o item seguinte com base na Constituição Federal de 1988 (CF) e na jurisprudência dos tribunais superiores.\n\nA vedação constitucional à acumulação de cargos públicos é afastada na hipótese de um dos vínculos estatutários ter sido estabelecido anteriormente à promulgação da CF, ainda que haja incompatibilidade de horários.",
+    "gabarito": "ERRADO",
+    "comentario": "A regra geral do art. 37, XVI, da CF/1988 proíbe a acumulação remunerada de cargos públicos, exigindo sempre a compatibilidade de horários nas hipóteses excepcionais permitidas. Conforme entendimento pacífico do STF, não há direito adquirido a regime jurídico anterior à CF/1988 que dispense o requisito constitucional da compatibilidade de horários.",
+    "id": "1a685333-557a-4a3a-b48a-87c86f7b0b21",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Direitos e deveres fundamentais (Art. 5º)"
+    ],
+    "pergunta": "Julgue o item seguinte com base na Constituição Federal de 1988 (CF) e na jurisprudência dos tribunais superiores.\n\nÉ assegurado ao preso o direito à identificação dos responsáveis por sua prisão, exceto quando esta ocorrer no âmbito de operação sigilosa autorizada por autoridade competente.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 5º, inciso LXIV, da CF/1988, “o preso tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial”, sem qualquer ressalva constitucional para operações sigilosas.",
+    "id": "9a719311-c1e5-475b-96dd-50407fc8fb2f",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Poder constituinte"
+    ],
+    "pergunta": "Julgue o item seguinte com base na Constituição Federal de 1988 (CF) e na jurisprudência dos tribunais superiores.\n\nAs normas constitucionais de eficácia plena e de eficácia contida têm aplicabilidade imediata, são irrevogáveis e não admitem restrições por normas infraconstitucionais.",
+    "gabarito": "ERRADO",
+    "comentario": "Tanto as normas de eficácia plena quanto as de eficácia contida têm aplicabilidade direta e imediata desde a entrada em vigor da Constituição; contudo, apenas as de eficácia plena não admitem restrição, enquanto as normas de eficácia contida (ou restringível) permitem que legislação infraconstitucional reduza ou restrinja o seu alcance.",
+    "id": "b83020d0-ea38-4b6a-9f24-e5a06c7e9c73",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Organização Político-Administrativa da União"
+    ],
+    "pergunta": "Julgue o item seguinte com base na Constituição Federal de 1988 (CF) e na jurisprudência dos tribunais superiores.\n\nA CF assegura aos entes federativos autonomia política e administrativa, sendo vedado à União intervir nos estados ou no Distrito Federal, exceto nas hipóteses taxativamente previstas no texto constitucional.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme os arts. 18 e 34 da CF/1988, a organização político-administrativa da República compreende a União, os estados, o Distrito Federal e os municípios, todos autônomos, sendo a intervenção federal medida excepcionalíssima, admitida apenas nos casos taxativos elencados no art. 34 da Constituição.",
+    "id": "e68bb778-0d99-4807-9212-6a6b04803159",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Poder Executivo e Poder Legislativo"
+    ],
+    "pergunta": "Com base nas disposições da CF e no entendimento do STF, julgue o item que se segue.\n\nO Senado Federal possui competência exclusiva para sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar, exercendo tal controle diretamente, sem necessidade de manifestação da Câmara dos Deputados.",
+    "gabarito": "ERRADO",
+    "comentario": "Nos termos do art. 49, inciso V, da CF/1988, a competência exclusiva para sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar (ou dos limites de delegação legislativa) pertence ao Congresso Nacional (atuação conjunta da Câmara dos Deputados e do Senado Federal), e não apenas ao Senado Federal.",
+    "id": "c14d7d99-cc46-4691-b232-952ddcd9e4de",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Poder Executivo e Poder Legislativo"
+    ],
+    "pergunta": "Com base nas disposições da CF e no entendimento do STF, julgue o item que se segue.\n\nCompete privativamente ao presidente da República manter relações com Estados estrangeiros, celebrar tratados internacionais sujeitos a referendo do Congresso Nacional, bem como exercer o comando supremo das Forças Armadas.",
+    "gabarito": "CERTO",
+    "comentario": "Trata-se de competências privativas do presidente da República expressamente previstas no art. 84 da CF/1988: manter relações com Estados estrangeiros (inciso VII), celebrar tratados, convenções e atos internacionais, sujeitos a referendo do Congresso Nacional (inciso VIII), e exercer o comando supremo das Forças Armadas (inciso XIII).",
+    "id": "5b98ca9f-b3c9-4e4a-87fd-e86a15451199",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO CONSTITUCIONAL"
+    ],
+    "topicos_edital": [
+      "DIREITO CONSTITUCIONAL - Defesa do Estado e instituições democráticas (Segurança Pública)"
+    ],
+    "pergunta": "Com base nas disposições da CF e no entendimento do STF, julgue o item que se segue.\n\nA Polícia Federal, órgão permanente, organizado e mantido pela União e vinculado ao Ministério da Justiça e Segurança Pública, tem como atribuição o exercício, com exclusividade, das funções de polícia judiciária da União.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme o art. 144, § 1º e inciso IV, da CF/1988, a Polícia Federal, instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira (integrante do Ministério da Justiça e Segurança Pública), destina-se a exercer, com exclusividade, as funções de polícia judiciária da União.",
+    "id": "6f488fc7-7413-436d-ae9a-57e8486e2a75",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Agentes públicos: Regras Gerais (Lei nº 8.112/1990)",
+      "DIREITO ADMINISTRATIVO - Organização administrativa"
+    ],
+    "pergunta": "Acerca de organização administrativa e agentes públicos, julgue o item a seguir.\n\nHá possibilidade de redistribuição, de ofício, de cargo efetivo ocupado, com vistas ao ajustamento de lotação e força de trabalho às necessidades do serviço.",
+    "gabarito": "CERTO",
+    "comentario": "De acordo com o art. 37, caput e inciso II, da Lei nº 8.112/1990, a redistribuição é o deslocamento de cargo de provimento efetivo, ocupado ou vago no âmbito do quadro geral de pessoal, para outro órgão ou entidade do mesmo Poder, podendo ocorrer de ofício para ajustamento de lotação e da força de trabalho às necessidades dos serviços.",
+    "id": "e29f2fda-ca82-40bb-951d-8f52ede14f29",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Organização administrativa",
+      "DIREITO ADMINISTRATIVO - Licitações e Contratos (Lei nº 14.133/2021)"
+    ],
+    "pergunta": "Acerca de organização administrativa e agentes públicos, julgue o item a seguir.\n\nComo a instituição de empresa pública depende de autorização por lei específica, não há necessidade de novo ato legislativo para a criação de subsidiárias.",
+    "gabarito": "ERRADO",
+    "comentario": "Embora a instituição de empresa pública dependa de lei específica (art. 37, XIX, da CF/1988), o art. 37, inciso XX, exige autorização legislativa, em cada caso, para a criação de subsidiárias dessas entidades. Ainda que o STF admita autorização legislativa genérica na própria lei que instituiu a empresa-mãe (ADI 1.649), a autorização por lei para a empresa pública não dispensa a necessidade de previsão/autorização legislativa para criar subsidiárias.",
+    "id": "3b647afd-cff6-4ea0-96be-d9b569689fd9",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Poderes administrativos"
+    ],
+    "pergunta": "Julgue o seguinte item, relativo a poderes administrativos, regime jurídico-administrativo e controle da administração pública.\n\nA atividade do Estado que limita o exercício dos direitos individuais em benefício do interesse público é considerado poder de polícia.",
+    "gabarito": "CERTO",
+    "comentario": "Conforme a doutrina administrativa e o conceito legal do art. 78 do Código Tributário Nacional, o poder de polícia consiste na atividade da administração pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato em razão de interesse público.",
+    "id": "7817feea-88cd-4186-aab4-9fcf2fbc47e6",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Controle e Responsabilidade civil do Estado"
+    ],
+    "pergunta": "Julgue o seguinte item, relativo a poderes administrativos, regime jurídico-administrativo e controle da administração pública.\n\nAs decisões do Tribunal de Contas da União no controle externo da administração pública que resultem em imputação de débito ou multa têm eficácia de título executivo.",
+    "gabarito": "CERTO",
+    "comentario": "Reprodução direta do art. 71, § 3º, da CF/1988: “As decisões do Tribunal de que resulte imputação de débito ou multa terão eficácia de título executivo”.",
+    "id": "a23f8dcd-b95f-4377-b2a0-59a632baf300",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "DIREITO ADMINISTRATIVO"
+    ],
+    "topicos_edital": [
+      "DIREITO ADMINISTRATIVO - Regime Jurídico-Administrativo e Princípios"
+    ],
+    "pergunta": "Julgue o seguinte item, relativo a poderes administrativos, regime jurídico-administrativo e controle da administração pública.\n\nUma vez que a administração pública somente pode exigir e fazer o que está previsto em lei, os princípios que a regem são também aqueles expressos em lei.",
+    "gabarito": "ERRADO",
+    "comentario": "A administração pública não se rege apenas pelos princípios expressos em lei ou na Constituição (como os do art. 37, caput, da CF — LIMPE), mas também por diversos princípios implícitos reconhecidos pela doutrina e jurisprudência (como supremacia do interesse público, indisponibilidade do interesse público, razoabilidade, proporcionalidade, segurança jurídica e autotutela).",
+    "id": "fab64693-d52c-4f86-9729-8cb7bfb18b21",
+    "prova": "CEBRASPE - PF - 2025"
+  },
+  {
+    "disciplinas": [
+      "ÉTICA E CIDADANIA"
+    ],
+    "topicos_edital": [
+      "ÉTICA E CIDADANIA - Lei de Acesso à Informação e Conflito de Interesses (Leis nº 12.527/2011 e nº 12.813/2013)"
+    ],
+    "pergunta": "Em relação a acesso à informação e proteção de dados, julgue o item que se segue.\n\nO princípio da transparência do setor público veda que um pedido de acesso à informação de órgão público relativa a projeto de pesquisa e desenvolvimento científico ou tecnológico seja negado, ressalvados os projetos de caráter militar.",
+    "gabarito": "ERRADO",
+    "comentario": "Conforme o art. 7º, § 1º, da Lei nº 12.527/2011 (LAI), o acesso à informação não compreende as informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológicos cujo sigilo seja imprescindível à segurança da sociedade e do Estado — critério que independe de o projeto ter caráter militar (art. 23, VII, da LAI).",
+    "id": "c637d1f5-f7ce-448c-93c9-833eca532b8b",
+    "prova": "CEBRASPE - PF - 2025"
   }
 ]
