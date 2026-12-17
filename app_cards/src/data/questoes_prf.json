@@ -13420,5 +13420,153 @@
     "comentario": "A competência para processar e julgar crimes ambientais é, em regra, da Justiça Estadual. Para que ocorra o deslocamento da competência para a Justiça Federal, exige-se a presença de interesse direto da União, de suas autarquias ou empresas públicas, ou a ocorrência de elementos específicos como a transnacionalidade (tráfico internacional) ou a prática em unidades de conservação federais ou parques nacionais.",
     "id": "ea682eb9-552c-4533-9caf-e210a0b75180",
     "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LEGISLAÇÃO DE TRÂNSITO"
+    ],
+    "topicos_edital": [
+      "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+      "LEGISLAÇÃO DE TRÂNSITO - Normas Gerais de Circulação e Conduta"
+    ],
+    "pergunta": "Com base na Resolução CONTRAN nº 909/2022, a fiscalização de trânsito por meio de videomonitoramento restringe-se às infrações de circulação e conduta, exigindo-se que a constatação ocorra em tempo real e que a via esteja previamente sinalizada.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva reproduz fielmente os ditames da Resolução CONTRAN nº 909/2022. O videomonitoramento é ferramenta de fiscalização remota aplicável exclusivamente às normas de circulação e conduta, dependendo de constatação online (tempo real) por autoridade ou agente competente, além da imprescindível sinalização prévia da via informando o uso do sistema tecnológico.",
+    "id": "56c1d8b5-add1-49a7-91d2-d6007cdbf7c6",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LEGISLAÇÃO DE TRÂNSITO"
+    ],
+    "topicos_edital": [
+      "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos",
+      "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro"
+    ],
+    "pergunta": "Conforme a regulamentação do cronotacógrafo, os dados relativos às últimas 24 horas de operação do veículo devem ser mantidos disponíveis para fiscalização pelo prazo regra de 90 dias, o qual é ampliado para 1 ano nos casos em que o veículo envolver-se em acidente.",
+    "gabarito": "CERTO",
+    "comentario": "A questão está correta e cobra os prazos objetivos estipulados pela Resolução CONTRAN nº 938/2022. Os dados registrados referentes às últimas 24 horas de operação possuem prazo de guarda padrão de 90 dias, sendo dilatados para o período de 1 ano se houver registro de acidente envolvendo o veículo fiscalizado.",
+    "id": "5fe34724-58cd-49f4-888b-2949904de207",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LEGISLAÇÃO DE TRÂNSITO"
+    ],
+    "topicos_edital": [
+      "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+      "LEGISLAÇÃO DE TRÂNSITO - Sistema Nacional de Trânsito (SNT)"
+    ],
+    "pergunta": "No âmbito do Sistema de Placas de Identificação Veicular (PIV), compete privativamente aos Departamentos de Trânsito (DETRAN) dos Estados e do Distrito Federal o credenciamento tanto dos fabricantes quanto dos estampadores de placas.",
+    "gabarito": "ERRADO",
+    "comentario": "O erro da questão reside na atribuição da competência sobre os fabricantes. De acordo com a Resolução CONTRAN nº 969/2022, há uma divisão clara de atribuições: cabe à União (por meio do órgão máximo executivo de trânsito) o credenciamento dos fabricantes de PIV, enquanto compete aos DETRANs estaduais e distritais o credenciamento dos estampadores locais.",
+    "id": "ad940f39-e4c5-4eb1-8913-35c4e8fa55e5",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LEGISLAÇÃO DE TRÂNSITO"
+    ],
+    "topicos_edital": [
+      "LEGISLAÇÃO DE TRÂNSITO - Infrações, Penalidades e Medidas Administrativas",
+      "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos"
+    ],
+    "pergunta": "A validade do auto de infração lavrado mediante videomonitoramento independe da indicação da forma de constatação no campo próprio do documento, visto que o registro eletrônico da imagem supre formalidades textuais.",
+    "gabarito": "ERRADO",
+    "comentario": "A assertiva é falsa porque desrespeita requisito formal obrigatório. A autoridade ou o agente que lavrar o auto de infração derivado de fiscalização remota deve indicar expressamente no campo \"observação\" como a infração foi constatada (ex.: videomonitoramento). A ausência dessa formalidade pode acarretar a nulidade do auto de infração por vício procedimental.",
+    "id": "6a9edffd-8446-4759-9b80-6710dc4a442a",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LEGISLAÇÃO DE TRÂNSITO"
+    ],
+    "topicos_edital": [
+      "LEGISLAÇÃO DE TRÂNSITO - Veículos e Registro",
+      "LEGISLAÇÃO DE TRÂNSITO - Resoluções do CONTRAN: Velocidade e Equipamentos"
+    ],
+    "pergunta": "O processo produtivo das Placas de Identificação Veicular (PIV) prevê a substituição do antigo lacre físico por um QR Code, o qual funciona como lacre eletrônico e garante a rastreabilidade e a autenticidade do item junto ao sistema informatizado nacional.",
+    "gabarito": "CERTO",
+    "comentario": "A assertiva está correta e alinhada à Resolução CONTRAN nº 969/2022. O QR Code inserido nas placas PIV atua juridicamente e tecnologicamente como o lacre eletrônico substituto do lacre físico tradicional previsto no CTB, permitindo o controle rigoroso da cadeia produtiva, autenticidade e rastreabilidade por meio de consulta ao sistema informatizado integrado.",
+    "id": "81092ead-0faf-4546-b909-b0b345bb1400",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA INGLESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA INGLESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "While law enforcement agencies increasingly rely on algorithmic risk-assessment tools to allocate patrols, critics contend that such systems seldom yield unbiased outcomes. In a recent audit of municipal surveillance policies, researchers pointed out that predictive software had been fed historical arrest records skewed against marginalized neighborhoods. Consequently, deployments carried out under these models rarely curbed violent crime; rather, they amplified over-policing in already scrutinized districts. Although proponents claim that automated alerts merely assist officers without replacing human judgment, empirical data suggest that personnel seldom override algorithmic recommendations, albeit legally entitled to do so. Unless municipalities enforce strict transparency mandates and have independent experts audit the source code, public trust in digital policing is likely to be compromised.\n\nBased on the text, critics argue that algorithmic risk-assessment tools always generate biased results, which explains why deployments based on such models have completely failed to reduce violent crime.",
+    "gabarito": "ERRADO",
+    "comentario": "O texto afirma que esses sistemas raramente (seldom) produzem resultados imparciais e que as operações raramente (rarely) contiveram o crime violento. Isso não equivale a dizer que sempre (always) geram viés ou que falharam completamente (completely failed).",
+    "id": "c8b63149-d7c7-41e2-8d1e-53c56ab5323a",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA INGLESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA INGLESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "While law enforcement agencies increasingly rely on algorithmic risk-assessment tools to allocate patrols, critics contend that such systems seldom yield unbiased outcomes. In a recent audit of municipal surveillance policies, researchers pointed out that predictive software had been fed historical arrest records skewed against marginalized neighborhoods. Consequently, deployments carried out under these models rarely curbed violent crime; rather, they amplified over-policing in already scrutinized districts. Although proponents claim that automated alerts merely assist officers without replacing human judgment, empirical data suggest that personnel seldom override algorithmic recommendations, albeit legally entitled to do so. Unless municipalities enforce strict transparency mandates and have independent experts audit the source code, public trust in digital policing is likely to be compromised.\n\nIn the audit mentioned in the text, investigators highlighted that the predictive software had received preexisting arrest data already biased against disadvantaged areas.",
+    "gabarito": "CERTO",
+    "comentario": "Researchers pointed out equivale a investigators highlighted; had been fed (passiva: recebeu/foi alimentado com) equivale perfeitamente a had received; e historical arrest records skewed against marginalized neighborhoods corresponde semanticamente a preexisting arrest data already biased against disadvantaged areas.",
+    "id": "c7e89018-62a8-4258-ba97-7d8bd7563224",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA INGLESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA INGLESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "While law enforcement agencies increasingly rely on algorithmic risk-assessment tools to allocate patrols, critics contend that such systems seldom yield unbiased outcomes. In a recent audit of municipal surveillance policies, researchers pointed out that predictive software had been fed historical arrest records skewed against marginalized neighborhoods. Consequently, deployments carried out under these models rarely curbed violent crime; rather, they amplified over-policing in already scrutinized districts. Although proponents claim that automated alerts merely assist officers without replacing human judgment, empirical data suggest that personnel seldom override algorithmic recommendations, albeit legally entitled to do so. Unless municipalities enforce strict transparency mandates and have independent experts audit the source code, public trust in digital policing is likely to be compromised.\n\nDespite having the legal authority to reject automated suggestions, police personnel rarely do so in practice, proving that technology companies force officers to abandon human judgment.",
+    "gabarito": "ERRADO",
+    "comentario": "A primeira parte está correta (seldom override..., albeit legally entitled to do so = embora tenham autoridade legal para rejeitar, raramente o fazem na prática). Porém, a segunda parte extrapola o texto ao afirmar que isso prova que empresas de tecnologia forçam os policiais a abandonar o julgamento humano — essa causa não existe no texto.",
+    "id": "8c15cd44-514b-49fd-ad5a-41ac3b3a2a4b",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA INGLESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA INGLESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "While law enforcement agencies increasingly rely on algorithmic risk-assessment tools to allocate patrols, critics contend that such systems seldom yield unbiased outcomes. In a recent audit of municipal surveillance policies, researchers pointed out that predictive software had been fed historical arrest records skewed against marginalized neighborhoods. Consequently, deployments carried out under these models rarely curbed violent crime; rather, they amplified over-policing in already scrutinized districts. Although proponents claim that automated alerts merely assist officers without replacing human judgment, empirical data suggest that personnel seldom override algorithmic recommendations, albeit legally entitled to do so. Unless municipalities enforce strict transparency mandates and have independent experts audit the source code, public trust in digital policing is likely to be compromised.\n\nIn the third sentence, the pronoun \"they\" refers to \"deployments\", indicating that police allocations guided by predictive models ended up intensifying patrols in neighborhoods that were already under close observation.",
+    "gabarito": "CERTO",
+    "comentario": "Na terceira frase, o sujeito principal da primeira oração é deployments (\"implantações/alocações operacionais\"), retomado por paralelismo pelo pronome they após o ponto e vírgula (rather, they amplified...). Already scrutinized districts foi corretamente parafraseado como neighborhoods that were already under close observation.",
+    "id": "fa1d7b6f-8fb0-44c2-bb28-a55ca5899480",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA INGLESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA INGLESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "While law enforcement agencies increasingly rely on algorithmic risk-assessment tools to allocate patrols, critics contend that such systems seldom yield unbiased outcomes. In a recent audit of municipal surveillance policies, researchers pointed out that predictive software had been fed historical arrest records skewed against marginalized neighborhoods. Consequently, deployments carried out under these models rarely curbed violent crime; rather, they amplified over-policing in already scrutinized districts. Although proponents claim that automated alerts merely assist officers without replacing human judgment, empirical data suggest that personnel seldom override algorithmic recommendations, albeit legally entitled to do so. Unless municipalities enforce strict transparency mandates and have independent experts audit the source code, public trust in digital policing is likely to be compromised.\n\nThe text suggests that public confidence in technology-driven policing faces a probable risk of erosion if municipalities fail to ensure independent source-code audits and strict transparency rules.",
+    "gabarito": "CERTO",
+    "comentario": "Unless A and B, C is likely to be compromised equivale logicamente a: C faces a probable risk of erosion if municipalities fail to ensure A and B. O candidato precisava reconhecer que have independent experts audit significa garantir que especialistas independentes auditem o código, e que is likely to corresponde a probable risk.",
+    "id": "e3be47e3-2a74-4cc9-9695-212c37b488a3",
+    "prova": "inédita"
+  },
+  {
+    "disciplinas": [
+      "LÍNGUA INGLESA"
+    ],
+    "topicos_edital": [
+      "LÍNGUA INGLESA - Compreensão e interpretação de textos"
+    ],
+    "pergunta": "While law enforcement agencies increasingly rely on algorithmic risk-assessment tools to allocate patrols, critics contend that such systems seldom yield unbiased outcomes. In a recent audit of municipal surveillance policies, researchers pointed out that predictive software had been fed historical arrest records skewed against marginalized neighborhoods. Consequently, deployments carried out under these models rarely curbed violent crime; rather, they amplified over-policing in already scrutinized districts. Although proponents claim that automated alerts merely assist officers without replacing human judgment, empirical data suggest that personnel seldom override algorithmic recommendations, albeit legally entitled to do so. Unless municipalities enforce strict transparency mandates and have independent experts audit the source code, public trust in digital policing is likely to be compromised.\n\nIt can be inferred from the text that if municipalities enforce strict transparency mandates, municipal politics will inevitably regain public trust and eliminate the need for historical arrest records.",
+    "gabarito": "ERRADO",
+    "comentario": "Primeiro, o texto trata de diretrizes de vigilância (surveillance policies), e não de política partidária (municipal politics). Segundo, dizer que sem transparência a confiança provavelmente será comprometida não significa que com transparência a confiança será inevitavelmente recuperada. Terceiro, o texto nunca afirma que os registros históricos deixarão de ser necessários.",
+    "id": "3a4abeb6-b405-49f3-9498-b66f65df5757",
+    "prova": "inédita"
   }
 ]
